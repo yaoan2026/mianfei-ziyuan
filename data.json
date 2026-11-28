@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:53+08:00",
+ "updated": "2026-11-29T02:58+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 7
+   "count": 4
   },
   "PTT 省錢板": {
    "ok": true,
@@ -136,18 +136,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-11-28T08:58+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
    "id": "ec12c392185a6494",
    "source": "新聞",
    "category": "優惠",
@@ -229,6 +217,18 @@
    "published": "2026-11-27T21:36+08:00",
    "expires": null,
    "extra": "經濟日報",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-11-27T21:32+08:00",
+   "expires": null,
+   "extra": "三立新聞",
    "src": "新聞：蝦皮"
   },
   {
@@ -2930,18 +2930,6 @@
    "expires": null,
    "extra": "PChome Online 新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "b5e691185040e775",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "恆逸12/21新課『開發具AI能力的微軟資料庫解決方案』，免費送微軟考試券，幫助你最快取得SQL AI Developer Associate認證！",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HNGF4MzMzT1lQdndBVHA4SXhOOENzNnE3OGd5S01lRElHNGZadXI0bVRPMnR0bUZfQmhTZXQ0cW1QZTd6ZW9IT0l1dw?oc=5",
-   "published": "2026-11-24T00:10+08:00",
-   "expires": null,
-   "extra": "iThome",
-   "src": "中文課程/講座"
   },
   {
    "id": "02597419d2d4af83",
