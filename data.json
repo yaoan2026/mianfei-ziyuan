@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T21:05+08:00",
+ "updated": "2026-11-29T23:53+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 18
+   "count": 38
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 10
+   "count": 11
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,354 @@
   }
  },
  "items": [
+  {
+   "id": "b80d5c2d4e31b29f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The ChatGPT Prompt Engineering Mastery Course",
+   "url": "https://www.couponami.com/development-tools/the-chatgpt-prompt-engineering-mastery-course",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c2f9ebd195949586",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Masterclass: Navigating AI and Prompt Engineering",
+   "url": "https://www.couponami.com/development-tools/the-complete-guide-to-chatgpt-ai-prompts-dall-e-more",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8cc87899db0e3b30",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Prompt Engineering Mastery",
+   "url": "https://www.couponami.com/development-tools/chatgpt-prompt-engineering-mastery",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4c45abe163fd4b37",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Masterclass: The Ultimate Beginner's Guide!",
+   "url": "https://www.couponami.com/development-tools/chatgpt-masterclass-the-ultimate-beginners-guide",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9f291cf401bf0a81",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "HeyGen + ElevenLabs: Create Viral AI Videos & Voiceovers",
+   "url": "https://www.couponami.com/machine-learning/heygen-elevenlabs-create-viral-ai-videos-voiceovers",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "7ccb7790e6a955a4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Chatbots & 24/7 Appointment Booking Made Easy",
+   "url": "https://www.couponami.com/development-tools/ai-chatbots-247-appointment-booking-made-easy",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4d2a93ecf6081194",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "DeepSeek AI Masterclass:Build, Automate, Monetize Like a Pro",
+   "url": "https://www.couponami.com/machine-learning/deepseek-ai-masterclassbuild-automate-monetize-like-a-pro",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "e387cc7661d6e39d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Go Viral Without a Mic: ElevenLabs AI for Social Media",
+   "url": "https://www.couponami.com/machine-learning/go-viral-without-a-mic-elevenlabs-ai-for-social-media",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1e600997624d06f2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "HeyGen Video Mastery: Create Pro‑Quality AI Avatar Content",
+   "url": "https://www.couponami.com/video-design/heygen-video-mastery-create-proquality-ai-avatar-content",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "94879b93d6c9c54b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Advanced ChatGPT Prompt Engineering",
+   "url": "https://www.couponami.com/business/mastering-advanced-chatgpt-prompt-engineering",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "47bb21668150348b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering ChatGPT Prompt Engineering: Beginner to Advanced",
+   "url": "https://www.couponami.com/machine-learning/mastering-chatgpt-prompt-engineering-beginner-to-advanced",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b0ad1b5fa427e5b4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Mastery: ChatGPT Prompts & MidJourney Image Creation",
+   "url": "https://www.couponami.com/machine-learning/ai-mastery-chatgpt-prompts-midjourney-image-creation",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3fc8b719e721a49f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Security Fundamentals: Risks, Frameworks & Tools",
+   "url": "https://www.couponami.com/machine-learning/ai-security-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "cd6bf2f4dbe8a80f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Securing AI Applications: From Threats to Controls",
+   "url": "https://www.couponami.com/network-security/securing-ai-applications-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8dd3441cca71d19b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Cybersecurity Solutions: Overview of Applied AI Security",
+   "url": "https://www.couponami.com/network-security/ai-cybersecurity-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0c859e8f485eb066",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Complete Guide: OpenAI API, AI Tools, ChatGPT 4",
+   "url": "https://www.couponami.com/development-tools/gpt-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "df57ca53d199c69b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Customer Service with ChatGPT: AI-Driven Customer Care",
+   "url": "https://www.couponami.com/business/customer-service-with-chatgpt-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c8bc54b30233b644",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Customer Success with ChatGPT(AI): Innovate Client Relations",
+   "url": "https://www.couponami.com/business/customer-success-with-chatgpt-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0c74301e3252b6f2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Master Any Language with ChatGPT: Boost Your Language Skills",
+   "url": "https://www.couponami.com/languages/master-any-language-with-chatgpt-boost-your-language-skills",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "05145250ad1a7328",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Threat Modeling for Agentic AI: Attacks, Risks, Controls",
+   "url": "https://www.couponami.com/business/threat-modeling-for-agentic-ai-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a616479a18cfa9dc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Analysts: Practical Workflow Automation",
+   "url": "https://www.couponami.com/business/ai-for-business-analysts-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "13145da2e453d60e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "OpenAI API (ChatGPT, Whisper, DALL-E) - Complete Course",
+   "url": "https://www.couponami.com/development-tools/openai-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c299acd169e72f89",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Customer Service with AI: Practical Skills and Automation",
+   "url": "https://www.couponami.com/business/customer-service-with-ai-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "62d4fa2502c18645",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "OWASP Top 10 LLM 2025: AI Security Essentials",
+   "url": "https://www.couponami.com/ethical-hacking/owasp-llm-security-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6f7c837011bffc70",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Enterprise AI Security Architecture: Protecting AI Apps",
+   "url": "https://www.couponami.com/machine-learning/ai-security-architecture-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9a4822ba35e7f100",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Customer Success: Transforming Customer Relationships",
+   "url": "https://www.couponami.com/business/ai-for-customer-success-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "94bcb2e91100ce88",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Language Learning with AI: Practical Skills Guide",
+   "url": "https://www.couponami.com/languages/language-learning-with-ai-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ccd16f6a94f735f8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Customer Experience: CX Automation and Analytics",
+   "url": "https://www.couponami.com/business/ai-for-customer-experience-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3c6437e413cd045b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Program Managers: Practical Skills and Automation",
+   "url": "https://www.couponami.com/business/ai-for-program-managers-learnit",
+   "published": "2026-11-29T23:53+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "8a7624a75dc95448",
    "source": "新聞",
@@ -118,6 +466,18 @@
    "tag": "3C",
    "title": "Google黑五優惠再加碼！100GB雲端空間只要4元、AI訂閱15元起 | 3C車市 | 生活",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84STNfUjFQV1g4RWRBRTF4SzN4WmFqcDRWQ3lyQzRadTFRSnBwVU5FanpLZWk2VnRiQWZrd0g5elJuVkREaWVzUVFuZklrOGFqcnc?oc=5",
+   "published": "2026-11-29T11:45+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "492d9c1dc9d0d220",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Google黑五優惠再加碼！100GB雲端空間只要4元、AI訂閱15元起 | 3C車市 | 生活",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wNmt6T2t3N1dJcUpHWDctRW54eHcydTVERjhOY3ZJelF5QzNFa0tVQ2dkQUtGQjBCYXA3SUk1V2NNd2xuZ0lHX3E1Ymc?oc=5",
    "published": "2026-11-29T11:45+08:00",
    "expires": null,
    "extra": "NOWnews今日新聞",
@@ -2570,30 +2930,6 @@
    "expires": null,
    "extra": "三立新聞",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "07f1287433eaa718",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
-   "url": "https://www.couponami.com/machine-learning/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations",
-   "published": "2026-11-24T21:23+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "78cd96b38aeb3ad6",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI -Ethics, Governance & Other Considerations for Businesses",
-   "url": "https://www.couponami.com/business/ai-ethics-governance-other-considerations-for-businesses",
-   "published": "2026-11-24T21:23+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "7742bc4c5fd6c475",
