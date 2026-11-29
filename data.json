@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:58+08:00",
+ "updated": "2026-11-30T05:55+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -700,6 +700,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-11-28T22:07+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "a1bf130b183bc958",
    "source": "新聞",
    "category": "優惠",
@@ -794,18 +806,6 @@
    "expires": null,
    "extra": "ETtoday新聞雲",
    "src": "新聞：3C"
-  },
-  {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-11-28T11:48+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "718d2fbe959839a7",
@@ -2810,30 +2810,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "2d66cfc64d565b6d",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI時代如何教與學？免費報名2026品學堂閱讀未來國際教育論壇",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlA3N2UyOXB5NTVUcTNleVRBcGhoTklGbTlPcUZ5b3FBTl9HZkhERkV5aGVpVDBtanJyejRTUzJzdGdjR1J6bTlHWVlWb0FZRjFYVUl1YVU1UmY5M0c2T1E5WVNkNGNBb3FhaGwzdmhpUUtvNi1odGRuYkRwbUttaElPTWJrSW1WajZV?oc=5",
-   "published": "2026-11-25T04:46+08:00",
-   "expires": null,
-   "extra": "翻轉教育",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "1a385564df076393",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI時代如何教與學？免費報名2026品學堂閱讀未來國際教育論壇",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5paWd5OUxDRTZUMUNFUC1UQXlqbWFBZF8xYlZJeEMyM0ZHMVp4b2d1Tzlaa1dYTl9zNkR3akN2emJtS1JlMlVGTHVlbDRHdHlVVm1kRUR5aGFGdm8?oc=5",
-   "published": "2026-11-25T04:46+08:00",
-   "expires": null,
-   "extra": "翻轉教育",
-   "src": "中文課程/講座"
   },
   {
    "id": "4455d6bc351eac71",
