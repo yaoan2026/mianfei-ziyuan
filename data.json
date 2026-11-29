@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T17:57+08:00",
+ "updated": "2026-11-29T21:05+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 20
+   "count": 18
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
-   "count": 12
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "8a7624a75dc95448",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多網購星期一明登場！線上滿額現折880元 黑五Day8優惠一覽 | 3C車市 | 生活",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZXBVVmdYYUN6SWRuOWNfNjZibVVHX0kxS2RLdmV1ZnFBVTZWdU82bXFZOVowLVc4RVpRSlAteDZyMnNOaThSMzRwXzd1bWhXUGc?oc=5",
+   "published": "2026-11-29T17:16+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "83f5b436325a0d6e",
    "source": "中文課程/講座",
