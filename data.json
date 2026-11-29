@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T12:02+08:00",
+ "updated": "2026-11-29T15:19+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 18
+   "count": 22
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "2f6725da0faf7a2d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI Masterclass 2026: Build, Automate & Scale with AI",
+   "url": "https://www.couponami.com/machine-learning/claude-ai-masterclass-build-automate-scale-with-ai",
+   "published": "2026-11-29T15:19+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "83127213533fb385",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Agents 2026: Automate Everything with n8n & AI Automation",
+   "url": "https://www.couponami.com/machine-learning/ai-agents-automate-everything-with-n8n-ai-automation",
+   "published": "2026-11-29T15:19+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "71ab8503c79dc33c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Learn Machine Learning Course with Python A to Z",
+   "url": "https://www.couponami.com/python/learn-machine-learning-course-with-python-ml",
+   "published": "2026-11-29T15:19+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "83bf154b38109bb0",
    "source": "Udemy",
@@ -38,6 +74,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "aa3a74893f46d808",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Google黑五優惠再加碼！100GB雲端空間只要4元、AI訂閱15元起 | 3C車市 | 生活",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84STNfUjFQV1g4RWRBRTF4SzN4WmFqcDRWQ3lyQzRadTFRSnBwVU5FanpLZWk2VnRiQWZrd0g5elJuVkREaWVzUVFuZklrOGFqcnc?oc=5",
+   "published": "2026-11-29T11:45+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
   },
   {
    "id": "2dcfec9d01069980",
@@ -292,18 +340,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "9c9882ff56cc42b3",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 11/27 優惠清單！MSI 筆電省 1.39 萬、TCL 75 吋電視省",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PenlTNmNGbncyTENsZzNnMHJ5aHhnUk9XR1pELVFXNk1yZ0NxOW5tcVo2Um9uaWExUFJUcDBXd1M4cmdOemZvMU1NQ3M?oc=5",
-   "published": "2026-11-28T17:41+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
-   "src": "新聞：3C"
-  },
-  {
    "id": "bad334d6727851ac",
    "source": "新聞",
    "category": "優惠",
@@ -460,6 +496,18 @@
    "src": "新聞：蝦皮"
   },
   {
+   "id": "b83c4a8df67ea9fc",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "雙11開跑！小米低至6折再推新手機、石頭科技3折 　TP-Link全下殺",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1OGFzZVpWMjB6ZFpJeEIxZEZQVTg2aHFocmxycmtCbE5ySjJtbHdFNTF0TEdUZmNnczBOV3ljdFgyaWoxWS1mVNIBTEFVX3lxTE5TNWtJcjdIblpPZzBVX3FIZ1d5S1NuMjhOYW8tLXVUdTJfcmxRbFZManlEMkJESEFoS3dsb0FrdmlqZWZtc25iMmhWdlQ?oc=5",
+   "published": "2026-11-27T20:14+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
    "id": "471178ef64d956cf",
    "source": "新聞",
    "category": "優惠",
@@ -539,6 +587,18 @@
    "title": "2026 好市多黑五 11/28 優惠清單！金條省 3 萬、ASUS 電競主機省 1.34 萬",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VczFzMDNtaVBCQ1NpX1JxY1U1dmdZc0Z1Zl9RSkJBVGsyZTFfNXVoXzZvZ1Zja3FuUjhWTGZFMUR5STBwbFpidXN4LTU?oc=5",
    "published": "2026-11-27T16:19+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9c9882ff56cc42b3",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 11/27 優惠清單！MSI 筆電省 1.39 萬、TCL 75 吋電視省",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PenlTNmNGbncyTENsZzNnMHJ5aHhnUk9XR1pELVFXNk1yZ0NxOW5tcVo2Um9uaWExUFJUcDBXd1M4cmdOemZvMU1NQ3M?oc=5",
+   "published": "2026-11-27T16:00+08:00",
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
@@ -2476,18 +2536,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "b83c4a8df67ea9fc",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙11開跑！小米低至6折再推新手機、石頭科技3折 　TP-Link全下殺",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1OGFzZVpWMjB6ZFpJeEIxZEZQVTg2aHFocmxycmtCbE5ySjJtbHdFNTF0TEdUZmNnczBOV3ljdFgyaWoxWS1mVNIBTEFVX3lxTE5TNWtJcjdIblpPZzBVX3FIZ1d5S1NuMjhOYW8tLXVUdTJfcmxRbFZManlEMkJESEFoS3dsb0FrdmlqZWZtc25iMmhWdlQ?oc=5",
-   "published": "2026-11-24T22:37+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
    "id": "07f1287433eaa718",
    "source": "Udemy",
    "category": "課程",
@@ -2750,30 +2798,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "798eddca80b24692",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Machine Learning & Python Data Science for Business and AI",
-   "url": "https://www.couponami.com/machine-learning/machine-learning-python-data-science-for-business-and-ai",
-   "published": "2026-11-24T12:13+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e3c3d70cecb3f3d9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Hands-On ChatGPT AI: Build AI Powered Tools and Workflows",
-   "url": "https://www.couponami.com/machine-learning/hands-on-chatgpt-ai-build-ai-powered-tools-and-workflows",
-   "published": "2026-11-24T12:13+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "74b5e2928827b446",
