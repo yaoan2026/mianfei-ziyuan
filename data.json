@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:17+08:00",
+ "updated": "2026-11-29T12:02+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,26 +7,50 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 7
+   "count": 4
   },
   "PTT 省錢板": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 1
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "新聞：3C": {
    "ok": true,
-   "count": 14
+   "count": 11
   },
   "PTT 禮券板": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 8
   }
  },
  "items": [
+  {
+   "id": "83bf154b38109bb0",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT: Make Money with ChatGPT as a New Freelancer",
+   "url": "https://www.couponami.com/business/chatgpt-make-money-with-chatgpt-as-a-new-freelancer",
+   "published": "2026-11-29T12:02+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2dcfec9d01069980",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五Day7優惠商品！金項鍊現省1.1萬、飛利浦75吋顯示器便宜5600元…黑鑽卡黑五回饋、營業時間「14天攻略」",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWRPQ3V5bTYwQUoxSllBZXhoRGhaMkcxOGtIT1BBRC1XMEo0NnJTZXJTcF93SWxCWjVNbmtxUDY2UDROVkdlMXZHZVJPbzVpZmIyU0tPN2ZLbFhPcVpMUFdFeGNRQlpDQ05oUm9IWXQzRWxaT0poT0JzMncwcEQ4OQ?oc=5",
+   "published": "2026-11-29T10:20+08:00",
+   "expires": null,
+   "extra": "今周刊",
+   "src": "新聞：3C"
+  },
   {
    "id": "f48f228d84596f69",
    "source": "Udemy",
@@ -229,6 +253,18 @@
    "published": "2026-11-28T21:20+08:00",
    "expires": null,
    "extra": "中時新聞網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "918a758ab8413adf",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "能測光也能拍照錄影 Godox神牛透明觀景窗相機C100特價1111元 #潮流相機 (254425)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iRnc2ZHFKVFNHLWJfamdkUTlmbTVYd2FYQ3VtYk5oUkNKcGJibFhMT21ZMXlMcFY0WkdlZGxiMVI0T0dWemRNR2VlVlBOUQ?oc=5",
+   "published": "2026-11-28T19:08+08:00",
+   "expires": null,
+   "extra": "Cool3c",
    "src": "新聞：3C"
   },
   {
@@ -2735,330 +2771,6 @@
    "title": "Hands-On ChatGPT AI: Build AI Powered Tools and Workflows",
    "url": "https://www.couponami.com/machine-learning/hands-on-chatgpt-ai-build-ai-powered-tools-and-workflows",
    "published": "2026-11-24T12:13+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0b3b076221e51ad0",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "MongoDB + AI: Build Intelligent Apps with Vector Search LLMs",
-   "url": "https://www.couponami.com/nosql/mongodb-ai-masterclass-build-intelligent-apps-vector-search-llms",
-   "published": "2026-11-24T12:01+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e74ca73bb83cb866",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "3 Week Responsible AI & Governance Certification",
-   "url": "https://www.couponami.com/machine-learning/3-week-responsible-ai-governance-certification",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "80677649f9a53350",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Ethics, Bias & Trust in AI",
-   "url": "https://www.couponami.com/business/ethics-bias-trust-in-ai",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "7454d2abfbfb2d30",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Use Cases Across Industries",
-   "url": "https://www.couponami.com/business/ai-use-cases-across-industries",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "1b931ca523877a4e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Product Thinking & Problem Framing for AI",
-   "url": "https://www.couponami.com/business/product-thinking-problem-framing-for-ai",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d53d2e9da3d635ba",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Anthropic Claude for Absolute Beginners",
-   "url": "https://www.couponami.com/machine-learning/anthropic-claude-for-absolute-beginners",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a143c437e6efc2c5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "OpenClaw AI Agents: Build Autonomous AI Employees in 7 days",
-   "url": "https://www.couponami.com/machine-learning/openclaw-ai-agents-build-autonomous-ai-employees",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "58ba25b0bc0cc913",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Marketing Bootcamp",
-   "url": "https://www.couponami.com/marketing/ai-powered-marketing-bootcamp",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3422af77dcca1f4d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude Capybara Mythos Mastery: Build Frontier AI Systems",
-   "url": "https://www.couponami.com/machine-learning/claude-capybara-mythos-mastery-build-frontier-ai-systems",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ab7011766c738517",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI SEO & GEO Bootcamp: Rank in Search and AI",
-   "url": "https://www.couponami.com/development-tools/ai-seo-geo-bootcamp-rank-in-search-and-ai",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "fe428258f3e11b9b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Agents: Build, Automate & Scale Workflows",
-   "url": "https://www.couponami.com/development-tools/ai-agents-build-automate-scale-workflows",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "04a62de4e30073ca",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Memento-Skills: Build Self-Evolving AI Agents",
-   "url": "https://www.couponami.com/machine-learning/memento-skills-build-self-evolving-ai-agents",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "5918981d3a01f278",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Business Leaders: Strategy, GenAI & Automation",
-   "url": "https://www.couponami.com/machine-learning/ai-for-business-leaders-strategy-genai-automation",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b8c31f69d305e865",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Agents for Cloud Infrastructure",
-   "url": "https://www.couponami.com/machine-learning/ai-agents-for-cloud-infrastructure",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "66fc4cc2750d48c5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "3-Day AI Product Management Bootcamp",
-   "url": "https://www.couponami.com/business/3-day-ai-product-management-bootcamp",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ff636c4d03ea8c5f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Enterprise AI Agents with Open Claw",
-   "url": "https://www.couponami.com/machine-learning/enterprise-ai-agents-with-open-claw",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ad63d92f3a7c0bc9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Neural Signal Processing & Applied AI",
-   "url": "https://www.couponami.com/machine-learning/neural-signal-processing-applied-ai",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "292db997aaaeb559",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "School of AI Certified Solutions Architect (Associate)",
-   "url": "https://www.couponami.com/aws/school-of-ai-certified-solutions-architect-associate",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f8add3ee30913ec9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI in 60 Minutes: What Every Leader Should Know",
-   "url": "https://www.couponami.com/business/ai-in-60-minutes",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8ce9f89a0086d5ad",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering LLM Evaluation: Build Reliable Scalable AI Systems",
-   "url": "https://www.couponami.com/machine-learning/mastering-llm-evaluation-build-reliable-scalable-ai-systems",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "fc86bed3e12fae0e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NCA-GENL: SoAI-Certified Generative AI LLMs Specialization",
-   "url": "https://www.couponami.com/machine-learning/nca-genl-nvidia-certified-generative-ai-llms-specialization",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "19fb9db41e463b9f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "[Non-Technical] AI Product Manager Explorer Certificate",
-   "url": "https://www.couponami.com/business/ai-product-manager-certificate",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b9aff01772e4d088",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
-   "url": "https://www.couponami.com/development-tools/ai-agents-copilot-studio-azure-foundry-microsoft-foundry",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8033160ca8455602",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "HR Trends: AI in HR, Digital HR, Future of Work, 400+ Tools",
-   "url": "https://www.couponami.com/business/future-of-hr-master-2025-2030-trends-and-strategies",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f7ea525a19499b10",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Biotechnology Masterclass: DNA, PCR, Gene Therapy & AI",
-   "url": "https://www.couponami.com/academic/genetic-from-mendal-to-era-of-microchip-molecular-genetic",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f85a1a42c8f95ff1",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Learn Excel From Zero with AI with Copilot",
-   "url": "https://www.couponami.com/office-productivity/learn-microsoft-excel-from-zero-with-ai-using-copilot",
-   "published": "2026-11-24T11:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "7a0dfff3424747f5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "SoAI-Certified Professional: AI Infrastructure (NCP-AII)",
-   "url": "https://www.couponami.com/machine-learning/ncp-aii-nvidia-certified-professional-ai-infrastructure",
-   "published": "2026-11-24T11:38+08:00",
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
