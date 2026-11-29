@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T05:52+08:00",
+ "updated": "2026-11-29T09:17+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 19
+   "count": 18
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 4
+   "count": 7
   },
   "PTT 省錢板": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "新聞：3C": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "PTT 禮券板": {
    "ok": false,
@@ -196,11 +196,23 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "bccc44a27d664c5f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "翻新筆電下殺三折 二手電商平台推把關機制搶攻換機潮",
+   "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPcEk4UWJNbldabThOVlRjaDVXMUtaR1IyckxLVWg3NnJxTTVDcnZiLW56Z0JkUlFCNmdRUk00Q1YyUVNqeVBYOFpNa3NMZUtZWXJCZUZHVFZfWUdBS0gwYzAzY2wxd01UMm9OeDAyUVl6M0dSdjUwZll0VmV6NHF3RkxucXlHUExtaXM4OTF5di1vZWdtT1BOWElWeG5kSmY0NDN0ODFQMXd2cnpqcTk2dXJfaDJVVk83TEkyTFJ3Q1VReU5zZGJ3am56QnFWVnhRMlBpZ3ZFdFBBYXVUbjBONmFJVlJUSFBRU3ZsZHlzeVVPWVNEdzdfMGIwQUQ4b09WTXdmRlRvY1lXeVZyZ2hzU0VIYTY1c2duM2NxcFNJblBpVmk1cXpEZHEtTVc5WUg5SDhlSXd1eTJLWkMwYWNDZWpBSzdlM1VyVHVxMjN0TVIyMEp4S3VvTDBoeWFtNVRkdWhJNVlueUxCakJPZ01oOUtXRjNZWTlMZVYtQVp6c1ppc3Zt?oc=5",
+   "published": "2026-11-29T04:27+08:00",
+   "expires": null,
+   "extra": "商傳媒",
+   "src": "新聞：3C"
+  },
+  {
    "id": "de5c47052d571476",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "好市多黑五Day7優惠曝光！Mac mini省3000、電子鎖省6000！",
+   "title": "好市多黑五11/29優惠清單出爐！Mac mini M6現省3000元，電子鎖狂降6000元，A4和牛限當天！",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmbnlmZ01PWlhJdjFQQVZHeWNWNTR6VzlMbVRMNlV4bmJaSHRMZENOSEVsaHBXOTFQdU93SXBQdHVsYndLQXFDc2xhUmU?oc=5",
    "published": "2026-11-29T02:54+08:00",
    "expires": null,
@@ -250,7 +262,7 @@
    "tag": "3C",
    "title": "2026 好市多黑五 11/27 優惠清單！MSI 筆電省 1.39 萬、TCL 75 吋電視省",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PenlTNmNGbncyTENsZzNnMHJ5aHhnUk9XR1pELVFXNk1yZ0NxOW5tcVo2Um9uaWExUFJUcDBXd1M4cmdOemZvMU1NQ3M?oc=5",
-   "published": "2026-11-28T17:18+08:00",
+   "published": "2026-11-28T17:41+08:00",
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
