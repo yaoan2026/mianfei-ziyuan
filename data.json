@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:13+08:00",
+ "updated": "2026-12-01T03:14+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -11,15 +11,15 @@
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "新聞：3C": {
    "ok": true,
-   "count": 5
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -28,13 +28,13 @@
  },
  "items": [
   {
-   "id": "0b8c67e50b31c8de",
+   "id": "74d0d056e5d7ea14",
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "Mastering Agentic AI: From Prompt to Protocols to Production",
-   "url": "https://www.couponami.com/machine-learning/mastering-agentic-ai-from-prompt-to-protocols-to-production",
-   "published": "2026-12-01T00:13+08:00",
+   "title": "Save Time and Create Smarter: AI Tools for Non-Tech Creators",
+   "url": "https://www.couponami.com/machine-learning/ai-tools-for-non-tech-creators",
+   "published": "2026-12-01T03:14+08:00",
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
@@ -46,10 +46,22 @@
    "tag": "3C",
    "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-11-30T22:53+08:00",
+   "published": "2026-12-01T02:04+08:00",
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
+  },
+  {
+   "id": "0b8c67e50b31c8de",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Agentic AI: From Prompt to Protocols to Production",
+   "url": "https://www.couponami.com/machine-learning/mastering-agentic-ai-from-prompt-to-protocols-to-production",
+   "published": "2026-12-01T00:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
   },
   {
    "id": "ba6f254608b42400",
@@ -184,6 +196,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "4b08bc30124a6263",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五12/1最殺優惠來了！PS5、黃金手鍊、筆電等都降價",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xaXZIQnBUc240R1JqRmVfUnJ1WE9laFNZLVhKR2hlMmg5QW9jclZVbVB5TGE0NWlSekdVMmVCN3N6aVJOWnhlVmwteVpoUQ?oc=5",
+   "published": "2026-11-30T18:07+08:00",
+   "expires": null,
+   "extra": "newsdaily.tw",
+   "src": "新聞：3C"
+  },
+  {
    "id": "e33f80d9aff80006",
    "source": "新聞",
    "category": "優惠",
@@ -238,6 +262,18 @@
    "tag": "3C",
    "title": "快訊／好市多黑五第9波優惠搶先看　筆電省1.6萬、PS5入列",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JRkZObW1HVFQyalhCYWZ0NDRBSXUxZ2wyZnN2WmwwM2NXbVJCYmFkX0VkdU5kYklJdGdXYVVVNmlNZEhMYUJWOWtrc9IBS0FVX3lxTE9JRkZObW1HVFQyalhCYWZ0NDRBSXUxZ2wyZnN2WmwwM2NXbVJCYmFkX0VkdU5kYklJdGdXYVVVNmlNZEhMYUJWOWtrcw?oc=5",
+   "published": "2026-11-30T16:22+08:00",
+   "expires": null,
+   "extra": "ETtoday新聞雲",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "221ff1cbcbd839d2",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "快訊／好市多黑五第9波優惠搶先看　筆電省1.6萬、PS5入列",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UTDBhVTRad2VTRzdkbDZRMk13U1U1YV9UOWMxUGxWQ2xWeDExaGRhZEFsNC1zMmRLdE9aNEs1NjhZa0liQWhpYVAwc2NLbm5SV3VZNmg4LUVLM3RtVnfSAUtBVV95cUxPSUZGTm1tR1RUMmpYQmFmdDQ0QUl1MWdsMmZzdlpsMDNjV21SQmJhZF9FZHVOZGJJSXRnV2FVVTZpTWRITGFCVjlra3M?oc=5",
    "published": "2026-11-30T16:22+08:00",
    "expires": null,
    "extra": "ETtoday新聞雲",
@@ -686,6 +722,18 @@
    "expires": null,
    "extra": "香港文匯報",
    "src": "中文課程/講座"
+  },
+  {
+   "id": "cc84fc91b6937002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
+   "published": "2026-11-29T16:00+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "2f6725da0faf7a2d",
@@ -1768,210 +1816,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "adda71294895a8dc",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude Pro Mastery: AI for Business, Marketing & Automation",
-   "url": "https://www.couponami.com/business/claude-pro-mastery-ai-for-business-marketing-automation",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d26784d89098f585",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude for Project Management",
-   "url": "https://www.couponami.com/business/claude-for-project-management-o",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "dec8f874b6de2f73",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude for Sales Teams: From First Prompt to Closed Deals",
-   "url": "https://www.couponami.com/business/claude-for-sales-teams-from-first-prompt-to-closed-deals",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4e752535de979284",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete AgentKit Guide: Hands-On AI Agents for Any Workflow",
-   "url": "https://www.couponami.com/machine-learning/complete-agentkit-guide-hands-on-ai-agents-for-any-workflow",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "1a6ca1d82a64cca1",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete Notion AI Guide: Productivity, Prompts & Templates",
-   "url": "https://www.couponami.com/office-productivity/complete-notion-ai-guide-productivity-prompts-templates",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6ef309cba74cba45",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete Claude Code Guide:Hands-On AI Coding for Developers",
-   "url": "https://www.couponami.com/machine-learning/complete-claude-code-guidehands-on-ai-coding-for-developers",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ac11661dda666295",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Craft Marketing Strategy in 5 Steps With Your AI-Copilot",
-   "url": "https://www.couponami.com/marketing/craft-marketing-strategy-with-your-ai-copilot",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ca1ac718701f7a2a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Cursor AI for Beginners: AI Coding Crash Course",
-   "url": "https://www.couponami.com/development-tools/cursor-ai-for-beginners-ai-coding-crash-course",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d3e9af68b63874f7",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "DALL-E 101: A Comprehensive Guide to Creating Art with AI",
-   "url": "https://www.couponami.com/machine-learning/dall-e-101-a-comprehensive-guide-to-creating-art-with-ai",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "cb238feb0bb03c1b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Data Analysis and Data Visualization with Microsoft Copilot",
-   "url": "https://www.couponami.com/office-productivity/data-analysis-and-data-visualization-with-microsoft-copilot",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b341f0783c7891f8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "DeepSeek R1 for Business and Marketing: Harness AI Insights",
-   "url": "https://www.couponami.com/machine-learning/deepseek-r1-for-business-and-marketing-harness-ai-insights",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "61ffa9790abe01c4",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "DeepSeek AI for Business: Build a Strategy with AI Insights",
-   "url": "https://www.couponami.com/business/deepseek-ai-for-business-build-a-strategy-with-ai-insights",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4c81761061e1475d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Design with Canva & AI: A Scalable Workflow for Creators",
-   "url": "https://www.couponami.com/graphic-design/design-with-canva-ai-a-scalable-workflow-for-creators",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4350fb2fdb3d2e54",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "CEO Playbook: Generative AI",
-   "url": "https://www.couponami.com/business/ceo-playbook-generative-ai-",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "42df1ed133a7744c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT, DeepSeek, Grok and 30+ More AI Marketing Assistants",
-   "url": "https://www.couponami.com/marketing/chatgpt-digital-marketing",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d6263f9f80201951",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Developers: AI Coding Crash Course",
-   "url": "https://www.couponami.com/machine-learning/chatgpt-for-developers-ai-coding-crash-course",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "64bc6e8180db85fc",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT Ads for Beginners: Start Advertising in AI",
-   "url": "https://www.couponami.com/machine-learning/chatgpt-ads-for-beginners-start-advertising-in-ai",
-   "published": "2026-11-26T00:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "8cad9809cd567648",
    "source": "新聞",
    "category": "優惠",
@@ -2330,18 +2174,6 @@
    "expires": null,
    "extra": "ETtoday新聞雲",
    "src": "新聞：3C"
-  },
-  {
-   "id": "cc84fc91b6937002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
-   "published": "2026-11-24T16:00+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "f61534001f606727",
