@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T18:29+08:00",
+ "updated": "2026-11-30T21:27+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 24
+   "count": 27
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 4
+   "count": 6
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
-   "count": 5
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,90 @@
   }
  },
  "items": [
+  {
+   "id": "ba6f254608b42400",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Financial Services: Introduction to ETFs",
+   "url": "https://www.couponami.com/business/financial-services-introduction-to-etfs",
+   "published": "2026-11-30T21:27+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9bb66ddba5d7a393",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Corporate Finance Course: DCF Valuation, WACC, NPV, IRR, AI",
+   "url": "https://www.couponami.com/business/corporate-finance-course-dcf-valuation-wacc-npv-irr-ai",
+   "published": "2026-11-30T21:27+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6070591b9c39ea54",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Grant Writing with AI: Nonprofit Grant Proposals + 10 Tools",
+   "url": "https://www.couponami.com/business/grant-writing-with-ai-nonprofit-grant-proposals-10-tools",
+   "published": "2026-11-30T21:27+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bd0de337836803ab",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Copywriting with AI: Sales Pages, Emails & Ads + 10 Tools",
+   "url": "https://www.couponami.com/business/evp-ru-w",
+   "published": "2026-11-30T21:27+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d5224922dd7e10fd",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Performance Management with Generative AI [EN]",
+   "url": "https://www.couponami.com/business/performance-management-with-generative-ai-for-hr-managers",
+   "published": "2026-11-30T21:27+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c87b6887d7048858",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "PS5終於登場！好市多黑五Day 9優惠亮點還有Dyson 電競筆電狂省1.6萬",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPTTZXVXVyU1lSX0V1ZkdCcHNldG1MVGRDelBlMmRRc1o1TXJzTC1kMklicFRGOGN0cEZObjBxLUp5eEp2OGdhS1BPNVlvVlBheWZTTW11SGpwbTZrZTRmYURR0gFiQVVfeXFMUE9NNldVdXJTWVJfRXVmR0Jwc2V0bUxUZEN6UGUyZFFzWjVNcnNMLWQySWJwVEY4Y3RwRk5uMHEtSnl4SnY4Z2FLUE81WW9WUGF5ZlNNbXVIanBtNmtlNGZhRFE?oc=5",
+   "published": "2026-11-30T20:11+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "3c7a57c67fa88c11",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+   "published": "2026-11-30T19:47+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：蝦皮"
+  },
   {
    "id": "d640b3f36a0f08d7",
    "source": "Udemy",
@@ -52,6 +136,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "ac9d17416ecffaea",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "日文",
+   "title": "免費日語入門班12月開班！6堂零基礎學五十音、點餐、問路 照顧者及特殊需要人士適用（附報名詳情）",
+   "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxPdmNRLTEwWTZUTXBtSEVWcVpGMW13Z3JmSDJsX2w0V1EzUzJ2LUp1LURzMXZMXzBfb2YzQkYyTjk4UjlaTFRkTlBaZXJRVWVUdXZ3Nl9memRNbG56TzZneUxsdUFGMUI1LUpfcExZR2xPS1dXb19HdlpfRUhFNmkzMV83Rm1QQUE1SVBNMTZQOUJIWHhRdzFVYVJTMGVqTW5yMjVQcU1lZWpwRE5sWFdNT09XZ0RlcFlWVTQxR09WQ2NwdVZzNDdtUl9QSlo5Q0hLSlc4M0pTX1NySkRsOUVKY0FtMHpydjBZbkM0SlZMa3AwT016c0hyM2s4M0RtcjJzLTRfbVp3US1EWnNuM0VVMmRPSHc5MFJGa3NBWGNBbS05ZXhkRkZVMkd2LWpnRnk2aG5zTTJBWnZTTldhVFFVTFdtY0luQ01ZUGRnOGJaZzJ3MzhxNlVPSWdlY0hEaUozem9LZ0daY0M4WVNHclhIbmc0MTF4YWd6cEdUam5qdnJCMGM2UnE3TDQ4Rkw2enhWSXhaM3FLUlotR3piVENadmdnbmwzVlpfbk91aXNvcHJvQ0tYNnJfTEluUmFZMXk3X28xVVpaQk1SYXY1RUJIUkRvcE9OckExejE5djFFVWUtcFREZG1QRGU0cW9pYTR0a3d0Z0I1OXZ2VkxnZ0NtODB5WUdhbFE0UE53YmI1UDllQ1o4d3ctUjVJYVhHTnF4YmR5RVg2clJwV1p4aUt0ZTIzUEY5TVZGSlJRTVVIWFlpWW5UU3dJN09XN1haY3JCUzdEOXVLdjV6RjVFNi1XempfV2Z4NnhBbE1HMGsxZk9oRHJXWGc?oc=5",
+   "published": "2026-11-30T18:23+08:00",
+   "expires": null,
+   "extra": "myTV SUPER",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "35b057aaead263fd",
    "source": "新聞",
    "category": "優惠",
@@ -64,6 +160,30 @@
    "src": "新聞：3C"
   },
   {
+   "id": "724afb6854945e1d",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五12/1最殺優惠來了！PS5、黃金手鍊、筆電等都降價",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ERXlObFEzNDdRTGxocDdkbFNuVWVkS2E1QTdEWjQ2cTlZS1U5NEZ4VjVEWHljVUFYTEo5SFFteXBXMzdFaWU0OTdQcnVwQQ?oc=5",
+   "published": "2026-11-30T18:07+08:00",
+   "expires": null,
+   "extra": "記者爆料網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e33f80d9aff80006",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "臺灣企銀線上信貸撥貸抽iPhone Duo　早鳥再享500元商品券",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wUUxUQ2FNcUNLdTBhQ3JudkRONk1DNkpJVTlvMDRGMXlBVlVybHptVzVOQVlYSU4wUGd3bktBU3NvWlMzUnVsSXVWSFjSAUxBVV95cUxNcFFMVENhTXFDS3UwYUNybnZETjZNQzZKSVU5bzA0RjF5QVZVcmx6bVc1TkFZWElOMFBnd25LQVNzb1pTM1J1bEl1VkhY?oc=5",
+   "published": "2026-11-30T17:10+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "48560d95b43cc626",
    "source": "新聞",
    "category": "優惠",
@@ -73,6 +193,42 @@
    "published": "2026-11-30T16:48+08:00",
    "expires": null,
    "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "2cc6abfce2c4f85f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五12/1優惠！PS5來了同捆組省4200元、電競筆電狂折1.6萬",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KSUREMlFPSU5MaFdhcFgwLVVPTmhZUzVoWjhWRUxpM3lsQnRjMFdvR2I0NGRteUhRUjZxZUJYRXFRbFVuN29BRVBrN096LTktckHSAVJBVV95cUxNSklERDJRT0lOTGhXYXBYMC1VT05oWVM1aFo4VkVMaTN5bEJ0YzBXb0diNDRkbXlIUVI2cWVCWEVxUWxVbjdvQUVQazdPei05LXJB?oc=5",
+   "published": "2026-11-30T16:48+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-11-30T16:37+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "34e8a5e9ac5d337f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "快訊／好市多黑五第9波優惠搶先看　筆電省1.6萬、PS5入列",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JRkZObW1HVFQyalhCYWZ0NDRBSXUxZ2wyZnN2WmwwM2NXbVJCYmFkX0VkdU5kYklJdGdXYVVVNmlNZEhMYUJWOWtrc9IBS0FVX3lxTE9JRkZObW1HVFQyalhCYWZ0NDRBSXUxZ2wyZnN2WmwwM2NXbVJCYmFkX0VkdU5kYklJdGdXYVVVNmlNZEhMYUJWOWtrcw?oc=5",
+   "published": "2026-11-30T16:22+08:00",
+   "expires": null,
+   "extra": "ETtoday新聞雲",
    "src": "新聞：3C"
   },
   {
@@ -494,18 +650,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-11-29T19:42+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "8a7624a75dc95448",
@@ -1118,18 +1262,6 @@
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
-  },
-  {
-   "id": "3c7a57c67fa88c11",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
-   "published": "2026-11-27T16:00+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "5d148d17db42a08a",
