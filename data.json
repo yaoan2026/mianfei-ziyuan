@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T15:43+08:00",
+ "updated": "2026-11-30T18:29+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 22
+   "count": 24
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "新聞：3C": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,54 @@
   }
  },
  "items": [
+  {
+   "id": "d640b3f36a0f08d7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Strategic HR Operations and Compliance [EN]",
+   "url": "https://www.couponami.com/business/ai-for-strategic-hr-operations-and-compliance",
+   "published": "2026-11-30T18:29+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4f8e5b8859ac7acb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI HR Artificial Intelligence ChatGPT Human Resources [EN]",
+   "url": "https://www.couponami.com/business/ai-hr-become-master-of-ai-in-hr-world-learn-100-ai-tools",
+   "published": "2026-11-30T18:29+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-11-30T18:13+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "48560d95b43cc626",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五12/1優惠！PS5來了同捆組省4200元、電競筆電狂折1.6萬",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yMEVxTnRxN2txTE42LVRUeWJRTUNqaWR0N25aLWRGRjc0SUV0SGF0eU5PUDd3dmFwbk1jbU5NeFR1aF9vT2w5TFdqNEXSAVJBVV95cUxNSklERDJRT0lOTGhXYXBYMC1VT05oWVM1aFo4VkVMaTN5bEJ0YzBXb0diNDRkbXlIUVI2cWVCWEVxUWxVbjdvQUVQazdPei05LXJB?oc=5",
+   "published": "2026-11-30T16:48+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "b9aff01772e4d088",
    "source": "Udemy",
@@ -73,6 +121,18 @@
    "published": "2026-11-30T10:23+08:00",
    "expires": null,
    "extra": "Yahoo股市",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "0d1f533f75ebf219",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米618最低55折！POCO M8s 5G同步亮相　618萬蝦幣這樣拿",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q28tZ0xKQWpnS0x6NHBoQWZHRXRZUkpjMjVKcng4aUdQTVJhZ09aZ1Zzc2wzdjl1NTNJcElhQ0p3bDhjYnp5ZtIBTEFVX3lxTFBrLTBaT2hpWXYzVEg2V2s3UzdCVnVwT2YyUGIwc0xhdzJkOTdYN2xuUHRqZ04tdnQzNWRlVVQyQzU5VUhwUmtiazFoUzE?oc=5",
+   "published": "2026-11-30T04:51+08:00",
+   "expires": null,
+   "extra": "三立新聞",
    "src": "新聞：蝦皮"
   },
   {
@@ -2296,342 +2356,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "8d8a4d0a1f99116d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Agents for Non-Coders",
-   "url": "https://www.couponami.com/machine-learning/ai-agents-for-non-coders",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "82c6e5f3272d14e6",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AB-100: Microsoft Certified: Agentic AI Business Solutions",
-   "url": "https://www.couponami.com/business/ab-100-microsoft-certified-agentic-ai-business-solutions-h",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d5dc14ebfc7e3aa3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Literacy for All Employees",
-   "url": "https://www.couponami.com/business/ai-literacy-for-all-employees-v",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bc909069af39611a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Cloud Infrastructure: Automating AWS with StationOps",
-   "url": "https://www.couponami.com/aws/ai-for-cloud-infrastructure-automating-aws-with-stationops",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9ce64ed1487afc82",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Governance: Build a Managed AI System",
-   "url": "https://www.couponami.com/business/ai-governance-build-a-managed-ai-system",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "124cb2597d33635a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Social Media Marketing: ChatGPT and 100 AI Tools",
-   "url": "https://www.couponami.com/marketing/social-media-marketing-strategy-course",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "00ff1e84df3c978e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Admin: Microsoft Copilot for SysAdmins",
-   "url": "https://www.couponami.com/business/ai-powered-admin-microsoft-copilot-for-sysadmins",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "cada9f715d5ba52d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Design",
-   "url": "https://www.couponami.com/graphic-design/ai-powered-design",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ddf2df2733f5220d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Project Management with ClickUp",
-   "url": "https://www.couponami.com/business/ai-powered-project-management-with-clickup",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "49dfecfe02e1e4bf",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Driven Market Analysis & Prediction",
-   "url": "https://www.couponami.com/development-tools/ai-driven-market-analysis-prediction-av",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3fcb1dbfd7894f7c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Customer Experience",
-   "url": "https://www.couponami.com/business/ai-for-customer-experience",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e4258b09bcf7f85d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Creative Leaders",
-   "url": "https://www.couponami.com/business/ai-for-creative-leaders-d",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e2763fef8e1a2ea7",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Creative Marketing",
-   "url": "https://www.couponami.com/business/ai-for-creative-marketing",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ec6047f0f4ec55b4",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Image Generation for Business & Marketing",
-   "url": "https://www.couponami.com/business/ai-image-generation-for-business-marketing",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2143b184c531c399",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Email Marketing: A Complete Guide",
-   "url": "https://www.couponami.com/marketing/ai-powered-email-marketing-a-complete-guide",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3d7d8a3c03bc6aa6",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered SEO Audit: Diagnose, Optimize and Rank Fast",
-   "url": "https://www.couponami.com/marketing/ai-powered-seo-audit",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3c65092d78d8d34a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "The Ultimate Gamma Guide: Master AI Presentation Creation",
-   "url": "https://www.couponami.com/business/the-ultimate-gamma-guide-master-ai-presentation-creation",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9702296424c613e1",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI to Empower your Marketing Team",
-   "url": "https://www.couponami.com/marketing/ai-to-empower-your-marketing-team",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b072ade067b611e8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Tutorial Creation: Make Videos with Trupeer",
-   "url": "https://www.couponami.com/business/ai-powered-tutorial-creation-make-videos-with-trupeer",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0b3b640de2bf8437",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Agentic Coding: Full-Stack Java Apps with Cursor and Copilot",
-   "url": "https://www.couponami.com/java/agentic-coding-full-stack-java-apps-with-cursor-and-copilot",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "eefc4f798fc29f4f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Business Analysis for Executives with Microsoft Copilot",
-   "url": "https://www.couponami.com/business/business-analysis-for-executives-with-microsoft-copilot",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "13d1cff4001dda44",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Brand Management with Generative AI",
-   "url": "https://www.couponami.com/business/brand-management-with-generative-ai-q",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a59cbfde6bfcf1aa",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Building AI Integrations with Model Context Protocol (MCP)",
-   "url": "https://www.couponami.com/machine-learning/building-ai-integrations-with-model-context-protocol-mcp",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "550be3179ad3a88c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Building AI Voice Agents with ElevenLabs",
-   "url": "https://www.couponami.com/machine-learning/building-ai-voice-agents-with-elevenlabs",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "419854568cdf5b76",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Building Basic AI Agents and Custom GPTs",
-   "url": "https://www.couponami.com/development-tools/building-basic-ai-agents-and-custom-gpts",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "78cecfdecdb30347",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "TensorFlow Course: Basic to Advanced Neural Network & Beyond",
-   "url": "https://www.couponami.com/machine-learning/tensorflow-course-basic-to-advanced-neural-network-beyond",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8ae2d3a024d44b91",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Microsoft Copilot for HR Teams: Prompts, Workflows, Agents",
-   "url": "https://www.couponami.com/business/microsoft-copilot-for-hr-teams-prompts-workflows-agents",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bf0cbccd47e6cf42",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI HR agents: no-code HR automation on ChatGPT and more [EN]",
-   "url": "https://www.couponami.com/business/ai-hr-agents-no-code-hr-automation-on-chatgpt-and-more-en",
-   "published": "2026-11-25T18:18+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "d731e12b5a3333a1",
    "source": "新聞",
    "category": "優惠",
@@ -2834,18 +2558,6 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
-  },
-  {
-   "id": "0d1f533f75ebf219",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "小米618最低55折！POCO M8s 5G同步亮相　618萬蝦幣這樣拿",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q28tZ0xKQWpnS0x6NHBoQWZHRXRZUkpjMjVKcng4aUdQTVJhZ09aZ1Zzc2wzdjl1NTNJcElhQ0p3bDhjYnp5ZtIBTEFVX3lxTFBrLTBaT2hpWXYzVEg2V2s3UzdCVnVwT2YyUGIwc0xhdzJkOTdYN2xuUHRqZ04tdnQzNWRlVVQyQzU5VUhwUmtiazFoUzE?oc=5",
-   "published": "2026-11-24T23:25+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "7742bc4c5fd6c475",
