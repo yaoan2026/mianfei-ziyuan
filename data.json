@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T04:05+08:00",
+ "updated": "2026-12-02T06:49+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
    "count": 46
   },
   "中文課程/講座": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
@@ -34,7 +34,7 @@
    "tag": "3C",
    "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-02T02:26+08:00",
+   "published": "2026-12-02T05:19+08:00",
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
@@ -980,9 +980,9 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀 7堂學AI應用/防騙/創意用法（附報名方法）",
    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
-   "published": "2026-12-01T16:25+08:00",
+   "published": "2026-12-01T16:20+08:00",
    "expires": null,
    "extra": "myTV SUPER",
    "src": "中文課程/講座"
