@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T16:32+08:00",
+ "updated": "2026-12-01T19:22+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 42
+   "count": 44
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 8
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 6
+   "count": 7
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,78 @@
   }
  },
  "items": [
+  {
+   "id": "141cc93507c74c54",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The Complete Claude Code Masterclass [2026]",
+   "url": "https://www.couponami.com/business/mastering-claude-code",
+   "published": "2026-12-01T19:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b22c8b2f0a6962fb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Certified Developer Foundations (CCDV-F) Exam Prep 26",
+   "url": "https://www.couponami.com/development-tools/claude-certified-developer-foundations-ccdv-f-certification",
+   "published": "2026-12-01T19:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d0a458ef5d50bfb7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "FTK Imager for Digital Forensics: Practical Investigation",
+   "url": "https://www.couponami.com/business/ftk-imager-for-digital-forensics-practical-investigation",
+   "published": "2026-12-01T19:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "790a7a366993e4a9",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "香港大學長者免費AI課程！7堂掌握AI應用與辨識陷阱 完成可獲頒證書！",
+   "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQbDR6RVVlNnNEaG0xNHlJZmx3ZWxfb1puTEpuRWNXS3NmY3RFdDRoNWxkQUVUTlJHeTBpaWsxbkF0b2ZsQlhsWjdxTEZaR0dGRnNWWXZHNlZJckR5cG82M2JtQnJrRTRFMW50VGFCNHpWZW5lc2ZEdnVjNFVORDVnMV9VQWdDRkI3bHBtZHE0THJ2S0FtbFpDbzBQaWRBdHpWWm1QMzJGaTIzMTlxU0lyajdrQkNCNnZzX2g0TWdrYUZNYVlXOUxSaE5za294eFRzdThCY1g5VjZoRl90aVNXeFZvbERYNnEyM2ZYMG0yMlFrTnVlVGJaM2trTTB5X0thZktUTWFsTDRUVXh1WnlaQzQ1ZWJ1VHhIc3Q4UU00ZGFSVVE5SzhRZEpEQWJhcDNQUWJHZDVsa1dQcnZvTzU5a2UtcXgzSFBmQWRLWWFXSmIxYjQ3NDVfLUVJZ096SWYwM3dqZzFuMDRKemlRV0dEeTRCTUdDYlNVRUREd3BSMG1adWdKbHRVdXFPd21JU0tGMGduYzZDRkl2UEs0RkpNZmFXdGtNM3gtLXpKdg?oc=5",
+   "published": "2026-12-01T17:18+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-01T17:05+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "3c7a57c67fa88c11",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+   "published": "2026-12-01T16:44+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：蝦皮"
+  },
   {
    "id": "bccfb7963c69be5d",
    "source": "Udemy",
@@ -532,6 +604,30 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "350fbb6422e4bf23",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
+   "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
+   "published": "2026-12-01T16:25+08:00",
+   "expires": null,
+   "extra": "myTV SUPER",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "5bc41206744b5571",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五Day10省1.3萬！SONY 75吋電視降價、黃金鎖現省5000元",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhWWJ5eE96eWptMnI3aTFoak4xajJiRlJZd1poRXpDZXNzSmJweHBETTZKdURnaHRBVlVaRFFZakc3anUxSW1sRjVpakwzNDVvZnfSAVJBVV95cUxQYVlieXhPenlqbTJyN2kxaGpOMWoyYkZSWXdaaEV6Q2Vzc0picHhwRE02SnVEZ2h0QVZVWkRRWWpHN2p1MUltbEY1aWpMMzQ1b2Z3?oc=5",
+   "published": "2026-12-01T16:16+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "c36f86f59aafe0b6",
    "source": "新聞",
    "category": "優惠",
@@ -556,6 +652,30 @@
    "src": "新聞：3C"
   },
   {
+   "id": "98e9b81afef58e61",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "台中銀行攜手燦坤3C家電推出「幸福居樂・雙重禮遇優惠活動 | 產業動態 | 商情",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUY0ItbGYyT1NCWXhsOTdiblc3Zl80RmJvYUxxeXUwZVJoeUlQU0JiXzVGSXpIeWtVT3UyN2VsLWdfSXJNeFc1eXB3cWFhU1VXOThMeEFvUXRoZEYyS0VfTVl3MTA2dURFRE9SUXRRTzdxU3ljanc?oc=5",
+   "published": "2026-12-01T16:01+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "5373522f5094f6be",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "買Pixel 11 Pro優惠逾2.2萬元！中華電信獨家送Google AI Pro半年",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nSHBPNWpscHJ6MmRyS3VzMWJTamQwMmhWN3JGUFJKbFpXNk41c3VvNk5kS2VjdjJDeGxWUFBEaG85TmVIT1dReUJ0VGrSAUxBVV95cUxNZ0hwTzVqbHByejJkckt1czFiU2pkMDJoVjdyRlBSSmxaVzZONXN1bzZOZEtlY3YyQ3hsVlBQRGhvOU5lSE9XUXlCdFRq?oc=5",
+   "published": "2026-12-01T16:00+08:00",
+   "expires": null,
+   "extra": "自由電子報3C科技",
+   "src": "新聞：3C"
+  },
+  {
    "id": "4b4ee2acffb27acd",
    "source": "新聞",
    "category": "優惠",
@@ -565,18 +685,6 @@
    "published": "2026-12-01T15:43+08:00",
    "expires": null,
    "extra": "壹電視",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "35b057aaead263fd",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-01T14:04+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
    "src": "新聞：3C"
   },
   {
@@ -650,18 +758,6 @@
    "expires": null,
    "extra": "富聯網",
    "src": "中文課程/講座"
-  },
-  {
-   "id": "3c7a57c67fa88c11",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
-   "published": "2026-12-01T06:30+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "74d0d056e5d7ea14",
@@ -2135,18 +2231,6 @@
    "title": "AI Ethics-Responsible Use (intro course for all learners)",
    "url": "https://www.couponami.com/business/ai-ethics-responsible-use-intro-course-for-all-learners-g",
    "published": "2026-11-26T21:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "debf18fb09cf780a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "DeepSeek AI Masterclass: AI Search, Insights & Productivity",
-   "url": "https://www.couponami.com/machine-learning/deepseek-ai-masterclass-ai-search-insights-productivity",
-   "published": "2026-11-26T18:18+08:00",
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
