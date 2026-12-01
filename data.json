@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T09:51+08:00",
+ "updated": "2026-12-01T13:10+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 22
+   "count": 13
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 8
+   "count": 4
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "dd7ea80395dc3d18",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT: Earning Money With ChatGPT - Easy Way For Beginners",
+   "url": "https://www.couponami.com/business/chatgpt-earning-money-with-chatgpt-easy-way-for-beginners",
+   "published": "2026-12-01T13:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2a1566e71fe66c3b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "A.I Marketing Unleashed- Beginner to Pro",
+   "url": "https://www.couponami.com/marketing/ai-marketing-unleashed-beginner-to-pro",
+   "published": "2026-12-01T13:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-01T11:04+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
   {
    "id": "0813da8bf3724481",
    "source": "Udemy",
@@ -64,16 +100,16 @@
    "src": "中文課程/講座"
   },
   {
-   "id": "35b057aaead263fd",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-01T08:08+08:00",
+   "id": "beb459a8090e8cdb",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "股票",
+   "title": "【免費台股講座】台北12/1、高雄12/8登場",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2pkX09RalVZQlc0SzVCMFhCS3lWNnZSWldNQVh2MXFQa0g5d0d2WlNtejU2YktMeVNhZ0l2Y2xWQjk4bEh0a3l3RW8yTWdhYV8xTUlmS3J5QjRnZjAzQ25qdjg2Zzcyc3dmTFJKYnh6ODZwN0R4OER4RGVCWHhSX3VNSWt6ZW10?oc=5",
+   "published": "2026-12-01T09:16+08:00",
    "expires": null,
-   "extra": "蘋果仁",
-   "src": "新聞：3C"
+   "extra": "富聯網",
+   "src": "中文課程/講座"
   },
   {
    "id": "3c7a57c67fa88c11",
@@ -241,6 +277,18 @@
    "published": "2026-11-30T18:07+08:00",
    "expires": null,
    "extra": "newsdaily.tw",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "59ee17e01f92e341",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五12/1最殺優惠來了！PS5、黃金手鍊、筆電等都降價",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNeE0ya0lzb1ZsYmVSNkxoYU1Ma2lKRV9HNTMtYW9KOFJFVnhEcHcyY2R2cmdGM0s1UUlRbWNFSzFjWEpqbmU1MmxnNWxQaXhEdDk4d2NxTHhVbHNYZV9naG01WFcxT041eG1udVdPMl91eEtnYldBYmhJYUI4VHhwdXZsVS04Y09FNmotMUp5UDhOdFRaRzNlOHdEa25MVGN6Y3RHRzMxUUdzYnJ2TGxxWUpBalhhWkNvVVRSaXJXNVQ1NjBBQ056NEpRNi1PTFZseWVheVY4RXE0eEpMUnFaQVdlLVpQZ0FhSHZUMXFkdVBseDhxQThxc0g3c1V5TTVUQ1F6RDVSLUk5M1ZMd2lEU2E1bmY2bk5JVFlLbzlmdzVWeGtoODRUQXlxaWdCZzNpbUtNZm9ZTlpiNFBpdmtfN0VzZ194ZmxNUUdQYy16cw?oc=5",
+   "published": "2026-11-30T18:07+08:00",
+   "expires": null,
+   "extra": "LIFE 生活網",
    "src": "新聞：3C"
   },
   {
