@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T22:12+08:00",
+ "updated": "2026-12-02T00:59+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 41
+   "count": 45
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 8
+   "count": 14
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,258 @@
   }
  },
  "items": [
+  {
+   "id": "ae9d69f49148bb7c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Managers",
+   "url": "https://www.couponami.com/business/ai-for-product-managers-z",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ae20c23d4e1358fb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Scrum Masters",
+   "url": "https://www.couponami.com/business/ai-for-scrum-masters",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "36480d976b00acce",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "CV for Developers using ChatGPT: Land Your Next Tech Job",
+   "url": "https://www.couponami.com/business/cv-for-developers-using-chatgpt",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "64f090f3db0ab406",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Analysts",
+   "url": "https://www.couponami.com/business/ai-for-business-analysts-z",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1810614205334185",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Management & Innovation",
+   "url": "https://www.couponami.com/business/ai-for-product-management-innovation-r",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "926dc5e50ed5bd21",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.couponami.com/business/chatgpt-for-product-owners",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f60ca21863e96488",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.couponami.com/business/presentations-with-chatgpt-aec",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "87c92ed55052683a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "url": "https://www.couponami.com/business/build-product-management-deliverable-portfolio-using-chatgpt-aec",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d6242e2b3a60f138",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Owners",
+   "url": "https://www.couponami.com/business/chatgpt-for-product-management-innovation-h",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5a5a4518eea53565",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "url": "https://www.couponami.com/business/build-product-management-deliverable-portfolio-using-chatgpt-o",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "7733972306c9bece",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Complete Resume Masterclass for Developers Using ChatGPT",
+   "url": "https://www.couponami.com/personal-development/complete-resume-masterclass-for-developers-using-chatgpt",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bb1cedabdeb21bc0",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Analysts",
+   "url": "https://www.couponami.com/business/ai-for-business-analysts",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "923a18798a8d4a60",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Management & Innovation",
+   "url": "https://www.couponami.com/business/ai-for-product-management-innovation",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c888717d3e70284b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "PowerPoint Business Presentations with ChatGPT Generative AI",
+   "url": "https://www.couponami.com/business/powerpoint-business-presentations-with-chatgpt-generative-ai",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "67d1dcd868e5627c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentation Expert: AI & GPT, Pitch Decks, Business Speech",
+   "url": "https://www.couponami.com/business/presentation-expert-ai-gpt-pitch-decks-business-speech",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c38a38cc78714b43",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.couponami.com/business/presentations-with-chatgpt",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5ff885340ac1f391",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT and Generative AI in Business, Management, Marketing",
+   "url": "https://www.couponami.com/business/chatgpt-and-generative-ai-in-business-management-marketing",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "98d4212cf01d8b97",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management & Innovation",
+   "url": "https://www.couponami.com/business/chatgpt-for-product-management-innovation-aec",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "900dd067897fc019",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.couponami.com/business/chatgpt-for-product-management",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "76f466fe775b0c3e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Business Analysts",
+   "url": "https://www.couponami.com/business/build-product-management-deliverable-portfolio-using-chatgpt",
+   "published": "2026-12-02T00:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-01T23:33+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
   {
    "id": "03acc61c513d45e7",
    "source": "Udemy",
@@ -112,6 +364,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "4102110a3fc26f07",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "歲末換新迎好運！CAESAR凱撒衛浴限時優惠開跑指定智慧馬桶現折萬元購買再抽iPhone 18 Pro等Apple系列人氣好禮",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wcFNvZEN1VWdhUmlaRTJ3NG9iTWk5SFFDUVNyQUw1QnQ0dnhRQVllSE5PMjVkanFDZmNWdU5EV1E1TV9VLTFQbmkzRGNMUFdUSGc?oc=5",
+   "published": "2026-12-01T21:25+08:00",
+   "expires": null,
+   "extra": "蕃新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "c4f40058b106d4df",
    "source": "新聞",
    "category": "優惠",
@@ -121,18 +385,6 @@
    "published": "2026-12-01T20:53+08:00",
    "expires": null,
    "extra": "瘋先生",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "35b057aaead263fd",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-01T20:14+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
    "src": "新聞：3C"
   },
   {
@@ -170,6 +422,30 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "f099389612989064",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "影音／GTA6熱度爆表！美式賣場PS5省4200元 全台門市一早湧人龍搶購",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82X2ZJN2l6dFRNTVNFVTM4c3dIZVZKempDY054emxEZ05sVlk0VkhicVl0Mzc5UHRCSmNFTENQeHh6MmxVYU9BOWhCYzRtZw?oc=5",
+   "published": "2026-12-01T17:59+08:00",
+   "expires": null,
+   "extra": "TVBS新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8acbf2091614cc88",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "friDay購物雙12「年終犒賞季」開跑下殺３折起！ iPhone 18 Pro／Duo最高省近萬元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44aHB4WV9odkNYNzF2ZW1DRjdLMTZIeEJSVDBZUDlMd1BManl0eVk3MEdrZkR3RXFMRmIwYUNqYi1iRmxwUExXcg?oc=5",
+   "published": "2026-12-01T17:42+08:00",
+   "expires": null,
+   "extra": "台灣民眾電子報",
+   "src": "新聞：3C"
   },
   {
    "id": "790a7a366993e4a9",
@@ -781,6 +1057,18 @@
    "published": "2026-12-01T15:43+08:00",
    "expires": null,
    "extra": "壹電視",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8810b1c618d67e89",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五Day9又搶瘋了！PS5開門1分鐘完售　黃牛轉手要賺4300元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00VUNFT25TWlFMcmNWS0w2MlRSenpvTGx2N2tReGFTbUdXcnk3R2g1NUNsajhycHVJS01VQ3BCeENSeTRNS1kzRXlJYkvSAVJBVV95cUxQWnk3d1hSUkdoZUJCNnhmakxCOFlmM0dhTTgxQ2pBb21tME1MbU4wdDMzUWktODRYdS1MUHhfYUVKb1NUSnJvc0ZOS1lLX0FIa0dR?oc=5",
+   "published": "2026-12-01T13:55+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
   },
   {
@@ -2294,18 +2582,6 @@
    "expires": null,
    "extra": "中華新聞雲／中華日報",
    "src": "新聞：3C"
-  },
-  {
-   "id": "be6f9a79788759ed",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Investing in Africa - Key factors for Investors to consider",
-   "url": "https://www.couponami.com/business/investing-in-africa-key-factors-for-investors-to-consider",
-   "published": "2026-11-27T00:12+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "41ef526813c2f5d9",
