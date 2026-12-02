@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T22:18+08:00",
+ "updated": "2026-12-03T01:08+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 20
+   "count": 17
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 7
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 14
+   "count": 16
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "be6f9a79788759ed",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Investing in Africa - Key factors for Investors to consider",
+   "url": "https://www.couponami.com/business/investing-in-africa-key-factors-for-investors-to-consider",
+   "published": "2026-12-03T01:08+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "aacd92dc135af870",
    "source": "Udemy",
@@ -146,18 +158,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "6a4db95e0ce2b402",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Google新旗艦Pixel 11 Pro現折8110元 內建12GB記憶體、支援Hilight光效、最高120倍變焦",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iTkRyem9jNDFVbUItR3pfWW5qTF9YRzJLUGtzNjZsNVh6UGFNN3RSNVVjWUJ2THFZUlUtMjlPYnFfRVc4QlNYTm5zdW50UQ?oc=5",
-   "published": "2026-12-02T18:46+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "83050cd0003a541f",
@@ -1280,7 +1280,7 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀 7堂學AI應用/防騙/創意用法（附報名方法）",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
    "published": "2026-12-01T16:20+08:00",
    "expires": null,
@@ -1430,6 +1430,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "6a4db95e0ce2b402",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Google新旗艦Pixel 11 Pro現折8110元 內建12GB記憶體、支援Hilight光效、最高120倍變焦",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iTkRyem9jNDFVbUItR3pfWW5qTF9YRzJLUGtzNjZsNVh6UGFNN3RSNVVjWUJ2THFZUlUtMjlPYnFfRVc4QlNYTm5zdW50UQ?oc=5",
+   "published": "2026-12-01T13:07+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "0813da8bf3724481",
