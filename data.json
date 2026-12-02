@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T01:08+08:00",
+ "updated": "2026-12-03T03:59+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 17
+   "count": 27
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 7
+   "count": 9
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 16
+   "count": 17
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,210 @@
   }
  },
  "items": [
+  {
+   "id": "680f38c76d207b26",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Loop Engineering for Agentic AI",
+   "url": "https://www.couponami.com/business/loop-engineering-for-agentic-ai",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b98ecd8624decc3f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "LLM & Generative AI Security: Protect AI Applications",
+   "url": "https://www.couponami.com/machine-learning/llm-generative-ai-security-protect-ai-applications",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3edd9ee11810ddac",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Cybersecurity: Build Your AI Security Analyst",
+   "url": "https://www.couponami.com/network-security/ai-for-cybersecurity-build-your-ai-security-analyst",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "13530a35d15737c5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Certified Chief Data & AI Officer (CDAIO) Executive Mastery",
+   "url": "https://www.couponami.com/business/chief-data-ai-officer-cdaio-executive-mastery",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d4033ad97f97b31f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AB-210 Microsoft Dynamics 365 Sales AI Consultant Associate",
+   "url": "https://www.couponami.com/business/ab-210-microsoft-dynamics-365-sales-ai-consultant-associate-q",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6175e3f7f3347e2f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning Foundations",
+   "url": "https://www.couponami.com/machine-learning/machine-learning-foundations",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "beb108e3f74ef42c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Leaders",
+   "url": "https://www.couponami.com/business/ai-for-business-leaders-r",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c2fca5acbe27b53b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Governance and Security",
+   "url": "https://www.couponami.com/business/ai-governance-and-security",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "84d1739fef016198",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Generative AI for Productivity",
+   "url": "https://www.couponami.com/development-tools/generative-ai-for-productivity",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0069effc76da8c62",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Foundations for Professionals",
+   "url": "https://www.couponami.com/machine-learning/ai-foundations-for-professionals",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6df58a1cd660e9db",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Agents for Business: Build AI Employees",
+   "url": "https://www.couponami.com/machine-learning/ai-agents-for-business-build-ai-employees",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "dc46980d511b5318",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Business Analytics with AI: ChatGPT, Claude, Gemini, Copilot",
+   "url": "https://www.couponami.com/machine-learning/business-analytics-with-ai-chatgpt-claude-gemini-copilot",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4c29076ae264e9e2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Advanced RAG Engineering: Build Production-Ready Enterprise",
+   "url": "https://www.couponami.com/machine-learning/advanced-rag-engineering-build-production-ready-enterprise",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "764aa679b6f20ee0",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "100 Projects to build Forward Deployed Engineers Portfolio",
+   "url": "https://www.couponami.com/machine-learning/100-projects-to-build-forward-deployed-engineers-portfolio",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "38a17f69edb43570",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Work: Generative AI, Prompting & Productivity",
+   "url": "https://www.couponami.com/business/ai-for-work-generative-ai-prompting-productivity",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "067336d7101a7133",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered SOC Analyst Bootcamp: AI Security Operations",
+   "url": "https://www.couponami.com/machine-learning/ai-powered-soc-analyst-bootcamp-ai-security-operations",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "81f53023632041bd",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Forward Deployed Engineering: Build and Lead AI Teams",
+   "url": "https://www.couponami.com/business/forward-deployed-engineering-build-and-lead-ai-teams",
+   "published": "2026-12-03T03:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "be6f9a79788759ed",
    "source": "Udemy",
@@ -62,6 +266,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "34cbf4bb5dfc4022",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 12 月 1 號，巴郡發公告：名譽主席巴菲特安詳離世，享年 96 歲。公告由巴郡官方發出，董事會主席侯活·巴菲特同行政總裁阿貝爾分別致敬。阿貝爾話，巴菲特最想人記住嘅身份，唔係「股神」，係「老師」。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #巴菲特 #盛事之都 #巴郡 #侯活巴菲特 #阿貝爾  #股神 #盛事經濟 #雪球效應 #複利 #港股 #美股 #樓市",
+   "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxPQ1VEZDhHTDlqdWVTaUxvQV9NTEswSHBVMkxQRWo4TnlvZGcyODBjeWp5M3A4bzZkMHc0bElWaXdYTE5pTzl0TThBMXFDUVEtVWJOMHd4SHg2YUdEaFdUWnN2cnVBbElEYkhGZ1pJYlhXdUgxTnE2QnJ1VElaa1QxUFdBdmtaS3JTNi1qcFlPSWtWRnJ6RlVEOHFzT1FlUklmY0Fmb2hxQ0FCdHZOY2w3X1lxai0tel9LVzhya0RUZ0lDckFlWmtmRUFLZ1ljcjNqOWpFdmF3amRBREdTcEh2VC1Sc2lpTlJfRklnSXNfcTFHWnJMTG1GSHp4M0l0SkE5eHRlMTZtR1F2SmNpbC1rb21hdk10LUZxME1nY2VYbERTNXV4bmZrbGt2NW1oVUFZdG5vZEo5MWZERGMzLVRYWHVjZURwWGJfTGNGcjRTNUtpQVpnMXlXdDhMOURuZlNicnZVdk9pMUR3MnF3eGlTbWk4aHJvU1pTbDNlSWU5S0JsLXZfZWNPM0g4SHNjTHZmandLX0pPSWFwVU9EZ2otUWRMOUZIMXpFZFZSSkxtSHFfb1Y0ZmgyRlNZNkpLXzlEdjNkanpWakhGNzNfdGhrUU5uLThVMjJJRS1Ia3M5R1g0Rm8wYzZ4dTdTV3dKc0V4d2FlcjcyQmliYUZIZzRGQThyaHFFWUR0RWprTktReFQ3T3k4aGc2WlFadUZOSWZXRE0ybERhTy1nSEs1QjFrc2ZlSFJ5aW5pbTVvdDBRV2RFVXdwcThGdXpISUlxY3VCZUZLbzJhZGt5R3d2MzdNSWJxZm1sTl9wQmJlb09zOXp4Y3NzVEhLR09JS0RpOHhpNVJaNmFqUkFVbk1GX3hjM2J4dVBOU0RncmpDN1NkUlliOWdNWUNzTWI4SFNxVVZDOExUTWJ0cGYyUml2WmlWYzlmY0xOd3BNZ1B4V1BGMUF3SmVNWWtvZE5YVHFZZ3AwcTlURC02NVEyTTdrTl96b2pGdENZSWtxYkJxbnJMeHhoVWZUeXYyOUY5TDRSekNNRHNxTE02eHNkTlJhS05HVDlkaVhzRlA2NVZ6cEY5WFZyX3lsekY3LV9nQWhVMW9ZR2hwSllFZzBsbl9IanAwSm9SSGgyZ2hXaEoxWXFQd3U4Q21Lb3JmZGRQbUR2bTJJTU5VVlBmWW1MaGRUM0ZkRVpwblQ2QjBOeTFwdzlvQl9FTGZFSlUydlQ5Z05RaWcwQ19LQUlxWlMxX1F6WmdjZl8yekxEVU1IYmF5QUJlUHJSZEJpZ2JJ?oc=5",
+   "published": "2026-12-02T22:00+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
   },
   {
    "id": "1f95fb56fb828dec",
@@ -1316,7 +1532,7 @@
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "台中銀行攜手燦坤3C家電推出「幸福居樂・雙重禮遇優惠活動 | 產業動態 | 商情",
+   "title": "台中銀行攜手燦坤3C家電推出「幸福居樂・雙重禮遇」優惠活動 | 產業動態 | 商情",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpRlI3X2ptY3Q3NTY2eGtxbi01VEF2UTJmOHVPYmhoc2tCSGd0MThKN1BiOVZ4djNJd0tsNjhjQTFrbGZpalBWUUlNOG5RVUJyUDRWbF95VG45bkE?oc=5",
    "published": "2026-12-01T16:01+08:00",
    "expires": null,
@@ -2654,18 +2870,6 @@
    "expires": null,
    "extra": "卡優新聞網",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "f7a3575af5c7be21",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "5 Days 5 Machine Learning Projects From Scratch",
-   "url": "https://www.couponami.com/machine-learning/5-days-5-machine-learning-projects-from-scratch",
-   "published": "2026-11-28T03:03+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "d4bf5bff775e4cc8",
