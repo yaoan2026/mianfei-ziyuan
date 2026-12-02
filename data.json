@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T19:21+08:00",
+ "updated": "2026-12-02T22:18+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 18
+   "count": 20
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 19
+   "count": 14
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,30 @@
   }
  },
  "items": [
+  {
+   "id": "aacd92dc135af870",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering AI Agents: Architecture & Strategy",
+   "url": "https://www.couponami.com/development-tools/mastering-ai-agents-architecture-strategy",
+   "published": "2026-12-02T22:18+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c125814f9d584e13",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Customer Experience: VoC, Journeys & Personalization",
+   "url": "https://www.couponami.com/business/ai-for-customer-experience-voc-journeys-personalization",
+   "published": "2026-12-02T22:18+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "1f95fb56fb828dec",
    "source": "Udemy",
@@ -133,18 +157,6 @@
    "published": "2026-12-02T18:46+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "35b057aaead263fd",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-02T17:15+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
    "src": "新聞：3C"
   },
   {
@@ -1324,6 +1336,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-01T16:00+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
    "id": "5373522f5094f6be",
    "source": "新聞",
    "category": "優惠",
@@ -1466,6 +1490,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "f11332b504261cc2",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五Day10優惠商品！4K大電視省1.34萬、黃金鎖包便宜5千…網購8800折880，黑鑽卡黑五回饋14天攻略",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGVTNTdwcTZwVTkwN0VSaGdPOFRCczVzdkF1ZEZ0Y05wcmllYnBjdnQ0Mk1yNG10dlhSMmkxaFMzYjg0bThzSVFXT1JRQnkzSVR4Q09WQ3ZZVXc5M19kUjFnZTM4TG1VaWVlXzNkdDRyQTc2LVJaNWxaOHBwa01JdQ?oc=5",
+   "published": "2026-12-01T02:35+08:00",
+   "expires": null,
+   "extra": "今周刊",
+   "src": "新聞：3C"
   },
   {
    "id": "0b8c67e50b31c8de",
