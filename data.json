@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T16:32+08:00",
+ "updated": "2026-12-02T19:21+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 29
+   "count": 18
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 9
+   "count": 6
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 18
+   "count": 19
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,138 @@
   }
  },
  "items": [
+  {
+   "id": "1f95fb56fb828dec",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Master Python for Data Science, Machine Learning, Automation",
+   "url": "https://www.couponami.com/machine-learning/master-python-for-data-science-machine-learning-automation",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5c5f88e9fa373c57",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Learn AI Python Machine Learning Data Science Big Data",
+   "url": "https://www.couponami.com/machine-learning/learn-ai-python-machine-learning-data-science-big-data",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bf0cbccd47e6cf42",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI HR agents: no-code HR automation on ChatGPT and more [EN]",
+   "url": "https://www.couponami.com/business/ai-hr-agents-no-code-hr-automation-on-chatgpt-and-more-en",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d0a8bcd902f00d99",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Advanced OSINT: Find Anything, Search & Investigate Online",
+   "url": "https://www.couponami.com/business/advanced-osint-find-anything-search-investigate-online",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a8333a17a91007c2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Readiness & Data Literacy: The Future of Work",
+   "url": "https://www.couponami.com/business/ai-readiness-data-literacy-the-future-of-work",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "aaf3b5e16cb007cb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Governance for Product, Legal & Technology Leaders",
+   "url": "https://www.couponami.com/business/ai-governance-for-product-legal-technology-leaders",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "73bef75cf1be368a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Certified Associate Foundations (CCAO-F) Exam Prep 26",
+   "url": "https://www.couponami.com/machine-learning/claude-certified-associate-foundations-ccao-f-exam-prep",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f3f0a2ffcbf3aa59",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Shadow AI Governance: Practical Implementation Guide",
+   "url": "https://www.couponami.com/business/shadow-ai-governance-practical-implementation-guide",
+   "published": "2026-12-02T19:21+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6a4db95e0ce2b402",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Google新旗艦Pixel 11 Pro現折8110元 內建12GB記憶體、支援Hilight光效、最高120倍變焦",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iTkRyem9jNDFVbUItR3pfWW5qTF9YRzJLUGtzNjZsNVh6UGFNN3RSNVVjWUJ2THFZUlUtMjlPYnFfRVc4QlNYTm5zdW50UQ?oc=5",
+   "published": "2026-12-02T18:46+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-02T17:15+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "83050cd0003a541f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 Pro四萬元有找！好市多黑五限時特價 網友評價兩極",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pbm5fWjZ6OXQyb2RJQk12aGZsNUpfLTM5TlI1QTRuTENiQll0XzNiczZYbFdVVjk0N3ZTNHVJWFFJRjdvYXc1dkxlUmRnUQ?oc=5",
+   "published": "2026-12-02T17:15+08:00",
+   "expires": null,
+   "extra": "TVBS新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "c39c18557e230ec1",
    "source": "Udemy",
@@ -52,15 +184,15 @@
    "src": "新聞：3C"
   },
   {
-   "id": "35b057aaead263fd",
+   "id": "cb09ef97473688ee",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-02T14:12+08:00",
+   "title": "蘋果HomePod mini 2新品折391元 支援聲波光暈與Siri AI 尾牙採購可考慮 #導購推薦 (254510)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lcVlic0Mtd0E1YmJHYjQ5MnBwNkVrZEZSVVNCVnY0eWlnb2hIMnkwSVJvRzR6aTdnQnN3czBVM1V2WVhHZ0VLR0F4VVRmdw?oc=5",
+   "published": "2026-12-02T14:04+08:00",
    "expires": null,
-   "extra": "蘋果仁",
+   "extra": "Cool3c",
    "src": "新聞：3C"
   },
   {
@@ -86,6 +218,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "f8195ed150afa0c8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五iPhone 18特價！規格、比官網省4900元　12/2優惠清單",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TT05GeTdBcUFqejd3Z1hMTWtVd3RZNGI1TVIwWDNMSDlXcnY5dFBuUDN0dGxjbktHa1RhWFFXWlg4elctbnUxWDBSN01DNUl6N0HSAVJBVV95cUxPU09ORnk3QXFBano3d2dYTE1rVXd0WTRiNU1SMFgzTEg5V3J2OXRQblAzdHRsY25LR2tUYVhRV1pYOHpXLW51MVgwUjdNQzVJejdB?oc=5",
+   "published": "2026-12-02T13:05+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
   },
   {
    "id": "c16623f8b848a832",
@@ -506,6 +650,18 @@
    "expires": null,
    "extra": "蕃新聞",
    "src": "新聞：3C"
+  },
+  {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-01T20:59+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "c4f40058b106d4df",
@@ -1112,7 +1268,7 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀 7堂學AI應用/防騙/創意用法（附報名方法）",
    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
    "published": "2026-12-01T16:20+08:00",
    "expires": null,
@@ -1216,6 +1372,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "c0da3d8364a15452",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五Day9又搶瘋了！PS5開門1分鐘完售　黃牛轉手要賺4300元",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaeTd3WFJSR2hlQkI2eGZqTEI4WWYzR2FNODFDakFvbW0wTUxtTjB0MzNRaS04NFh1LUxQeF9hRUpvU1RKcm9zRk5LWUtfQUhrR1HSAVJBVV95cUxQWnk3d1hSUkdoZUJCNnhmakxCOFlmM0dhTTgxQ2pBb21tME1MbU4wdDMzUWktODRYdS1MUHhfYUVKb1NUSnJvc0ZOS1lLX0FIa0dR?oc=5",
+   "published": "2026-12-01T13:55+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "dd7ea80395dc3d18",
    "source": "Udemy",
    "category": "課程",
@@ -1238,18 +1406,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "6a4db95e0ce2b402",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Google新旗艦Pixel 11 Pro現折8110元 內建12GB記憶體、支援Hilight光效、最高120倍變焦",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iTkRyem9jNDFVbUItR3pfWW5qTF9YRzJLUGtzNjZsNVh6UGFNN3RSNVVjWUJ2THFZUlUtMjlPYnFfRVc4QlNYTm5zdW50UQ?oc=5",
-   "published": "2026-12-01T13:07+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "0813da8bf3724481",
@@ -1406,18 +1562,6 @@
    "expires": null,
    "extra": "經濟日報",
    "src": "新聞：3C"
-  },
-  {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-11-30T19:45+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "d640b3f36a0f08d7",
@@ -2534,66 +2678,6 @@
    "expires": null,
    "extra": "LINE TODAY",
    "src": "新聞：3C"
-  },
-  {
-   "id": "532d9522533fb0fd",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for HR AI Powered Automation Talent Management [EN]",
-   "url": "https://www.couponami.com/business/chatgpt-for-hr-and-recruiters-12-academic-hours-200-tools",
-   "published": "2026-11-27T18:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "db38d7480c3686e9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "RecruitGPT Master AI + ChatGPT for Recruiting Sourcing [EN]",
-   "url": "https://www.couponami.com/business/recruitgpt-master-ai-chatgpt-for-recruiting-sourcing",
-   "published": "2026-11-27T18:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "58c06508c345ad84",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Future of Work: AI, Automation and the Human Advantage",
-   "url": "https://www.couponami.com/business/robots-and-hr",
-   "published": "2026-11-27T18:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "62515fafc1b00278",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Cryptocurrency Trading - Technical Analysis",
-   "url": "https://www.couponami.com/business/cryptocurrency-trading-technical-analysis",
-   "published": "2026-11-27T18:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "624e4a726a4a5ad7",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "BossMind. . 一本護照，四頁紙，三日時間——就將全港最慘嘅生日女主角，變成網民口中嘅「原告變被告」。11月24號，女事主喺Threads出帖喊冤；11月26號傍晚就被入境處喺藍田平田邨拉人，控告三條罪。下次再見到有人喊住話自己係受害人，你會先問證據，定先幫佢鬧人？快啲睇片先啦！\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #中大 #盛事之都 #畢業禮 #學士 #碩士  #博士 #盛事經濟 #教資會 #大學畢業 #港股 #美股 #樓市",
-   "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxPTGUtYXJwTzRManBESTF6a2xpcXJwMHNPSUxKNE4xcUZPa050emJTTUZXTjBSQmxVZ09Kc1pjWVR5M0FvV1R1M1lTUFNFYmNFMDh5dl8yLTBWT0RJcWdFMWJXSURmU0NFU19GbmF0NXN0Y3lZdWJ5SlJLampVNHVPTi1rNlFRcS1ycFFqcUpGcXl1Tm5ud2wyTGtHY3lQUXluWGFLZDctbUQ3UEdSaGJ2amUwZHdqcUk5WDFEcWU1S3NkYUNSQWRKUURKS0V2eU5mNkh4NXNsV01mX21ZejBqTFZnZWthWk9oelpFNGRKMVdZSGJjOENLLUJxSmZtM2RtMm0zMVQ0bXdMT3l2ZXRqV2Y2RmxBZ01LaEdoMW1LelhIX0x0YmNqQ01TaUQtY3Njek1wZ2Qwak1wbmdkTGJ0MEVsZ3ZZZWYtNDE3WlJSWDZfTjBpM2ZCS0l5MTdFVGFfU2hPdEVVT2Rnc3lVTFlyRjlDSzBkSjVNNDlELUt5c0k5cUFYNjNzbDlVR0N6bzI1eVhMNVVZRVN2X1dKeTRhc2FabHVCZWt6NzJrLTRWbUFJZ21mR2ZKVG1GdU5FYjUxZ0szanNoZG1XRm9GVDdWQ055Ykc5bW1mWURTcWR1UUo4RE1NX3ZSeUZOVVZJbUloc1NIckpsOFNWb2U5QUtqSjNtUi11Q0M5aUNybGtZbEZPYmNzUjMwY3lHOGdPVUtYNXdqVVF6MnhvdzhibENlTXlrcFhJak4xNS1NUVhEZmJtRkVkNzl2VHZzWWwzRUJkaHpTVmhDSDZmZjVEdmFJcVRyeWNfclhxRHUtUUlPVEtUYlJscWFUR1lWMzFJVEFkT2VjMzFLNE44djFkUVlOWHE4SkN1WUFSV05WSFU2aGdodUNTNDlyd2QzMlZ2OEhXZzFBQ3ZwZVRUb29Wd2NfNUpvMDJMUmUyTGVIa2V5LUtMQXlaYjhxMVlYWWc1MUVYZVJNUlJZVkJfQlFza2daOEVrRDBxNFVHTm1oSVBwY0UzU1A0NUJFNkZKcXpWM2ZEY3B5Rnc5cW0wcjhIQnJBTXZyUjBGY0FRbzRYZllWWmhIZXloQXNIMUV0NmxsX1BlYXoxWDZyN0VqN0wyU3V1aTdBZ2h0bjdUcnF3VFBDbjR4UW03Y0R3LTBqSGgwYXNUc3lsNTNXQ3pranpTZC11d3pKLWxtZVdjcHRxQXRxaG53Zw?oc=5",
-   "published": "2026-11-27T16:45+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
   },
   {
    "id": "c2d0b3c5a80fb94b",
