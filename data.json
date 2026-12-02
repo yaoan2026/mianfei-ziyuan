@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T06:49+08:00",
+ "updated": "2026-12-02T10:15+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 46
+   "count": 48
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 14
+   "count": 17
   },
   "PTT 禮券板": {
    "ok": true,
@@ -28,13 +28,85 @@
  },
  "items": [
   {
+   "id": "61712dea51572c4a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Automation Workflow, AI Voice Agent, Vector Database, MCP",
+   "url": "https://www.couponami.com/machine-learning/ai-automation-workflow-ai-voice-agent-vector-database-mcp",
+   "published": "2026-12-02T10:15+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6864675872372114",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Managers",
+   "url": "https://www.couponami.com/business/product-management-using-chatgpt",
+   "published": "2026-12-02T10:15+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5a9d4d3b665ad9bb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.couponami.com/business/chatgpt-for-product-managers",
+   "published": "2026-12-02T10:15+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4da010de84fbca8e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.couponami.com/machine-learning/presentations-with-chatgpt-aece",
+   "published": "2026-12-02T10:15+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c2da3e3b35309826",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management & Innovation",
+   "url": "https://www.couponami.com/machine-learning/chatgpt-for-product-management-innovation-aece",
+   "published": "2026-12-02T10:15+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "863a1eee050f7491",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "迎接GTA 6上市，MSI 4K OLED超大螢幕直降12090元，把握特價入手。 #QD-OLED (254467)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aY19EcEZtTDZfZ2xxb0Z6dmd2MGhYbGRWajdGOTlPSUtYYWt2RzBLcVR3czFHUWJuSFVvNWxHaUhlNUt6QVRDSHdxS1BYdw?oc=5",
+   "published": "2026-12-02T08:14+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
    "id": "35b057aaead263fd",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
    "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-02T05:19+08:00",
+   "published": "2026-12-02T08:06+08:00",
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
@@ -422,6 +494,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "a38bad9ed8b40ac6",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "家家寬頻年終優惠 三大方案任選 抽 iPhone Duo 等好禮 | 信傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40WHFvYkR0NmVEdTgyLXY1Z2hJQUM4YmZIM2VYbHdLWGxyVl9OV3ByNXJFTlh3YXdCa01ybjJZVDJRR2x1YkFvbHFITzFxVENvS2lmRUNB?oc=5",
+   "published": "2026-12-01T19:00+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "新聞：3C"
   },
   {
    "id": "f099389612989064",
@@ -2510,30 +2594,6 @@
    "expires": null,
    "extra": "蘋果仁",
    "src": "新聞：3C"
-  },
-  {
-   "id": "f6921f4e8fb0c161",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "股票",
-   "title": "【免費台股講座】台北12/1、高雄12/8登場",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3JCdVM4eUZLS0hLNzVDUDBQRWRfZDFGekozUlNPR2ZaRzVYdk9WWXNCU0I5dmJIUjVnaGc5VEZ5T2pNVXNDWkM1NTB0R1YyRzRsMXFBNC1EUTZrTVA2RmVwV25EWFdBNEctaEhldndrdGRwRTRLUm5Wd090c1ZQd2NqYVFHbkRB?oc=5",
-   "published": "2026-11-27T10:05+08:00",
-   "expires": null,
-   "extra": "富聯網",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "4098ee74f7970ad4",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "股票",
-   "title": "【免費台股講座】台北12/1、高雄12/8登場",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObTJuc0Z1SVRpZEMzcW1Bek1TdlhLQ042T2pxLWJ6UXUtNlM2cTg2U0hZbEtMTFVCaVpuSFAzWldaUVJzMFBsejlOTnhaSVpfVXowU2w2Uy1VemhvaV9ycXlZOFNUUnhoZnRlUHcxZnkxVlJNdUdFZWRUS3BYQ2xYWktuYi1PLXNX?oc=5",
-   "published": "2026-11-27T10:05+08:00",
-   "expires": null,
-   "extra": "富聯網",
-   "src": "中文課程/講座"
   },
   {
    "id": "053ade4ddc5c3738",
