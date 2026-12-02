@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T10:15+08:00",
+ "updated": "2026-12-02T13:12+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 48
+   "count": 28
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 17
+   "count": 18
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "c2df06bd805d361f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Grok Mastery: Programming, AI and Problem Solving Skills",
+   "url": "https://www.couponami.com/machine-learning/grok-mastery-programming-ai-and-problem-solving-skills",
+   "published": "2026-12-02T13:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-02T11:07+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "c16623f8b848a832",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "港大長者學苑最新AI課程！55歲或以上免費報讀 輕鬆掌握人工智能",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQYkg4ellVZ2xqUkpxYnVJNEE0NXlmeW12clMzOXV3cWpoTW1EU3lJUVpZWlhYeWVMSTRENWdBN3B4NGRqNHkyazNyTjlOWXd3dHlhX3ZUWWtvUEE4MGlPbjNXbWtoYUxlZFlxd0VId095TXlrdXd3YzVPRGc5NGN3LVFhN3N6UDgtV1ZneDNNWEdDaUQ3U3BCeUhlRmZuLWE3S1M4Q2hmZnprdXlHRjJtZGl2VUdLTk9lZGhFX25obHZHNDRDM2F3QXg4c2hDMlAtSm1wY1gyTWV4SXpQb3BCUnlrU256WUNsSS13UDJOMnktU3lmeFZMY2tXMnNSc1hWbXJPYmdJenVVY3ZHSWpLazFydF93c1EwNENGdkdoMml0SlpGYThYcHpYVUVJV3R3WENwWE9jX0hzM2hMTVN5N016ZkpmRVd3OFpUN2l2d3NGOTJ2bExDOGQ3OWdkN1BaRWdpSDV6R19BaHhfVnVGNEtrUm9jcmp4VWF1LWlPMFZWdGszZEdUbm9rSThfbm9sejROTEFB?oc=5",
+   "published": "2026-12-02T10:50+08:00",
+   "expires": null,
+   "extra": "星島頭條",
+   "src": "中文課程/講座"
+  },
   {
    "id": "61712dea51572c4a",
    "source": "Udemy",
@@ -97,18 +133,6 @@
    "published": "2026-12-02T08:14+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "35b057aaead263fd",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-02T08:06+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
    "src": "新聞：3C"
   },
   {
@@ -542,18 +566,6 @@
    "expires": null,
    "extra": "UHK 港生活",
    "src": "中文課程/講座"
-  },
-  {
-   "id": "3c7a57c67fa88c11",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
-   "published": "2026-12-01T16:44+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "bccfb7963c69be5d",
@@ -1466,6 +1478,18 @@
    "expires": null,
    "extra": "ETtoday新聞雲",
    "src": "新聞：3C"
+  },
+  {
+   "id": "3c7a57c67fa88c11",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+   "published": "2026-11-30T16:00+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "b9aff01772e4d088",
@@ -2570,18 +2594,6 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
-  },
-  {
-   "id": "989a3ec9b197bfc1",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Red Teaming & LLM Hacking - A Practical Guide with Labs",
-   "url": "https://www.couponami.com/business/ai-red-teaming",
-   "published": "2026-11-27T12:12+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "740f85c7dfc71bdb",
