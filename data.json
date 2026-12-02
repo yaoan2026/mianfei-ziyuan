@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02T13:12+08:00",
+ "updated": "2026-12-02T16:32+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 28
+   "count": 29
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 9
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "新聞：3C": {
    "ok": true,
@@ -28,6 +28,54 @@
  },
  "items": [
   {
+   "id": "c39c18557e230ec1",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Smart Customer Service: KYC, AML & AI Tools",
+   "url": "https://www.couponami.com/business/diving-customer-service-kyc-compliance-with-ai-chatbots",
+   "published": "2026-12-02T16:32+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b27465f1a43ee1ed",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "指定3C通路刷卡消費 分期滿額最高贈1200元",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0OHgzTGoycGhSSU5iajFLeUxzNVRua0ZwQVBYUTBQdlVLaVN1T0VDNEdUc21BM3dLME5uamZ0Q3Y4UDhIXzRPdU1WckxwQ3c0b1pmalVsd3hrSnFSZ3c?oc=5",
+   "published": "2026-12-02T15:51+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "35b057aaead263fd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
+   "published": "2026-12-02T14:12+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8a0aefb1088f5a60",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone換原廠電池現省500元！年底最後一波優惠　6代機型適用",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByV2g5TlhMQThFbWpmZDlUZzlXOTd2cGY3b1R5OVRqbUQ5cHBBZnRwSlZ4bmlLdnFUaWwwRW85dmxTQU1GVFhOTExuZUXSAUxBVV95cUxQcldoOU5YTEE4RW1qZmQ5VGc5Vzk3dnBmN29UeTlUam1EOXBwQWZ0cEpWeG5pS3ZxVGlsMEVvOXZsU0FNRlRYTkxMbmVF?oc=5",
+   "published": "2026-12-02T14:00+08:00",
+   "expires": null,
+   "extra": "自由電子報3C科技",
+   "src": "新聞：3C"
+  },
+  {
    "id": "c2df06bd805d361f",
    "source": "Udemy",
    "category": "課程",
@@ -38,18 +86,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "35b057aaead263fd",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/1 優惠清單！ASUS 筆電省 1.6 萬、PS5 省 4200 元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUXNnLXdPS0FvT3B3bURLSTluV1VkcHZGSkpLVzJoYll5QmtjMWpVXzZUblJoOXRNT09mTWpmYzZlTEVfbkxmblJ6Q1U?oc=5",
-   "published": "2026-12-02T11:07+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
-   "src": "新聞：3C"
   },
   {
    "id": "c16623f8b848a832",
@@ -1076,7 +1112,7 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀 7堂學AI應用/防騙/創意用法（附報名方法）",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
    "published": "2026-12-01T16:20+08:00",
    "expires": null,
@@ -1156,6 +1192,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "19e9beefd99405b6",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 廣州車展最貴嗰台車，唔係勞斯萊斯，係比亞迪。車頭 137 粒寶石，車標 24K 真金，車門同勞斯萊斯一樣對開，車價 208 萬——而呢個品牌，以前最出名係賣幾萬蚊嘅 F3。如果你有 208 萬，你會買呢台「坪山幻影」，定係買返架邁巴赫？\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #BYD #比亞迪 #廣州車展 #S580 #勞斯萊斯 #深圳大勞 #坪山幻影 #仰望  #仰望鼎曜 #山河鼎韻 #美股 #樓市",
+   "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxQeWNpcTFuU3A5ODFJT3c2YkRzTC1OVDQ4MmVESXBIdDVxUmlmVDBSbE52MWQ2NUozbmVvODJRTC1ObWtlM3ZfNFVuaWpvYVB1WldaRENMSldGQkZrSUh3NTAzWXNTSk8xSFY4c19xQzZjMVRhLU5MZWRZT0JzLVdyUGpZamlCbVdOWUR5N0FmLVBvVkNCdXhfRXBOSnpZeGxJNWVUTzMyR2g5Njc4OVBUVElHWEw2WE00RER1N2xMcTlDdW9HNnpzMUc2Zi1sZzBlRm40cXE3MWd0emhvU3FSVlJIYzBfUVkxWkZFU3RUMnlMNVg1Uy1Eb29DUXhiVlMydkZ1eTU2NFdic3ZiWm02cElsLXlDV1hXLVJnZE9pMGJxR0FnenVURjYzUmtzdGVSSjAzM2lYY1hDLXFpQjlaeE8wMnVZdkRXVDJwV3hULWFfYnlaU3hYbDZyYi11eDhWbDBJNkNiYlRwTmZ5UW1ZQk9iaW9oSS1vdTJ1NFFDTWJLVjhHazZfWTF0N0FGYXlvUUVCR0NkcXN6d2k4aTc3X1BiWi15cll1SEFtbzBwajJZSWZlMVRWRjhaWHhMMmhQcjh3RGpfcFlvOFVXRS12a0dIdHFSc0pUVWdheTd0TzVJU2t1bG5ZUnRZcW4zd2NSLXl2V2JjVWdOOUlKdWh0cmtGc3Nuc3BxVE5XVmpOR2F2cWNTZWpJTjRUQVFVZlJmZ1V0SDZPWFpiS1UzN0RiOFNJZVhrZFJzcFRmOUhhZ3dOSWEzbFNwUHZJbDF1MHBvRmd3S2xKc0xKaXlYMGpPMFFROTJvd3BMX0Uwb1hEVmxnVFp4bk9RUXBrUjdkSF9WN1VyNk54TTNRbVNRc0dFSEpSem9NTGtWUEo4WHlibWtnWXhpSlNkd2YxOTFNTTdBTW5IbWVlb2F0cExmWlB0NU4waTV4andJbDNiOGhBM01WQkhBV0ttU0tsLVNCZ3UwOThJdTFVNXJONHFsZHlPbW9qWDR2c1BQMHdyZm9Zd1hodDNGT191VUtSOGtRaEhzSk5NOWtGWEJEWVBzbXpZaFBqdndxVGZfNGVtbHhKV0tJZzdYalZRV0ktWFdxU3ZhckZDZnNZTDhyZFZzOGxXV21XUGFfYy1rUkhEdkp0bDZ5N0I5MTBiTk1BQWlKQXpSN0w0?oc=5",
+   "published": "2026-12-01T15:18+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "8810b1c618d67e89",
    "source": "新聞",
    "category": "優惠",
@@ -1190,6 +1238,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "6a4db95e0ce2b402",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Google新旗艦Pixel 11 Pro現折8110元 內建12GB記憶體、支援Hilight光效、最高120倍變焦",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iTkRyem9jNDFVbUItR3pfWW5qTF9YRzJLUGtzNjZsNVh6UGFNN3RSNVVjWUJ2THFZUlUtMjlPYnFfRVc4QlNYTm5zdW50UQ?oc=5",
+   "published": "2026-12-01T13:07+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "0813da8bf3724481",
@@ -1262,6 +1322,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "e859e03d16e3a4da",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 事發喺11月29號傍晚，時代廣場連卡佛。男童打爛兩件水晶擺設，總值約2,160蚊！打爛嘢要賠，天經地義。但呢位阿媽嘅解決方法，懷疑係叫個11歲仔坐喺銅鑼灣街頭，擺個紙箱，等人施捨。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #連卡佛 #盛事之都 #時代廣場 #水晶 #希慎廣場  #行乞 #盛事經濟 #港股 #美股 #樓市",
+   "url": "https://news.google.com/rss/articles/CBMiuwdBVV95cUxPUlFBT3lmN2pXdk5fR1Y3VEVoTUgydVc3d3JfSVVHaEJJLS1ZREpxQXlCNFF1MnJWY0VuRXk0R2Q2TlJvdHdrNGctc19EVDVueEdTVEFIVWU4U1d1b1pyTTRxdnRwSXVwVXdHSDd0SkxHY0hweE5aZDFSc1NRZWRSOXZVUmk5Yk1INVlnVmU2UXVSbVN2VzJ1cDk4eWcwc3dWYm9nQkRrN2RuRWlhc1o0S0JZMHVmRDlhU3JKR1NQczFTcXRJdkhNTjFhU09CZE9MMmF3LVIzTkFxY1AzY3BPRnRHZVdQYWJnNFVOaFozVldVb21GLTZ1SmFQdDVLVGt1TUpyN1g1dVRnMlZvRUNSNy1Ed2xuTWNvU1QtSGNuT1hlbmk5djFKM0VjNkR0c0ZWc3c0V0JjNjgtTUc3S25zdm1qMWlUZ015bnlTcHAteWg4a2ZqQnBPNnhEMHdwWUhGSHpLNGhHUGdxZzJjNHdpRnhtLTBuc3B0R0xvOHRXRHVwVWI5bGN3R19vdHJIMVFKYTNrT2V5YjVpR2RCUDFqRU1TQUxwLWYzUXNQRk5NLWtRaTJJazlyV0N6SWZhN2E3UTBhR2cwVmtEckc3RDFNTExJM205NDFabEZZZnVJRFdlcVMwOVhCQnlZUTFJSzgyNXBObzFSOWtGZDZTbklNVTlWWXNFMkVPU3pCYWhwOGZad3F6alFmLVlCM1NacjhtcFBwTVN1a3BnSDUycUQ2WE12dXNUSlBZXzRBMkpDS1RFeXdpTmdlOVNBQXhiMUJHRUNLWEkzWXVyVGpjbjZqUWRRUnUyblEyc1BFTkc2MWxYeEJMMUd0NDF2bUs0Mm9QY3BBM2NITXlJSy13TlZuaFhRVXhUbmJBRkRNV0kwNzd2QnNiOC1vTWdoejZXSTdJX3NhUVFVVDA0d0hBMHdLVU9qRTNRa25ZS1kzcWRqZGFTNkRLUlQ1Z1lPRFo5TWgyLThwWHJoVnpWbEg2dkY2b3Z0MGJMcnZvYjZxLTlYRHVVWkQxNTloLUEyV3pxdTctOVRNZmVJYXo0anNtNTUzb1BaODd6blVZak1URTJRUG1iS0htYXpJMFRqXzFfRXV1aHdVd214ZnNHN2habWtkYTFXLXh6VTFoOEc1RHBTckIwZHl3UFR6eXRsZkRZT0hSSVpVY3liNU5JOUJHaDJGRUtUb3h5dTRVdWI0S21UMFB6S2M3Rzl4MEk2dDJBMkViUklqS1BpMFNhVDNhZDVZYXU2RE45X1BRcWt3?oc=5",
+   "published": "2026-11-30T21:59+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
   },
   {
    "id": "ba6f254608b42400",
@@ -1538,6 +1610,18 @@
    "expires": null,
    "extra": "Yahoo股市",
    "src": "新聞：蝦皮"
+  },
+  {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-11-30T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
   },
   {
    "id": "0d1f533f75ebf219",
@@ -2558,18 +2642,6 @@
    "expires": null,
    "extra": "PChome Online 新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "65ca6853e6fc0cc9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering ChatGPT: From Beginner to AI Power User",
-   "url": "https://www.couponami.com/machine-learning/mastering-chatgpt-from-beginner-to-ai-power-user",
-   "published": "2026-11-27T15:26+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "c8cce3dfd1b81459",
