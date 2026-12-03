@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T13:17+08:00",
+ "updated": "2026-12-03T16:37+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 122
+   "count": 75
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 18
+   "count": 13
   },
   "PTT 禮券板": {
    "ok": true,
@@ -28,15 +28,327 @@
  },
  "items": [
   {
-   "id": "863a1eee050f7491",
+   "id": "65ca6853e6fc0cc9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering ChatGPT: From Beginner to AI Power User",
+   "url": "https://www.couponami.com/machine-learning/mastering-chatgpt-from-beginner-to-ai-power-user",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "803ccb1b8a1daddb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Hands-On Python Machine Learning with Real World Projects",
+   "url": "https://www.couponami.com/machine-learning/hands-on-python-machine-learning-with-real-world-projects",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "125adabfcb072008",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "DevSecOps for AI-Assisted Development: Hands-On Security",
+   "url": "https://www.couponami.com/machine-learning/devsecops-for-ai-assisted-development-hands-on-security",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8daf74d7786055f9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agentic AI Engineer Bootcamp",
+   "url": "https://www.couponami.com/machine-learning/agentic-ai-engineer-bootcamp",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "28b3a4898e7daa15",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Generative AI Engineer Masterclass",
+   "url": "https://www.couponami.com/machine-learning/generative-ai-engineer-masterclass",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "72463b48350abac6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agent Orchestration and MCP: Build Multi-Agent AI Systems",
+   "url": "https://www.couponami.com/machine-learning/agent-orchestration-and-mcp-build-multi-agent-ai-systems",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6763f780bc6a73aa",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Security Fundamentals: Secure LLMs and AI Applications",
+   "url": "https://www.couponami.com/machine-learning/ai-security-fundamentals-secure-llms-and-ai-applications",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9a10d5cea4121654",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Nuclear Engineering and AI: Reactors, SMRs and Digital Twins",
+   "url": "https://www.couponami.com/machine-learning/nuclear-engineering-and-ai-reactors-smrs-and-digital-twins",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6986384d6c5ded0d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Shadow AI: Security Risks, Policies and Governance",
+   "url": "https://www.couponami.com/business/shadow-ai-security-risks-policies-and-governance",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c701254789cad584",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "RAG for GenAI Applications",
+   "url": "https://www.couponami.com/machine-learning/rag-for-genai-applications",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c8b30332da36aecf",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Build AI Apps with Python",
+   "url": "https://www.couponami.com/machine-learning/build-ai-apps-with-python",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1501832b127fb388",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Enterprise GenAI with RAG and Agents",
+   "url": "https://www.couponami.com/machine-learning/enterprise-genai-with-rag-and-agents",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "29de482d6dd933a6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered Digital Marketing: Build Smarter Campaigns Faster",
+   "url": "https://www.couponami.com/marketing/ai-powered-digital-marketing-build-smarter-campaigns-faster",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f35abd4570be740b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "SEO to AEO: Rank Across Google, YouTube, TikTok, & AI Search",
+   "url": "https://www.couponami.com/marketing/seo-to-aeo-rank-across-google-youtube-tiktok-ai-search",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a57bb5befac3835b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "52 Week - Certified Applied AI and Data Science Program",
+   "url": "https://www.couponami.com/machine-learning/52-week-certified-applied-ai-and-data-science-program",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6046a3c94813710f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Build Certified Autonomous AI Systems in 4 Weeks",
+   "url": "https://www.couponami.com/machine-learning/build-autonomous-ai-systems-in-4-weeks",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4235225cd2aff6c8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "12-Week AI Certification Program",
+   "url": "https://www.couponami.com/machine-learning/12-week-ai-certification-program",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "44e9cb2db44acbb9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Security & Governance Masterclass: Build, Attack & Defend",
+   "url": "https://www.couponami.com/machine-learning/ai-security-governance-masterclass-build-attack-defend",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8d287f27f0029b3a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered Data Analysis: ChatGPT, SQL, Python & BI",
+   "url": "https://www.couponami.com/machine-learning/ai-powered-data-analysis-chatgpt-sql-python-bi",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bdc73858e538a85a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Vibe Coding to Claude Code Mastery: Build AI Apps & Agents",
+   "url": "https://www.couponami.com/machine-learning/vibe-coding-to-claude-code-mastery-build-ai-apps-agents",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "43dcd867f98c82fe",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered SDLC: Vibe Coding to Agentic Engineering",
+   "url": "https://www.couponami.com/machine-learning/ai-powered-sdlc-vibe-coding-to-agentic-engineering",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "558cb7337855ea96",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Code for Enterprise Software Development",
+   "url": "https://www.couponami.com/machine-learning/claude-code-for-enterprise-software-development",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "137833b40b07835a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered Data Analysis & Business Intelligence 2026",
+   "url": "https://www.couponami.com/machine-learning/ai-powered-data-analysis-business-intelligence-2026",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "dd6afe14ae6407d5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Video Editing with AI ChatGPT for Content Creators",
+   "url": "https://www.couponami.com/machine-learning/mastering-video-editing-with-ai-chatgpt-for-content-creators",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ee28023a263fe1da",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning Essentials: Build Intelligent Models",
+   "url": "https://www.couponami.com/machine-learning/machine-learning-essentials-build-intelligent-models",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "81578cb8a81c6985",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Cursor Vibe Coding Pro: Build Any App from Scratch with AI",
+   "url": "https://www.couponami.com/machine-learning/cursor-ai-build-apps",
+   "published": "2026-12-03T16:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b1307555972a4da5",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "迎接GTA 6上市，MSI 4K OLED超大螢幕直降12090元，把握特價入手。 #QD-OLED (254467)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aY19EcEZtTDZfZ2xxb0Z6dmd2MGhYbGRWajdGOTlPSUtYYWt2RzBLcVR3czFHUWJuSFVvNWxHaUhlNUt6QVRDSHdxS1BYdw?oc=5",
-   "published": "2026-12-03T12:40+08:00",
+   "title": "雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zbnplT2lFbmxWT01wLThWNEE4WmdyMEkxYlhGOXpzSWlzT0k4b0hMUjFLOTFqS044c0kxV2FCV0JZdXcyeEJxbjdoNHVSUQ?oc=5",
+   "published": "2026-12-03T15:07+08:00",
    "expires": null,
-   "extra": "Cool3c",
+   "extra": "TVBS新聞",
    "src": "新聞：3C"
   },
   {
@@ -2054,6 +2366,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "863a1eee050f7491",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "迎接GTA 6上市，MSI 4K OLED超大螢幕直降12090元，把握特價入手。 #QD-OLED (254467)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aY19EcEZtTDZfZ2xxb0Z6dmd2MGhYbGRWajdGOTlPSUtYYWt2RzBLcVR3czFHUWJuSFVvNWxHaUhlNUt6QVRDSHdxS1BYdw?oc=5",
+   "published": "2026-12-02T08:14+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "ae9d69f49148bb7c",
@@ -4312,30 +4636,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "af067e2ca47e6cf3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Conflict Resolution in Cross-Functional AI Projects",
-   "url": "https://www.couponami.com/business/conflict-resolution-in-cross-functional-ai-projects",
-   "published": "2026-11-28T15:20+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "91d39403d061a87b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Literacy and EU AI Act Compliance",
-   "url": "https://www.couponami.com/business/ai-literacy-and-eu-ai-act-compliance",
-   "published": "2026-11-28T15:20+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "b51b1ac7d1bab02c",
    "source": "新聞",
    "category": "優惠",
@@ -5426,78 +5726,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "644908976d836029",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 全家吐司、優格、奶茶、燕麥飲",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795072246.A.5C2.html",
-   "published": "2026-11-19T15:10+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "5cc45de57fc1e1f1",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 全家鮮奶/星巴克買一送一券",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795071310.A.663.html",
-   "published": "2026-11-19T14:55+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "96d38b91464ff203",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 全家點數1:250  75萬點",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795071207.A.B81.html",
-   "published": "2026-11-19T14:53+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "320ecbebbe922058",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 麥香鷄 冰旋風紅茶組",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795070176.A.960.html",
-   "published": "2026-11-19T14:36+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "445e83fc8446b3ba",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 萬家福錢包91折 開心卡92折 vivipark9折",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795068984.A.D0E.html",
-   "published": "2026-11-19T14:16+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "11f8751fc32c4395",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 品田牧場/麥當勞滿福堡/全家7-11拿鐵",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795067435.A.5F4.html",
-   "published": "2026-11-19T13:50+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
   }
  ]
 }
