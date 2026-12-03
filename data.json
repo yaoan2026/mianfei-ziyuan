@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T04:01+08:00",
+ "updated": "2026-12-04T06:49+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 33
+   "count": 35
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 6
+   "count": 7
   },
   "PTT 禮券板": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 522: <none>"
+   "ok": true,
+   "count": 8
   }
  },
  "items": [
@@ -3076,18 +3076,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "d622cda8cd944dd1",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
-   "published": "2026-12-02T07:30+08:00",
-   "expires": null,
-   "extra": "新假期",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "ae9d69f49148bb7c",
    "source": "Udemy",
    "category": "課程",
@@ -4564,6 +4552,18 @@
    "src": "新聞：蝦皮"
   },
   {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-11-30T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "0d1f533f75ebf219",
    "source": "新聞",
    "category": "優惠",
@@ -5066,174 +5066,6 @@
    "expires": null,
    "extra": "今周刊",
    "src": "新聞：3C"
-  },
-  {
-   "id": "f48f228d84596f69",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI & Cybersecurity for Beginners",
-   "url": "https://www.couponami.com/ethical-hacking/ai-cybersecurity-for-beginners",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9180e205f42c7b1f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Digital Retail Marketing: AI, Data & Growth",
-   "url": "https://www.couponami.com/marketing/digital-retail-marketing-ai-data-growth",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3afdf6f99043bb03",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Discover Google Gemini for Marketing Success",
-   "url": "https://www.couponami.com/business/discover-google-gemini-for-marketing-success",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e6263789c1dc0a72",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Figma AI Workflow: From Vision to Version",
-   "url": "https://www.couponami.com/graphic-design/design-smarter-using-figma-ai-from-idea-to-handoff",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8c2c54bf9191bc17",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "From Prompt Engineering to Agent Engineering",
-   "url": "https://www.couponami.com/machine-learning/from-prompt-engineering-to-agent-engineering",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e2bad3cd47b820d8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "From Prompt to Photorealism: Midjourney Image Creation Guide",
-   "url": "https://www.couponami.com/development-tools/from-prompt-to-photorealism-midjourney-image-creation-guide",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f8dc4bfdbf620043",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "GEO: Generating Engine Optimization. How to rank in ChatGPT",
-   "url": "https://www.couponami.com/marketing/geo-generating-engine-optimization-how-to-rank-in-chatgpt",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a79ffb77e02187ee",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Generative AI for Personal Productivity: Get More Done",
-   "url": "https://www.couponami.com/personal-development/generative-ai-for-personal-productivity",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "600033cc664399f3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Generative AI in Customer Support",
-   "url": "https://www.couponami.com/business/generative-ai-in-customer-support",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8fcf3e696600b13a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Digital Marketer. ChatGPT & 80+ AI tools to grow",
-   "url": "https://www.couponami.com/marketing/digital-marketing-strategy-from-scratch-course",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "388b4d3277672301",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Generative AI for Sales",
-   "url": "https://www.couponami.com/business/generative-ai-for-sales",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "88518c4b64c696fc",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "GitHub Copilot for Beginners: AI Coding Crash Course",
-   "url": "https://www.couponami.com/development-tools/github-copilot-for-beginners-ai-coding-crash-course",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "97bf5580919a514b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Google Antigravity for Beginners: AI Coding Crash Course",
-   "url": "https://www.couponami.com/machine-learning/google-antigravity-for-beginners-ai-coding-crash-course",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "52a3a7ec3f5237b5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Google Gemini for Marketers: Strategy and AI Thinking",
-   "url": "https://www.couponami.com/business/google-gemini-for-marketers-strategy-and-ai-thinking",
-   "published": "2026-11-29T05:52+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "bccc44a27d664c5f",
