@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T10:28+08:00",
+ "updated": "2026-12-03T13:17+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 125
+   "count": 122
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 13
+   "count": 18
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,30 @@
   }
  },
  "items": [
+  {
+   "id": "863a1eee050f7491",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "迎接GTA 6上市，MSI 4K OLED超大螢幕直降12090元，把握特價入手。 #QD-OLED (254467)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aY19EcEZtTDZfZ2xxb0Z6dmd2MGhYbGRWajdGOTlPSUtYYWt2RzBLcVR3czFHUWJuSFVvNWxHaUhlNUt6QVRDSHdxS1BYdw?oc=5",
+   "published": "2026-12-03T12:40+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "7ebd892a39f46a2e",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "三星65吋4K QLED電視特價19111元再送聲霸採金屬量子點顯色技術、支援7年軟體更新#Samsung (254549)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QVUdaZnJ3Z3V3ejE0dXdSMmh5emljU01VTVU1Z3o2SWF3SUhRaHJ2Z3JRbHpKb3BfUTFfN0lFenUxTFlMSFFCMTFETi1PUQ?oc=5",
+   "published": "2026-12-03T12:31+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "398f14a8b99f6e27",
    "source": "Udemy",
@@ -1948,6 +1972,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "6960b7773302b93a",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五iPhone 18特價！規格、比官網省4900元　12/2優惠清單",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43Qmt1LWpDTzhZUzVaeHAwZERUTG9lVWpNaWw2Ym1yTHF3Z0J4QlQxQnFUUWEyU2dsT05PUEFIRWJOei1RMGUyekpESGzSAVJBVV95cUxPU09ORnk3QXFBano3d2dYTE1rVXd0WTRiNU1SMFgzTEg5V3J2OXRQblAzdHRsY25LR2tUYVhRV1pYOHpXLW51MVgwUjdNQzVJejdB?oc=5",
+   "published": "2026-12-02T13:05+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "c16623f8b848a832",
    "source": "中文課程/講座",
    "category": "課程",
@@ -2018,18 +2054,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "863a1eee050f7491",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "迎接GTA 6上市，MSI 4K OLED超大螢幕直降12090元，把握特價入手。 #QD-OLED (254467)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aY19EcEZtTDZfZ2xxb0Z6dmd2MGhYbGRWajdGOTlPSUtYYWt2RzBLcVR3czFHUWJuSFVvNWxHaUhlNUt6QVRDSHdxS1BYdw?oc=5",
-   "published": "2026-12-02T08:14+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "ae9d69f49148bb7c",
@@ -2461,6 +2485,18 @@
    "published": "2026-12-01T17:42+08:00",
    "expires": null,
    "extra": "台灣民眾電子報",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "dc804ddf8072278a",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "重溫電子雞樂趣！HTC推AI夥伴VIVEE 開盲盒養個性、專案價0元起| 3C家電",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KSUVFZnFlWm1OSVZxTHU0Y0JhNElsN0Z3b29ycnhOZHVGWVlKc3ppcEQtSjQ3VlZjOW1DMjVySUpTTmJ2MUM0ZWI1eVpVZVZibHJjdFhITkoxUQ?oc=5",
+   "published": "2026-12-01T17:26+08:00",
+   "expires": null,
+   "extra": "udn科技玩家",
    "src": "新聞：3C"
   },
   {
@@ -5459,30 +5495,6 @@
    "title": "[交易] 品田牧場/麥當勞滿福堡/全家7-11拿鐵",
    "url": "https://www.ptt.cc/bbs/e-coupon/M.1795067435.A.5F4.html",
    "published": "2026-11-19T13:50+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "2fcd1b654b8d00cb",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] Google Play Point 10000點*4 3000點*2",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795060371.A.401.html",
-   "published": "2026-11-19T11:52+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 禮券板"
-  },
-  {
-   "id": "e079b50b5f2181fe",
-   "source": "PTT e-coupon",
-   "category": "禮券",
-   "tag": "",
-   "title": "[交易] 萬家福錢包 家樂福1.2萬 91折",
-   "url": "https://www.ptt.cc/bbs/e-coupon/M.1795059114.A.CDE.html",
-   "published": "2026-11-19T11:31+08:00",
    "expires": null,
    "extra": "",
    "src": "PTT 禮券板"
