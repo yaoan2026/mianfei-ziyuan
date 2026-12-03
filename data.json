@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T01:08+08:00",
+ "updated": "2026-12-04T04:01+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 38
+   "count": 33
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,14 +19,50 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 6
   },
   "PTT 禮券板": {
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTPError: HTTP Error 522: <none>"
   }
  },
  "items": [
+  {
+   "id": "fc9a489f36fab5e7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Passive Earn with AI Tools: Unlock Automated Income Streams",
+   "url": "https://www.discudemy.com/business/passiveearn",
+   "published": "2026-12-04T04:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "afe2afdbff475219",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Fable 5: Master Anthropic's Most Powerful AI",
+   "url": "https://www.discudemy.com/machine-learning/claude-fable-5-master-anthropics-most-powerful-ai-2026",
+   "published": "2026-12-04T04:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f11332b504261cc2",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五Day12優惠商品！黃金項鍊套組便宜1萬、DYSON直髮器省1千…網購8800折880，黑鑽卡黑五回饋14天攻略",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGVTNTdwcTZwVTkwN0VSaGdPOFRCczVzdkF1ZEZ0Y05wcmllYnBjdnQ0Mk1yNG10dlhSMmkxaFMzYjg0bThzSVFXT1JRQnkzSVR4Q09WQ3ZZVXc5M19kUjFnZTM4TG1VaWVlXzNkdDRyQTc2LVJaNWxaOHBwa01JdQ?oc=5",
+   "published": "2026-12-04T00:01+08:00",
+   "expires": null,
+   "extra": "今周刊",
+   "src": "新聞：3C"
+  },
   {
    "id": "921a687bb457c542",
    "source": "Udemy",
@@ -3040,6 +3076,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-12-02T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "ae9d69f49148bb7c",
    "source": "Udemy",
    "category": "課程",
@@ -4228,18 +4276,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "f11332b504261cc2",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五Day10優惠商品！4K大電視省1.34萬、黃金鎖包便宜5千…網購8800折880，黑鑽卡黑五回饋14天攻略",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGVTNTdwcTZwVTkwN0VSaGdPOFRCczVzdkF1ZEZ0Y05wcmllYnBjdnQ0Mk1yNG10dlhSMmkxaFMzYjg0bThzSVFXT1JRQnkzSVR4Q09WQ3ZZVXc5M19kUjFnZTM4TG1VaWVlXzNkdDRyQTc2LVJaNWxaOHBwa01JdQ?oc=5",
-   "published": "2026-12-01T02:35+08:00",
-   "expires": null,
-   "extra": "今周刊",
-   "src": "新聞：3C"
-  },
-  {
    "id": "0b8c67e50b31c8de",
    "source": "Udemy",
    "category": "課程",
@@ -4526,18 +4562,6 @@
    "expires": null,
    "extra": "Yahoo股市",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "d622cda8cd944dd1",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
-   "published": "2026-11-30T07:30+08:00",
-   "expires": null,
-   "extra": "新假期",
-   "src": "中文課程/講座"
   },
   {
    "id": "0d1f533f75ebf219",
