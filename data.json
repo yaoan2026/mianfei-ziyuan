@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T06:49+08:00",
+ "updated": "2026-12-04T10:24+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 35
+   "count": 38
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "2ab42bf16dc7cb10",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "股票",
+   "title": "【免費台股講座】台北12/1、高雄12/8登場",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSzMyWlFKaHNodFNmQVZCSFBzU0lhZFpxMjZydklzWGhYdXZYSXUtNEZxRkE4VW5ZRnB4ckZKYjk1Q2JucEQ0OER0dmZWQml1LUNTRXBmMzB5UFVvYVlRX1ZFaGxhU2dLWHFmM0RuZHhEb1ZUVWg5cF9RU3ZqSkVyUUNyUGliZ0hE?oc=5",
+   "published": "2026-12-04T09:01+08:00",
+   "expires": null,
+   "extra": "富聯網",
+   "src": "中文課程/講座"
+  },
   {
    "id": "fc9a489f36fab5e7",
    "source": "Udemy",
@@ -3076,6 +3088,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-12-02T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "ae9d69f49148bb7c",
    "source": "Udemy",
    "category": "課程",
@@ -4550,18 +4574,6 @@
    "expires": null,
    "extra": "Yahoo股市",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "d622cda8cd944dd1",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
-   "published": "2026-11-30T07:30+08:00",
-   "expires": null,
-   "extra": "新假期",
-   "src": "中文課程/講座"
   },
   {
    "id": "0d1f533f75ebf219",
