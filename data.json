@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T10:24+08:00",
+ "updated": "2026-12-04T12:24+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 38
+   "count": 36
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 8
+   "count": 11
   },
   "PTT 省錢板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "2b8d301fda95b077",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Work: Generative AI, Prompting & Productivity",
+   "url": "https://www.discudemy.com/business/ai-for-work-generative-ai-prompting-productivity",
+   "published": "2026-12-04T12:24+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b5950efdc0059253",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI寫歌、自媒體經營都能學！ 新北30堂免費課程助青年跨域學習",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPZUpEM2ZUNDhGeFFEODlBX1JkZDJON2JNYlprbU9nQS1uWE9aR3RLRVJSRWxibHRIdFkwQnpEalZxSkpSNDlqakk4dHZIZk51R0RMaExBNmpfMVIwWHF4U1RwWjNRbElnNTh1SFJsZ3hXR1VCbGhPcGJZYnRwOHBvMFFjUGl6eEFaZ1ByYWdRdTBHd2VFTGRrSWFXNVRlNTI5WFR1ZVhLWlN0MUpQdWRfNUhLX2Z5T19nTy1NSEdnT25IUzlGU1VmYzhJVU12ZTllQjVZN1BrQkRzV3ZfN2drWDJ1U0JHd01uWEZvWHZzbTdqVG1maThSVk13dFl3V1dydEJDRXJMckMweDR3NHJydUVCbGE5bjF3NlNXQXh6Nm9RMXVHMTdUOFM1eDRrTl95d1BVWWZDZXRzZUpLZXE2TXc5UjZTa1VjX1A1bm9tUmd0U0tKWTN1MHJzT3huT0dmVk9vSDBEZGs5dDJ5ODRnZ2tIQmxZMWEzWUlN?oc=5",
+   "published": "2026-12-04T11:28+08:00",
+   "expires": null,
+   "extra": "Yahoo新聞",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "21f065991d4fefaa",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI音樂創作、經營自媒體 「新北有課UKO」30堂課免費學",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qYjdXWS0tWXkyYWpPZ3RNQlhGeTVoX0stYTl1RVV6QkNUczBSQTZ6WVdtRHJ0RlUtN3czck5iTlBLcFpXVGpCX0JnSTl0UVBaVWxYeUJ30gFWQVVfeXFMT2piN1dZLS1ZeTJhak9ndE1CWEZ5NWhfSy1hOXVFVXpCQ1RzMFJBNnpZV21EcnRGVS03dzNyTmJOUEtwWldUakJfQmdJOXRRUFpVbFh5Qnc?oc=5",
+   "published": "2026-12-04T10:29+08:00",
+   "expires": null,
+   "extra": "UDN",
+   "src": "中文課程/講座"
+  },
   {
    "id": "2ab42bf16dc7cb10",
    "source": "中文課程/講座",
@@ -3088,18 +3124,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "d622cda8cd944dd1",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
-   "published": "2026-12-02T07:30+08:00",
-   "expires": null,
-   "extra": "新假期",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "ae9d69f49148bb7c",
    "source": "Udemy",
    "category": "課程",
@@ -4576,6 +4600,18 @@
    "src": "新聞：蝦皮"
   },
   {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-11-30T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "0d1f533f75ebf219",
    "source": "新聞",
    "category": "優惠",
@@ -5030,18 +5066,6 @@
    "expires": null,
    "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "83bf154b38109bb0",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT: Make Money with ChatGPT as a New Freelancer",
-   "url": "https://www.couponami.com/business/chatgpt-make-money-with-chatgpt-as-a-new-freelancer",
-   "published": "2026-11-29T12:02+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "aa3a74893f46d808",
