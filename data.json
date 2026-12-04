@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T18:16+08:00",
+ "updated": "2026-12-04T21:29+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 70
+   "count": 61
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 12
+   "count": 14
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 3
+   "count": 8
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "63f25853cd3ba100",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Certified Associate Foundations (CCAO-F) Exam Prep 26",
+   "url": "https://www.discudemy.com/machine-learning/claude-certified-associate-foundations-ccao-f-exam-prep",
+   "published": "2026-12-04T21:29+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "3317e34b1da6ebea",
    "source": "Udemy",
@@ -110,6 +122,30 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "9d885adc7a5a8112",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五12/5優惠公布！AirPods、iPad Air、Apple Watch全降價",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51WjkxdVVxWlA5RzJ6RWpXb19nVEJENmNOVnd3TFlLSFoybU9PUkNpSWF1a1RJQ0xmaldKYVlKSUp2U2RVWllIRUxENHBBZUFPNWfSAVJBVV95cUxOdVo5MXVVcVpQOUcyekVqV29fZ1RCRDZjTlZ3d0xZS0haMm1PT1JDaUlhdWtUSUNMZmpXSmFZSklKdlNkVVpZSEVMRDRwQWVBTzVn?oc=5",
+   "published": "2026-12-04T17:54+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "4aa13dbb1ee128a1",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "快訊／好市多黑五倒數2天優惠　iPad省3600元、Airpods入列",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50SEJpUjNWLXhsY05jX2NoWTdBM0Q3VGJnRU9DbFdOVDQyV09Sdm5ZOGk0TnEwYVotN2ZleF9oQ19yN3hHb3RtZFlPMNIBS0FVX3lxTE50SEJpUjNWLXhsY05jX2NoWTdBM0Q3VGJnRU9DbFdOVDQyV09Sdm5ZOGk0TnEwYVotN2ZleF9oQ19yN3hHb3RtZFlPMA?oc=5",
+   "published": "2026-12-04T16:20+08:00",
+   "expires": null,
+   "extra": "ETtoday新聞雲",
+   "src": "新聞：3C"
   },
   {
    "id": "be50873f34b36366",
@@ -1093,7 +1129,7 @@
    "published": "2026-12-04T12:28+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：蝦皮"
+   "src": "新聞：3C"
   },
   {
    "id": "2b8d301fda95b077",
@@ -1130,6 +1166,18 @@
    "expires": null,
    "extra": "Yahoo新聞",
    "src": "中文課程/講座"
+  },
+  {
+   "id": "36ae0d002eb5a1f9",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "年末優惠不到半價入手Dyson無線除塵蟎機，V8 Focus Mattress origin HH15推薦。 #過敏原(254574)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2SEtLSVUwd01wMVRSdHRkN1c3Z0lPdFU3c3pLX0h4ZHlyWGtJVDBSRkQtS3NORnBoRE42NnVPWmxwSE50MmZsN24zRTBBZw?oc=5",
+   "published": "2026-12-04T11:16+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "21f065991d4fefaa",
