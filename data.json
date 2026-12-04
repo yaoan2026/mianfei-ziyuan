@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T15:30+08:00",
+ "updated": "2026-12-04T18:16+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 102
+   "count": 70
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 15
+   "count": 12
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,102 @@
   }
  },
  "items": [
+  {
+   "id": "3317e34b1da6ebea",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Portfolio Management: Fewer Projects, Finished, 300+ Tools",
+   "url": "https://www.discudemy.com/business/okr-for-hr-and-leaders",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "318f48b1bb92a727",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "CAIO Course: Chief AI Officer, AI Strategy Leadership",
+   "url": "https://www.discudemy.com/business/caio-academy-chief-ai-officer-implementation-strategy-en",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "09842fa2cdd2dd16",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MongoDB + AI: Build Intelligent Apps with Vector Search LLMs",
+   "url": "https://www.discudemy.com/nosql/mongodb-ai-masterclass-build-intelligent-apps-vector-search-llms",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "29f2f7de7e697ec8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Coaching for Managers: Personalized Coaching with AI",
+   "url": "https://www.discudemy.com/business/ai-coaching-for-managers-personalized-coaching-with-ai",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "63cd7e51b020c3f6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Sourcer-Recruiter Course: AI Boolean Search, ATS, 260+ Tools",
+   "url": "https://www.discudemy.com/business/sourcer-recruiter-ai-boolean-search-talent-sourcing-en",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6b23b73ffeb428fc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI HR Artificial Intelligence ChatGPT Human Resources [EN]",
+   "url": "https://www.discudemy.com/business/ai-hr-become-master-of-ai-in-hr-world-learn-100-ai-tools",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6dfda9feddbc64aa",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Generative AI : Create an impressive AI Art 2025",
+   "url": "https://www.discudemy.com/graphic-design/ai-art-generation",
+   "published": "2026-12-04T18:16+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "be50873f34b36366",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "交換禮物商機提前開跑！站上「聖誕禮物」搜尋量週增近一倍 PChome 24h購物揭「三大預算熱門送禮指南」集結居家微醺、潮流3C到純金好禮 聯名卡最高享34％回饋 「PChome 超速配」連續10天199免運應援",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalpOZmlyZG93ZGtxVWlkS0NvTGdseHpRLXZRVWRTRk1PTkJFbkZ6cEt5MEE0SVJnN09HWk5GWGRtLVJuMmRtNUM1aENBR2JRWU1xQ3hXZTZRcGI3TzZEUHRzeHBDVFVCMlZjQjV1OWV1R2tNX3prSTZtd25DWkFubFI3dFl6WGZWRVE?oc=5",
+   "published": "2026-12-04T15:43+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "12ba02beacbb86c9",
    "source": "Udemy",
@@ -5990,18 +6086,6 @@
    "expires": null,
    "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "83f5b436325a0d6e",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "銀髮數碼路路通！免費AI及智能家居課程老友記變身科技達人- 健康快活誌",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14dFdtVWNfWEkwODVBUG5scTJaOURKZDBwVGhaRWY5a3U2T2gzNUJoR0tIQXM0ZmFJbjROdFZHMjJNNlNOWFcwY1ItaHBYVGxJazFfS1hwa05kWlYxVUVfZVBpMXZhSXZtdF8tTHJfMnd0TjI4NDdJ?oc=5",
-   "published": "2026-11-29T16:00+08:00",
-   "expires": null,
-   "extra": "香港文匯報",
-   "src": "中文課程/講座"
   },
   {
    "id": "cc84fc91b6937002",
