@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T15:37+08:00",
+ "updated": "2026-12-06T01:56+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 98
+   "count": 72
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 13
+   "count": 12
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "新聞：3C": {
    "ok": true,
-   "count": 12
+   "count": 14
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,282 @@
   }
  },
  "items": [
+  {
+   "id": "492ec755dcd4d698",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Your Career with Google Bard: Your AI Career Coach",
+   "url": "https://www.discudemy.com/personal-development/mastering-your-career-with-google-bard-your-ai-career-coach",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a0650856da0a591c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Jev Fundamentals: Decision AI for Beginners",
+   "url": "https://www.discudemy.com/machine-learning/jev-fundamentals-decision-ai-for-beginners",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8b2085f8cc357326",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Enterprise AI Product Management: From Strategy to Scale",
+   "url": "https://www.discudemy.com/business/enterprise-ai-product-management-from-strategy-to-scale",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "51aef309a99996c4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Enterprise AI Engineer Bootcamp",
+   "url": "https://www.discudemy.com/business/enterprise-ai-engineer-bootcamp",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5d0991953e399b26",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Architect Masterclass",
+   "url": "https://www.discudemy.com/business/ai-architect-masterclass",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "78fe4829aed20cb5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Agents Fundamentals: Understand, Use and Supervise",
+   "url": "https://www.discudemy.com/business/ai-agents-fundamentals-understand-use-and-supervise",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0d1a8e505b779ee3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Certified Enterprise Generative AI Systems on Google Cloud",
+   "url": "https://www.discudemy.com/development-tools/certified-enterprise-generative-ai-systems-on-google-cloud",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4460415c7b3418c7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Harness Engineering Masterclass: AI Coding Agents",
+   "url": "https://www.discudemy.com/machine-learning/harness-engineering-masterclass-ai-coding-agents",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c3e41aa3eccb2f91",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Fable Masterclass: AI Storytelling & Characters",
+   "url": "https://www.discudemy.com/machine-learning/claude-fable-masterclass-ai-storytelling-characters",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2c7bde2f024872cd",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Prompt Engineering Mastery",
+   "url": "https://www.discudemy.com/business/prompt-engineering-mastery-x",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f07d9ff4dad26ca7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "100 Days of Python: From Beginner to AI Builder",
+   "url": "https://www.discudemy.com/machine-learning/100-days-of-python-from-beginner-to-ai-builder",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c948d20f1fdcd3b4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Advanced RAG Masterclass: Build Production-Ready AI Systems",
+   "url": "https://www.discudemy.com/machine-learning/advanced-rag-masterclass-build-production-ready-ai-systems",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "fe672b369cc504d1",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Agentic AI in Practice Certification Course",
+   "url": "https://www.discudemy.com/machine-learning/claude-agentic-ai-in-practice-certification-course",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "39330ca3fc535f9f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude MCP Masterclass: Build Production AI Integrations",
+   "url": "https://www.discudemy.com/development-tools/claude-mcp-masterclass-build-production-ai-integrations",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "e61667981b6cad34",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Agents and Automation",
+   "url": "https://www.discudemy.com/business/ai-agents-and-automation-b",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1a3d06a67a27ae63",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agentic AI Security & LLM Governance Career Bootcamp",
+   "url": "https://www.discudemy.com/machine-learning/agentic-ai-security-llm-governance-career-bootcamp",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3bc9226eead39872",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI SEO 2026: GEO, AEO & AI Search Optimization",
+   "url": "https://www.discudemy.com/marketing/ai-seo-2026-geo-aeo-ai-search-optimization",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8b461bb6b2847f45",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Forward Deployed Engineer: 52-Week Mastery",
+   "url": "https://www.discudemy.com/machine-learning/ai-forward-deployed-engineer-52-week-mastery",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f70f6e0874f4cb59",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agentic AI for Absolute Beginners — A 52 Week Course",
+   "url": "https://www.discudemy.com/machine-learning/agentic-ai-for-absolute-beginners-a-52-week-course",
+   "published": "2026-12-06T01:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "278e481b18f91395",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "全國電子「雙12歲末鉅獻」12/5限時開跑 全館折後再加贈、滿額加1元送AI眼鏡",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rSnhUUkxwRW9KWFBBdE5qaEdVQ1YycDBkcWhWRkg3OTY0QW43a3ZSNFNLZGVoOW9hcTB1Ym8tazhSODgzQUdPLTVDbWJOTFE?oc=5",
+   "published": "2026-12-05T22:22+08:00",
+   "expires": null,
+   "extra": "www.winnews.com.tw",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "3dbf3c0d74a1b301",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "全國電子「雙12歲末鉅獻」12/5限時開跑 全館折後再加贈、滿額加1元送AI眼鏡",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3NpU2Z6ck1yOHBoWGtEZnByNlZXeTZnSFFuS081VW5xaktXUnFveDRqMExrTlBZMHJnb2kxVjBRR3kyMEpWYUpMZWh3WDJFdTY5elhHV0E4YmZkVk9oRVprRXVyMnZjNU1Cazk5MlFTSVl5cE1yd19xLU1LZGVwaDdSc0MyaG4xZlZJ?oc=5",
+   "published": "2026-12-05T22:22+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "03031b8f46e6ba60",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026 好市多黑五 12/6 最後一天優惠！iPad、PS5、電視折扣與白米蝦仁清單",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RMUVSOTduYUszcV9TUDFueVNjS1lNOF81Y0I1Z0VwYmdCSC16Sk1wRlA3eTk2MFljeDFhOTlNSk1VMUtDTGg1aVNSVW4?oc=5",
+   "published": "2026-12-05T16:30+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "63634f69f3f4950c",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "全國電子「雙12歲末鉅獻」開跑！指定大家電6折起 滿額加1元送AI眼鏡",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3c2t0dTVvcHo5cFhmanZaQjFBTTM4Y1ZfWm9JdGdxcF81RjRkbnNTSUU2REY1WkVUanNmd0oyeFZMS01uTXZkNEVZbl9wdGdMT09TOTVYVncwdnJuUVE1ZkVseFFBXzJUXzFzN0RMNG44RjVLbmlkdlg2MXJ4dw?oc=5",
+   "published": "2026-12-05T16:07+08:00",
+   "expires": null,
+   "extra": "udnSTYLE",
+   "src": "新聞：3C"
+  },
   {
    "id": "a68d488ab4278e22",
    "source": "Udemy",
@@ -232,6 +508,30 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "645dcb5f144012ad",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五壓軸來了！蘋果3大夯品齊降價 黃金戒指直接砍3700元",
+   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOaDYyNHVNSWR2c2RwdDZ3TEJTdHZoYVBtV0hUSDFHZmxRTmlVbjlJbS02c0s2OVlKY0kyU1F6c1ZFenltdVpkX0JyMEptWVhQWjREcHdIRVY2RXE3N0NlVkdNY25sU2xHaWVJTmlrcG40djNmMG1zcE1YTGxsLTVoUjMtdHZsY3JPNWhaVGh5VWp1WUxpQjJTVXhqRjI5bU01dHJkNU5ScGRQdHdqb3U1ZnMxeW1uNHlWNUxrNTFOQ05fQUtGTTlsN1JCOVBXNk8xZk5UWFVsMS1zSWZsb1Bza1pfUEdBZHlrX3ZYR2cwa2xVSi1KdFd0Wm5RcG92RTVfaTRNazF3cWdEQzhIQVhEVGc5OHNYczh3WW9JbU4xeXIyYzRJQUhRcnRsci0wbF9DN0hNUUxVVzlxLVJRRVJsRk94a2hKdEo2Y3dKM2tELTFLQ2VxcjRLSGRISWFTaXE4NmJIX3pWLXdaV1o5OGlMbk9WWG9VWmR1NzZ0UXRiR2pQUFByZExEeQ?oc=5",
+   "published": "2026-12-05T11:07+08:00",
+   "expires": null,
+   "extra": "Yahoo新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "d930b161ed692a13",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五壓軸來了！蘋果3大夯品齊降價　黃金戒指直接砍3700元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44OFRnRFVGaDhWeFJmY0x1b2VJckl2NFM4cVUxS1ZuWWxjOFRwWEl5YUdIR1I0eGZxbjk5a0ktbHZvRWtxM2ZicW54MWTSAUxBVV95cUxOODhUZ0RVRmg4VnhSZmNMdW9lSXJJdjRTOHFVMUtWbllsYzhUcFhJeWFHSEdSNHhmcW45OWtJLWx2b0VrcTNmYnFueDFk?oc=5",
+   "published": "2026-12-05T10:54+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "4e642e60c239b1f7",
    "source": "新聞",
    "category": "優惠",
@@ -290,6 +590,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "b83c4a8df67ea9fc",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "雙11開跑！小米低至6折再推新手機、石頭科技3折 　TP-Link全下殺",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1OGFzZVpWMjB6ZFpJeEIxZEZQVTg2aHFocmxycmtCbE5ySjJtbHdFNTF0TEdUZmNnczBOV3ljdFgyaWoxWS1mVNIBTEFVX3lxTE5TNWtJcjdIblpPZzBVX3FIZ1d5S1NuMjhOYW8tLXVUdTJfcmxRbFZManlEMkJESEFoS3dsb0FrdmlqZWZtc25iMmhWdlQ?oc=5",
+   "published": "2026-12-04T23:08+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "15fdc6be626d6185",
@@ -434,6 +746,18 @@
    "expires": null,
    "extra": "ETtoday新聞雲",
    "src": "新聞：3C"
+  },
+  {
+   "id": "cc84fc91b6937002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
+   "published": "2026-12-04T16:00+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "be50873f34b36366",
@@ -1417,7 +1741,7 @@
    "published": "2026-12-04T12:28+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
+   "src": "新聞：蝦皮"
   },
   {
    "id": "2b8d301fda95b077",
@@ -5552,9 +5876,9 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀 7堂學AI應用/防騙/創意用法（附報名方法）",
    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
-   "published": "2026-12-01T16:25+08:00",
+   "published": "2026-12-01T16:20+08:00",
    "expires": null,
    "extra": "myTV SUPER",
    "src": "中文課程/講座"
@@ -5776,90 +6100,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "0b8c67e50b31c8de",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering Agentic AI: From Prompt to Protocols to Production",
-   "url": "https://www.couponami.com/machine-learning/mastering-agentic-ai-from-prompt-to-protocols-to-production",
-   "published": "2026-12-01T00:13+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e859e03d16e3a4da",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "BossMind. . 事發喺11月29號傍晚，時代廣場連卡佛。男童打爛兩件水晶擺設，總值約2,160蚊！打爛嘢要賠，天經地義。但呢位阿媽嘅解決方法，懷疑係叫個11歲仔坐喺銅鑼灣街頭，擺個紙箱，等人施捨。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #連卡佛 #盛事之都 #時代廣場 #水晶 #希慎廣場  #行乞 #盛事經濟 #港股 #美股 #樓市",
-   "url": "https://news.google.com/rss/articles/CBMiuwdBVV95cUxPUlFBT3lmN2pXdk5fR1Y3VEVoTUgydVc3d3JfSVVHaEJJLS1ZREpxQXlCNFF1MnJWY0VuRXk0R2Q2TlJvdHdrNGctc19EVDVueEdTVEFIVWU4U1d1b1pyTTRxdnRwSXVwVXdHSDd0SkxHY0hweE5aZDFSc1NRZWRSOXZVUmk5Yk1INVlnVmU2UXVSbVN2VzJ1cDk4eWcwc3dWYm9nQkRrN2RuRWlhc1o0S0JZMHVmRDlhU3JKR1NQczFTcXRJdkhNTjFhU09CZE9MMmF3LVIzTkFxY1AzY3BPRnRHZVdQYWJnNFVOaFozVldVb21GLTZ1SmFQdDVLVGt1TUpyN1g1dVRnMlZvRUNSNy1Ed2xuTWNvU1QtSGNuT1hlbmk5djFKM0VjNkR0c0ZWc3c0V0JjNjgtTUc3S25zdm1qMWlUZ015bnlTcHAteWg4a2ZqQnBPNnhEMHdwWUhGSHpLNGhHUGdxZzJjNHdpRnhtLTBuc3B0R0xvOHRXRHVwVWI5bGN3R19vdHJIMVFKYTNrT2V5YjVpR2RCUDFqRU1TQUxwLWYzUXNQRk5NLWtRaTJJazlyV0N6SWZhN2E3UTBhR2cwVmtEckc3RDFNTExJM205NDFabEZZZnVJRFdlcVMwOVhCQnlZUTFJSzgyNXBObzFSOWtGZDZTbklNVTlWWXNFMkVPU3pCYWhwOGZad3F6alFmLVlCM1NacjhtcFBwTVN1a3BnSDUycUQ2WE12dXNUSlBZXzRBMkpDS1RFeXdpTmdlOVNBQXhiMUJHRUNLWEkzWXVyVGpjbjZqUWRRUnUyblEyc1BFTkc2MWxYeEJMMUd0NDF2bUs0Mm9QY3BBM2NITXlJSy13TlZuaFhRVXhUbmJBRkRNV0kwNzd2QnNiOC1vTWdoejZXSTdJX3NhUVFVVDA0d0hBMHdLVU9qRTNRa25ZS1kzcWRqZGFTNkRLUlQ1Z1lPRFo5TWgyLThwWHJoVnpWbEg2dkY2b3Z0MGJMcnZvYjZxLTlYRHVVWkQxNTloLUEyV3pxdTctOVRNZmVJYXo0anNtNTUzb1BaODd6blVZak1URTJRUG1iS0htYXpJMFRqXzFfRXV1aHdVd214ZnNHN2habWtkYTFXLXh6VTFoOEc1RHBTckIwZHl3UFR6eXRsZkRZT0hSSVpVY3liNU5JOUJHaDJGRUtUb3h5dTRVdWI0S21UMFB6S2M3Rzl4MEk2dDJBMkViUklqS1BpMFNhVDNhZDVZYXU2RE45X1BRcWt3?oc=5",
-   "published": "2026-11-30T21:59+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "ba6f254608b42400",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Financial Services: Introduction to ETFs",
-   "url": "https://www.couponami.com/business/financial-services-introduction-to-etfs",
-   "published": "2026-11-30T21:27+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9bb66ddba5d7a393",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Corporate Finance Course: DCF Valuation, WACC, NPV, IRR, AI",
-   "url": "https://www.couponami.com/business/corporate-finance-course-dcf-valuation-wacc-npv-irr-ai",
-   "published": "2026-11-30T21:27+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6070591b9c39ea54",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Grant Writing with AI: Nonprofit Grant Proposals + 10 Tools",
-   "url": "https://www.couponami.com/business/grant-writing-with-ai-nonprofit-grant-proposals-10-tools",
-   "published": "2026-11-30T21:27+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bd0de337836803ab",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Copywriting with AI: Sales Pages, Emails & Ads + 10 Tools",
-   "url": "https://www.couponami.com/business/evp-ru-w",
-   "published": "2026-11-30T21:27+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d5224922dd7e10fd",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Performance Management with Generative AI [EN]",
-   "url": "https://www.couponami.com/business/performance-management-with-generative-ai-for-hr-managers",
-   "published": "2026-11-30T21:27+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "c87b6887d7048858",
    "source": "新聞",
    "category": "優惠",
@@ -5870,42 +6110,6 @@
    "expires": null,
    "extra": "經濟日報",
    "src": "新聞：3C"
-  },
-  {
-   "id": "d640b3f36a0f08d7",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Strategic HR Operations and Compliance [EN]",
-   "url": "https://www.couponami.com/business/ai-for-strategic-hr-operations-and-compliance",
-   "published": "2026-11-30T18:29+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4f8e5b8859ac7acb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI HR Artificial Intelligence ChatGPT Human Resources [EN]",
-   "url": "https://www.couponami.com/business/ai-hr-become-master-of-ai-in-hr-world-learn-100-ai-tools",
-   "published": "2026-11-30T18:29+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ac9d17416ecffaea",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "日文",
-   "title": "免費日語入門班12月開班！6堂零基礎學五十音、點餐、問路 照顧者及特殊需要人士適用（附報名詳情）",
-   "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxPdmNRLTEwWTZUTXBtSEVWcVpGMW13Z3JmSDJsX2w0V1EzUzJ2LUp1LURzMXZMXzBfb2YzQkYyTjk4UjlaTFRkTlBaZXJRVWVUdXZ3Nl9memRNbG56TzZneUxsdUFGMUI1LUpfcExZR2xPS1dXb19HdlpfRUhFNmkzMV83Rm1QQUE1SVBNMTZQOUJIWHhRdzFVYVJTMGVqTW5yMjVQcU1lZWpwRE5sWFdNT09XZ0RlcFlWVTQxR09WQ2NwdVZzNDdtUl9QSlo5Q0hLSlc4M0pTX1NySkRsOUVKY0FtMHpydjBZbkM0SlZMa3AwT016c0hyM2s4M0RtcjJzLTRfbVp3US1EWnNuM0VVMmRPSHc5MFJGa3NBWGNBbS05ZXhkRkZVMkd2LWpnRnk2aG5zTTJBWnZTTldhVFFVTFdtY0luQ01ZUGRnOGJaZzJ3MzhxNlVPSWdlY0hEaUozem9LZ0daY0M4WVNHclhIbmc0MTF4YWd6cEdUam5qdnJCMGM2UnE3TDQ4Rkw2enhWSXhaM3FLUlotR3piVENadmdnbmwzVlpfbk91aXNvcHJvQ0tYNnJfTEluUmFZMXk3X28xVVpaQk1SYXY1RUJIUkRvcE9OckExejE5djFFVWUtcFREZG1QRGU0cW9pYTR0a3d0Z0I1OXZ2VkxnZ0NtODB5WUdhbFE0UE53YmI1UDllQ1o4d3ctUjVJYVhHTnF4YmR5RVg2clJwV1p4aUt0ZTIzUEY5TVZGSlJRTVVIWFlpWW5UU3dJN09XN1haY3JCUzdEOXVLdjV6RjVFNi1XempfV2Z4NnhBbE1HMGsxZk9oRHJXWGc?oc=5",
-   "published": "2026-11-30T18:23+08:00",
-   "expires": null,
-   "extra": "myTV SUPER",
-   "src": "中文課程/講座"
   },
   {
    "id": "724afb6854945e1d",
@@ -6062,18 +6266,6 @@
    "expires": null,
    "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "cc84fc91b6937002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
-   "published": "2026-11-29T16:00+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "851c399e88eab9af",
@@ -6265,18 +6457,6 @@
    "published": "2026-11-27T21:28+08:00",
    "expires": null,
    "extra": "UDN",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "b83c4a8df67ea9fc",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙11開跑！小米低至6折再推新手機、石頭科技3折 　TP-Link全下殺",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1OGFzZVpWMjB6ZFpJeEIxZEZQVTg2aHFocmxycmtCbE5ySjJtbHdFNTF0TEdUZmNnczBOV3ljdFgyaWoxWS1mVNIBTEFVX3lxTE5TNWtJcjdIblpPZzBVX3FIZ1d5S1NuMjhOYW8tLXVUdTJfcmxRbFZManlEMkJESEFoS3dsb0FrdmlqZWZtc25iMmhWdlQ?oc=5",
-   "published": "2026-11-27T20:14+08:00",
-   "expires": null,
-   "extra": "三立新聞",
    "src": "新聞：蝦皮"
   },
   {
