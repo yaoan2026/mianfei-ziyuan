@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T06:28+08:00",
+ "updated": "2026-12-05T15:37+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 45
+   "count": 98
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 12
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,246 @@
   }
  },
  "items": [
+  {
+   "id": "a68d488ab4278e22",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Brain computer interface with deep learning",
+   "url": "https://www.discudemy.com/machine-learning/brain-computer-interface-with-deep-learning",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "903566419b45ab34",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Feature engineering  For Machine Learning 101",
+   "url": "https://www.discudemy.com/machine-learning/feature-engineering-for-machine-learning-101",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "578edc8ba5cadbbd",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Quick Start to AI and Agentic AI : Real World Apps using n8n",
+   "url": "https://www.discudemy.com/machine-learning/quick-start-to-ai-and-agentic-ai-real-world-apps-using-n8n",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "38a5f1540aa192e9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Full-Stack AI Engineer 2026–Machine Learning Foundations - I",
+   "url": "https://www.discudemy.com/machine-learning/full-stack-ai-engineer-machine-learning-foundations",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6d692fec24a3e4ff",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Full-Stack AI Engineer: Python, ML, Deep Learning & GenAI",
+   "url": "https://www.discudemy.com/machine-learning/full-stack-ai-engineer-python-machine-learning-dl-generative-ai",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a7ab6bb4ce543ba4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Made Simple for Kids: Fun Learning with Technology",
+   "url": "https://www.discudemy.com/machine-learning/ai-made-simple-for-kids",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b8ed504aecc937bd",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Applied AI Foundations: 8-Week Professional Course",
+   "url": "https://www.discudemy.com/machine-learning/applied-ai-foundations-8-week-professional-course",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c48833672304ef26",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Quantum Computing & AI Bootcamp: Build Future AI Systems",
+   "url": "https://www.discudemy.com/development-tools/quantum-computing-ai-bootcamp-build-future-ai-systems",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b7b1f1974fd6174d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI Design Studio: Visuals, Slides & Content",
+   "url": "https://www.discudemy.com/machine-learning/claude-ai-design-studio-visuals-slides-content",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5bdc9bc9052b443b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI for Beginners: Prompting & Real-World Use",
+   "url": "https://www.discudemy.com/machine-learning/claude-ai-for-beginners-prompting-real-world-use",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "fd3d931657f5e512",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Certified AI Engineer Masterclass: Build AI Agents 2026",
+   "url": "https://www.discudemy.com/machine-learning/certified-ai-engineer-masterclass-build-ai-agents-2026",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "49075e121f6cf636",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Design Mastery: Build AI Visual Assets",
+   "url": "https://www.discudemy.com/development-tools/claude-design-mastery-build-ai-visual-assets",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5c4df79167756e91",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Memento-Skills: Build Self-Evolving AI Agents",
+   "url": "https://www.discudemy.com/machine-learning/memento-skills-build-self-evolving-ai-agents",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5929d7c23b09ce56",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Code Mastery: Build Prod-Ready AI Systems in 3 Days",
+   "url": "https://www.discudemy.com/machine-learning/claude-code-mastery-build-prod-ready-ai-systems-in-3-days",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c29094343046ba27",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Generalist Mastery: From Zero to Building Real AI Systems",
+   "url": "https://www.discudemy.com/machine-learning/ai-generalist-mastery",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f01979dda3329e5f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Agent Economy: Build Autonomous AI Businesses",
+   "url": "https://www.discudemy.com/machine-learning/ai-agent-economy-build-autonomous-ai-businesses",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9dc95e2f4a72507f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "52 Week - Certified Applied AI and Data Science Program",
+   "url": "https://www.discudemy.com/machine-learning/52-week-certified-applied-ai-and-data-science-program",
+   "published": "2026-12-05T15:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4e642e60c239b1f7",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "全國電子雙12歲末鉅獻12月5日開跑！指定大家電6折起 滿額加1元送AI眼鏡",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxONkh4V2ZRV2NpUTN5LWdmOUJnSDc0azVtMkpEYUVabUROSHlDUzJpT2xpU0lTVmZaVUh4cnlrTVNXdFZnZU9tV1RBREl1SHFrTWZUMWNsUWFYVzQybVVwM2FEN0lqdnFuSV82amJLOXpKMmJCQkY5NmVIYTI2OEIwSVhqZ1VENGxXY1JXYmJXN3VEcFJoZjVQUng2ZTg2OU1BN2hSb3MxRkRTcUhQVnRTLTFuZHFWSEdyc0lHNlgxX05UNVBoYnlhVjdnR3hVZ0VnaVdaNFFvR0M4VzdYNm5TVlBKTlVjb05rS1FCMFloajFObnA5STNRaGJ4YzlwS1ZOSEZfODRMMEVNZnBpSW5Fc1dSMHpLUkdPbk9TUFktWDQtMkhKN01yVFhwUXZGZnd2NmEtQXFLSDJmZGdHRW9iUXUyZFZZS20zTXlDWlY2TmVIaHZZQ0FOcnlB?oc=5",
+   "published": "2026-12-05T10:07+08:00",
+   "expires": null,
+   "extra": "LIFE 生活網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "71afb0162d98631f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "索尼旗艦電競耳機突降價 110 美元 黑白橘三色全特價",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYjZIWS1NWmxWeHAtUi10RUNpeVl2Tnl6dFNjaEx5YlFWYUxhSXZqcnV4TU9aYUdIY2FvUFppN2tyaF9vdDBLdC1lZEFjNjFTeWs3RWRhVGw0ajV0MFoxYU1Ydl9nRnA0UC1MM3JzaDJaV2R4ZkI4Y21pSi1veU9kb3RmT0JYazlGMkxHMDBVOExKazlFMW1KWWZZc3cwemNoWlhqZm91aGtBUGdoMFpTWHlyMUhCMG03dUVrY1BJRjROMTF1RFdlMWM0VXJpekNabUEtc1JUd3JNMHZxOEl3SmlRYUlHamZCN3VycHY4UlIzZUNPN05KYmdUNDVxSHdFV3FpTWlBcW5BSnBUNzFkaXRaWlF6TF84Q0hxeXdYd2tGbS12OGs2Y25MTGFUSE8xa0ZFbzdmMXRxNlU1Zngtbms4cWN5d0t4dGoxMU1vTkJ6R1pKWExSdGtoT2tDZkZiX01zcGJUR01kd3J6?oc=5",
+   "published": "2026-12-05T09:40+08:00",
+   "expires": null,
+   "extra": "商傳媒",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "36fbee5e00e757d2",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "手機特價優惠！三星S26 Ultra砍1.2萬 蘋果iPhone 18 Pro Max省2910元",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80UnNrOW5OSnV0U3BYVHNXbFMtZE1QUUxqbDY3U1dlOHFLRDFweWRYT1htaGliMVhLS00tR1pkb3lBRmdaQWVQY24zVllUakc0NmdHVW96dmVyT0xHYkZB0gFfQVVfeXFMTzRSc2s5bk5KdXRTcFhUc1dsUy1kTVBRTGpsNjdTV2U4cUtEMXB5ZFhPWG1oaWIxWEtLTS1HWmRveUFGZ1pBZVBjbjNWWVRqRzQ2Z0dVb3p2ZXJPTEdiRkE?oc=5",
+   "published": "2026-12-05T07:50+08:00",
+   "expires": null,
+   "extra": "udn科技玩家",
+   "src": "新聞：3C"
+  },
   {
    "id": "deb0254ec95bdcdc",
    "source": "Udemy",
@@ -169,6 +409,18 @@
    "published": "2026-12-04T17:54+08:00",
    "expires": null,
    "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "7f05dfb6563233e5",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多黑五壓軸優惠！蘋果3款商品同步下殺 13吋iPad Air省3600元",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BUUtWS05YeXl0Zmg1M3ZrLWFBMFlOQ245VTRQN1dsVk1vbHpyLTZXQWJuZ1AzaW5vc3BEV0o4VEtYb0lpMFNzTEx5SzVaR3p3cGwtbkI3VGVoMWdndjdIckFLWXc3SGRtb3R0eEZR?oc=5",
+   "published": "2026-12-04T17:31+08:00",
+   "expires": null,
+   "extra": "中時新聞網",
    "src": "新聞：3C"
   },
   {
@@ -1958,6 +2210,18 @@
    "expires": null,
    "extra": "UHK 港生活",
    "src": "中文課程/講座"
+  },
+  {
+   "id": "6b52f0120f0f2e70",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元 | TVBS",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZ1NpSVpWa0tvYUJZWE5OREdVZGlWaFVvRXF3Y29uY0hYdWt3REJuQktjb3NLOUZWMmZRUHFHNkxWbVVrdHc0OERZcEdwYWZYWkFpUENB?oc=5",
+   "published": "2026-12-03T17:48+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "新聞：3C"
   },
   {
    "id": "65ca6853e6fc0cc9",
@@ -5288,9 +5552,9 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀 7堂學AI應用/防騙/創意用法（附報名方法）",
+   "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法） - 東張+",
    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQNHBjWUxJejBpajczLXpNSFpZRGtFTFNuZTVPcTlaUTJza0JTSUU5YU9COG5YNFRZZ25ldDQwMW5WNExUUWtzVUdkX1lIb1Rhd0JZQ1QybTVIWEs0bEN0RXBUTTVuVEpLdnpPenhwWXkyZ0p3ZU1rTmhUSm1HQUtTS3Iwc2cwTXlSWW9RRDk0NDV2cWZ2VDd6NmdfTU5zWWQ4aEVfNjFlT0RNZEdoNlBaM3kyS0oxRmJZNDZmN0pDc0JTcDFBbks0T0IwN0RxOFlKd1JQTDZvN3g2LS15Zi1SMGJvdVh5WDBzODRUN0szYXptbjFMb1RHQWV2Ym9KNUhzd3VXd0hYTXpfeVpjTkNUVTBPYXNTdnotQkJQU0F5VGVFY01NX081YlV3djE4ZHZGYTZDNF9DdFdTcUFnVGpDUDRubTByMWRqUDFDTU9Fd18yOFByMGRGU3lqdVcyc1o2ZFYtT0RwRmVUWHkzRng0YXRVR0JfLVBTeDN6b3BmWV9YckhOZXRGT084VXUtZ29mUnJDbUpHTW82MVp2R3MyR2szaGNOQ1RYeW9ENzZnNjRIeFNuMkZBMndQR2J5b2dvMWhSQUlOTjY5UnBkQUc0dmpZNGZST2FvdU5DczRESncwRzNzU1BfSldKYlpwSVFvZ3pmV0ROczVTSERsOWxxZlpXQnEtaGs0d2VrX2FSa0puLVAxSUJmTU13a0RDR0hRRFR4a0hURGM?oc=5",
-   "published": "2026-12-01T16:20+08:00",
+   "published": "2026-12-01T16:25+08:00",
    "expires": null,
    "extra": "myTV SUPER",
    "src": "中文課程/講座"
@@ -5750,18 +6014,6 @@
    "expires": null,
    "extra": "卡優新聞網",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "b9aff01772e4d088",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
-   "url": "https://www.couponami.com/development-tools/ai-agents-copilot-studio-azure-foundry-microsoft-foundry",
-   "published": "2026-11-30T12:24+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "11932ff51b39e1f7",
