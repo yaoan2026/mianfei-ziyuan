@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T07:59+08:00",
+ "updated": "2026-12-06T15:25+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 63
+   "count": 54
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 15
+   "count": 12
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "236df644328a3268",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI Masterclass 2026: Build, Automate & Scale with AI",
+   "url": "https://www.discudemy.com/machine-learning/claude-ai-masterclass-build-automate-scale-with-ai",
+   "published": "2026-12-06T15:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a96e59e598185f6a",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "全國電子「雙12歲末鉅獻」限時開跑 搶搭政府節能補助最後一波",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSUtpb1JWWVItWUJIUUpBV0VhWWRIeHJfOFFLQ1Fsd1praW83Uk5vcVJVRXRnRjlNdTlWcW4xa181Y0xOWVhOaFB0eTFoNWxvWXc?oc=5",
+   "published": "2026-12-06T12:40+08:00",
+   "expires": null,
+   "extra": "中華新聞雲／中華日報",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-06T06:42+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "492ec755dcd4d698",
    "source": "Udemy",
@@ -265,7 +301,7 @@
    "published": "2026-12-05T22:22+08:00",
    "expires": null,
    "extra": "www.winnews.com.tw",
-   "src": "新聞：蝦皮"
+   "src": "新聞：3C"
   },
   {
    "id": "3dbf3c0d74a1b301",
@@ -724,18 +760,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-12-04T18:09+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
    "id": "9d885adc7a5a8112",
    "source": "新聞",
    "category": "優惠",
@@ -745,6 +769,18 @@
    "published": "2026-12-04T17:54+08:00",
    "expires": null,
    "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "5d6f9e56ec1dc1b1",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "陶瓷版小米手環10跳水價999元 氟橡膠錶帶親膚抗汙、高階版本甜甜價 #特價 (254604)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqTkMyOW5DUGNzeTNBRVFiYWZfMFo5UFhRQ3UwdEtCcVBlU01lVDFuU3NTamU2eDliekpRVnByTHNtV1ZNMnVNZHJMSjN3dw?oc=5",
+   "published": "2026-12-04T17:45+08:00",
+   "expires": null,
+   "extra": "Cool3c",
    "src": "新聞：3C"
   },
   {
@@ -1849,6 +1885,18 @@
    "published": "2026-12-04T09:01+08:00",
    "expires": null,
    "extra": "富聯網",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-12-04T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
    "src": "中文課程/講座"
   },
   {
@@ -4924,18 +4972,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "d622cda8cd944dd1",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
-   "published": "2026-12-02T07:30+08:00",
-   "expires": null,
-   "extra": "新假期",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "ae9d69f49148bb7c",
    "source": "Udemy",
    "category": "課程",
@@ -5980,18 +6016,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "19e9beefd99405b6",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "BossMind. . 廣州車展最貴嗰台車，唔係勞斯萊斯，係比亞迪。車頭 137 粒寶石，車標 24K 真金，車門同勞斯萊斯一樣對開，車價 208 萬——而呢個品牌，以前最出名係賣幾萬蚊嘅 F3。如果你有 208 萬，你會買呢台「坪山幻影」，定係買返架邁巴赫？\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #BYD #比亞迪 #廣州車展 #S580 #勞斯萊斯 #深圳大勞 #坪山幻影 #仰望  #仰望鼎曜 #山河鼎韻 #美股 #樓市",
-   "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxQeWNpcTFuU3A5ODFJT3c2YkRzTC1OVDQ4MmVESXBIdDVxUmlmVDBSbE52MWQ2NUozbmVvODJRTC1ObWtlM3ZfNFVuaWpvYVB1WldaRENMSldGQkZrSUh3NTAzWXNTSk8xSFY4c19xQzZjMVRhLU5MZWRZT0JzLVdyUGpZamlCbVdOWUR5N0FmLVBvVkNCdXhfRXBOSnpZeGxJNWVUTzMyR2g5Njc4OVBUVElHWEw2WE00RER1N2xMcTlDdW9HNnpzMUc2Zi1sZzBlRm40cXE3MWd0emhvU3FSVlJIYzBfUVkxWkZFU3RUMnlMNVg1Uy1Eb29DUXhiVlMydkZ1eTU2NFdic3ZiWm02cElsLXlDV1hXLVJnZE9pMGJxR0FnenVURjYzUmtzdGVSSjAzM2lYY1hDLXFpQjlaeE8wMnVZdkRXVDJwV3hULWFfYnlaU3hYbDZyYi11eDhWbDBJNkNiYlRwTmZ5UW1ZQk9iaW9oSS1vdTJ1NFFDTWJLVjhHazZfWTF0N0FGYXlvUUVCR0NkcXN6d2k4aTc3X1BiWi15cll1SEFtbzBwajJZSWZlMVRWRjhaWHhMMmhQcjh3RGpfcFlvOFVXRS12a0dIdHFSc0pUVWdheTd0TzVJU2t1bG5ZUnRZcW4zd2NSLXl2V2JjVWdOOUlKdWh0cmtGc3Nuc3BxVE5XVmpOR2F2cWNTZWpJTjRUQVFVZlJmZ1V0SDZPWFpiS1UzN0RiOFNJZVhrZFJzcFRmOUhhZ3dOSWEzbFNwUHZJbDF1MHBvRmd3S2xKc0xKaXlYMGpPMFFROTJvd3BMX0Uwb1hEVmxnVFp4bk9RUXBrUjdkSF9WN1VyNk54TTNRbVNRc0dFSEpSem9NTGtWUEo4WHlibWtnWXhpSlNkd2YxOTFNTTdBTW5IbWVlb2F0cExmWlB0NU4waTV4andJbDNiOGhBM01WQkhBV0ttU0tsLVNCZ3UwOThJdTFVNXJONHFsZHlPbW9qWDR2c1BQMHdyZm9Zd1hodDNGT191VUtSOGtRaEhzSk5NOWtGWEJEWVBzbXpZaFBqdndxVGZfNGVtbHhKV0tJZzdYalZRV0ktWFdxU3ZhckZDZnNZTDhyZFZzOGxXV21XUGFfYy1rUkhEdkp0bDZ5N0I5MTBiTk1BQWlKQXpSN0w0?oc=5",
-   "published": "2026-12-01T15:18+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "8810b1c618d67e89",
    "source": "新聞",
    "category": "優惠",
@@ -6016,30 +6040,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "dd7ea80395dc3d18",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT: Earning Money With ChatGPT - Easy Way For Beginners",
-   "url": "https://www.couponami.com/business/chatgpt-earning-money-with-chatgpt-easy-way-for-beginners",
-   "published": "2026-12-01T13:10+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2a1566e71fe66c3b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "A.I Marketing Unleashed- Beginner to Pro",
-   "url": "https://www.couponami.com/marketing/ai-marketing-unleashed-beginner-to-pro",
-   "published": "2026-12-01T13:10+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "6a4db95e0ce2b402",
    "source": "新聞",
    "category": "優惠",
@@ -6050,54 +6050,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "0813da8bf3724481",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI & Cyber Security Mastery 2025",
-   "url": "https://www.couponami.com/ethical-hacking/ai-cyber-security-mastery",
-   "published": "2026-12-01T09:51+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8262af3b17dd792a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Governance: Strategy, Policy & Responsible Deployment",
-   "url": "https://www.couponami.com/business/ai-governance-strategy-policy-responsible-deployment",
-   "published": "2026-12-01T09:51+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6af8ac5dde18b4aa",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "股票",
-   "title": "【免費台股講座】台北12/1、高雄12/8登場",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDBRTVJBbU9GLThYYmZERm9PNGFBVVZ3MkhiLXJTbXFhWUxKM0UxVE1YZUhzaWIyU3hjdlduU1c3VWRYdExJV21TQ0dDazJCOG84NWFUWHM1OU80Um5reVYtWHViLWxtZGNRcWphTTFsejlOQ3NWNHlBWlZQV1I1ckkxZmkyN1Fr?oc=5",
-   "published": "2026-12-01T09:16+08:00",
-   "expires": null,
-   "extra": "富聯網",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "beb459a8090e8cdb",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "股票",
-   "title": "【免費台股講座】台北12/1、高雄12/8登場",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2pkX09RalVZQlc0SzVCMFhCS3lWNnZSWldNQVh2MXFQa0g5d0d2WlNtejU2YktMeVNhZ0l2Y2xWQjk4bEh0a3l3RW8yTWdhYV8xTUlmS3J5QjRnZjAzQ25qdjg2Zzcyc3dmTFJKYnh6ODZwN0R4OER4RGVCWHhSX3VNSWt6ZW10?oc=5",
-   "published": "2026-12-01T09:16+08:00",
-   "expires": null,
-   "extra": "富聯網",
-   "src": "中文課程/講座"
   },
   {
    "id": "c87b6887d7048858",
@@ -7441,18 +7393,6 @@
    "published": "2026-11-22T17:19+08:00",
    "expires": null,
    "extra": "記者爆料網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "7475eaee4b3430b5",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "32吋電競螢幕特價4288元 Viewsonic VX3218C-2K曲面螢幕具備180Hz更新率與1ms反應時間#2K解析度(254286)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzTGtzY3loOV9WVEZRa0ZHSjdfV0MtbjNGYzBpbURuc0ZkVGJSWnQyTk9kdzl3MXBZdHNoenJLc3JZUFhWWnlCREN4alE5Zw?oc=5",
-   "published": "2026-11-22T15:14+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
