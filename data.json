@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T01:50+08:00",
+ "updated": "2026-12-07T08:10+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 19
+   "count": 21
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 12
+   "count": 14
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "PTT 禮券板": {
    "ok": true,
@@ -1920,7 +1920,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaWG1PSW9yLWFOcGtBTm52RFIzVHgwME9wb1FZN1BHMnlKSFJFclNzN3cyektKUy0xNlhXSlJ3ZGZIcGozYVM3U3A3ak0wblNZ0gFWQVVfeXFMT2piN1dZLS1ZeTJhak9ndE1CWEZ5NWhfSy1hOXVFVXpCQ1RzMFJBNnpZV21EcnRGVS03dzNyTmJOUEtwWldUakJfQmdJOXRRUFpVbFh5Qnc?oc=5",
    "published": "2026-12-04T10:29+08:00",
    "expires": null,
-   "extra": "UDN",
+   "extra": "udn",
    "src": "中文課程/講座"
   },
   {
@@ -2620,18 +2620,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "ef54e3153bbd3fd2",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "日文",
-   "title": "免費課程｜愛共融日語入門班12月開班！6堂學識五十音 零基礎都學得！即睇報名方法",
-   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc2lyZVQ5ejQ1UnVBQXBlOW5EWHJzVVc1Z29TUTZwQ0VybVdOZGF5Z0JxSVNnMmZycVhycVhJUm5RYW92QTVEYVpORDFGbHVoODVhVVVzVUx5VE1LN1FUR2VrNXR1Uk5NUXdDaGM5MlpsRkVIYU1DUmhqQWt5Wm1hdmRsMkd2ZVhQY2FseHY3a01YOE5sdkt6LU1NRFRxaHAtSGxfQWdtZVZ1bTRuVDRSLXlDbFowcjlGMHlEQTJxZTlZQXRNNG5FRGxNTEN3U3E0SWdnYVZMb1pNdUlMclRDN0lvRV9wRWVBNDg4S2d5anFfQ2dLZzV1d1N1Y2ROMTkwLUlIUl9GMW9YOWZMMVVIS3Y2ZUwtSXE3R2ZHQU1mZVF6Smt5cWxnYUVBQTg0TkJrYXhVdkVUVXV2eEhTb3JBZHhiMHlGVmdEVkppZU5kT29YNGd1cTlIWnRTZEpuVmE2SXBtMkYyWTZTZnVrOXktWXdDOVhKcXpILTdKZkhRYmVWNWhCT2ZfSjNDVk5CRE1TNEJiRExYQ0pwQ0loSExRclcxTG45cUhoT2JTdHYyc1Y0SFRnd3BFd3FpeDBqWDFtWHRRVC1DbkVhTG93Qm1VNno4QkhfYk5ITmFpU2hGVm9YQ21JWDJFbExjX3d5LUhXeVNF?oc=5",
-   "published": "2026-12-03T19:02+08:00",
-   "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "9d3423a3257894ff",
    "source": "中文課程/講座",
    "category": "課程",
@@ -2990,6 +2978,18 @@
    "expires": null,
    "extra": "TVBS新聞",
    "src": "新聞：3C"
+  },
+  {
+   "id": "ef54e3153bbd3fd2",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "日文",
+   "title": "免費課程｜愛共融日語入門班12月開班！6堂學識五十音 零基礎都學得！即睇報名方法",
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc2lyZVQ5ejQ1UnVBQXBlOW5EWHJzVVc1Z29TUTZwQ0VybVdOZGF5Z0JxSVNnMmZycVhycVhJUm5RYW92QTVEYVpORDFGbHVoODVhVVVzVUx5VE1LN1FUR2VrNXR1Uk5NUXdDaGM5MlpsRkVIYU1DUmhqQWt5Wm1hdmRsMkd2ZVhQY2FseHY3a01YOE5sdkt6LU1NRFRxaHAtSGxfQWdtZVZ1bTRuVDRSLXlDbFowcjlGMHlEQTJxZTlZQXRNNG5FRGxNTEN3U3E0SWdnYVZMb1pNdUlMclRDN0lvRV9wRWVBNDg4S2d5anFfQ2dLZzV1d1N1Y2ROMTkwLUlIUl9GMW9YOWZMMVVIS3Y2ZUwtSXE3R2ZHQU1mZVF6Smt5cWxnYUVBQTg0TkJrYXhVdkVUVXV2eEhTb3JBZHhiMHlGVmdEVkppZU5kT29YNGd1cTlIWnRTZEpuVmE2SXBtMkYyWTZTZnVrOXktWXdDOVhKcXpILTdKZkhRYmVWNWhCT2ZfSjNDVk5CRE1TNEJiRExYQ0pwQ0loSExRclcxTG45cUhoT2JTdHYyc1Y0SFRnd3BFd3FpeDBqWDFtWHRRVC1DbkVhTG93Qm1VNno4QkhfYk5ITmFpU2hGVm9YQ21JWDJFbExjX3d5LUhXeVNF?oc=5",
+   "published": "2026-12-03T14:02+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
   },
   {
    "id": "7ebd892a39f46a2e",
@@ -6517,18 +6517,6 @@
    "published": "2026-11-23T08:27+08:00",
    "expires": null,
    "extra": "蕃新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "e27eaa853f6f7c97",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "黑色星期五電競螢幕大降價 微星240Hz OLED下殺300美元有找",
-   "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPZ2FHUGFtaXRwRXNfUV9rOUV0dVlrcUJVeVdFbEZNcHphS3RqbTJaUlNrdDFBMy1UT3RlN1A5MTN1ZWlLWmF0eWFlcUU1aXJ3T1ZlNTFsWFEyMkxtOEZNNm0zNkhqNlhUalVwU1lSTEhZeWNiQVBVNUgzSE4ySmZCSThXWTg0aTkxX1hueXNLZzZfQUFZU0ZIWW5hd0EwUUlabWk1bEJRWmlIdDFzTmJaYnhQdVBxd3hndnVXT1FMRXpMODV2bVNYS0d4TldDVmVRTEJseHY0dmdGMmdOSjkwTFdVSFlwMHFadWZ0MlZDVUp6TUtkWmZxbXZ1NktrTkxBbFcxQy1XUzFFaWZmQklZRm1FdzBQWEhmeUY3Q0diUkQxM1RPS3hNY3o3MTV6OTgtV294MF9DSm5LRkRrY2haNXpDN1RpUExBbmtCOVR2UVdyWmE4d3JOY3BZd2pqSWd2VzBna1N4SEU5d3M?oc=5",
-   "published": "2026-11-23T06:47+08:00",
-   "expires": null,
-   "extra": "商傳媒",
    "src": "新聞：3C"
   }
  ]
