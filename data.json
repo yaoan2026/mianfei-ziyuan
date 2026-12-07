@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T08:10+08:00",
+ "updated": "2026-12-07T15:58+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 21
+   "count": 29
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 14
+   "count": 16
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,126 @@
   }
  },
  "items": [
+  {
+   "id": "8655af52662fd608",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Certified Chief Data & AI Officer (CDAIO) Executive Mastery",
+   "url": "https://www.discudemy.com/business/chief-data-ai-officer-cdaio-executive-mastery",
+   "published": "2026-12-07T15:58+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "891d2f155448c9b6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AB-210 Microsoft Dynamics 365 Sales AI Consultant Associate",
+   "url": "https://www.discudemy.com/business/ab-210-microsoft-dynamics-365-sales-ai-consultant-associate-q",
+   "published": "2026-12-07T15:58+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "33297daa9f6205ad",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Enterprise Generative AI Systems on AWS Certification Course",
+   "url": "https://www.discudemy.com/aws/enterprise-generative-ai-systems-on-aws-certification-course",
+   "published": "2026-12-07T15:58+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9bf9705544ec11ef",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Enterprise Generative AI Systems on Microsoft Azure",
+   "url": "https://www.discudemy.com/business/enterprise-generative-ai-systems-on-microsoft-azure",
+   "published": "2026-12-07T15:58+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0b530057c805ea4b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Security & Governance Masterclass: Build, Attack & Defend",
+   "url": "https://www.discudemy.com/machine-learning/ai-security-governance-masterclass-build-attack-defend",
+   "published": "2026-12-07T15:58+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9355ab2b0f82c64b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Cooking Up AI: From Basics to Agentic Systems",
+   "url": "https://www.discudemy.com/machine-learning/cooking-up-ai-from-basics-to-agentic-systems",
+   "published": "2026-12-07T15:58+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3652af31ee696c03",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "6GB版Redmi 15特價4999元 6.9吋大螢幕、144Hz更新率、續航力2天 #備用機 (254656)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqTmhTT29xMDZxMEI2WldvclAtMDgyNjJUQkFQWVRMano0ekZ2OFVnWjdzbWkwb3B0UGhMSE5LMXJxcnJqZnE5UmRQR3hPdw?oc=5",
+   "published": "2026-12-07T12:57+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9fbc67851a114959",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI免費課程2026｜GoogleOpenAIIBM自學證書點揀 1日讀完幫CV鍍金",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaE9jV05YWDAtaUttMzF4dTM5MGFoLV8zRXp3emZNU0RzT1lST1FOZ2FGM05nVWExQnljQjNoLVR3UzU1T3IxNnA4eHBxUnBFc011Z3FjUEtwN2QzZVRSb1ZqOXoxOEx6WmtlUmVyeWRlT2tyLVpnU3ZLVXBzOXJRdWNWeXYzVzA5bnJGQTF0T1loYjU3cUo5THFtVkMwZ0s1eTQ4VFhUU0hzZzFpdEJYak9UWGw4OGpueDlB?oc=5",
+   "published": "2026-12-07T11:32+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "73f4de9e0df88df4",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "全國電子雙12歲末鉅獻開跑指定大家電6折起滿額加1元送AI眼鏡政府節能補助進入倒數筆電69折起、家電換新享多重優惠兩位店長獲全國商店傑出店長肯定",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mLVo4TUwtaFlUcXJQN3A0bWRtOU1EU2lIUGItdzhrbmpKZldERUg0bVRaZU1BLWNHbnNLV2loa3l4Ullmd0dkWDR2eWZCQ1U?oc=5",
+   "published": "2026-12-07T11:15+08:00",
+   "expires": null,
+   "extra": "品傳媒",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "a6cc06f4fdc05413",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "股票",
+   "title": "【免費台股講座】台北12/1、高雄12/8登場",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUNpN2dHdVJnb1BzbE9mY1RIVDV0TG02REtrb3pOVTAzeGRRUThlSC1qT1JJNW5MSFRXbUhZbXZJUG9rN1VkQVB1RFVQUVJfN0lDR2hUbUNRNjBlanN6NzAtV1FSSi1FX2JGUk1Hd29WNXpPRFNrZ1hxOG92OTFEUkh1bkNWVnNH?oc=5",
+   "published": "2026-12-07T09:07+08:00",
+   "expires": null,
+   "extra": "富聯網",
+   "src": "中文課程/講座"
+  },
   {
    "id": "6d925e029605569f",
    "source": "Udemy",
@@ -1920,7 +2040,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaWG1PSW9yLWFOcGtBTm52RFIzVHgwME9wb1FZN1BHMnlKSFJFclNzN3cyektKUy0xNlhXSlJ3ZGZIcGozYVM3U3A3ak0wblNZ0gFWQVVfeXFMT2piN1dZLS1ZeTJhak9ndE1CWEZ5NWhfSy1hOXVFVXpCQ1RzMFJBNnpZV21EcnRGVS03dzNyTmJOUEtwWldUakJfQmdJOXRRUFpVbFh5Qnc?oc=5",
    "published": "2026-12-04T10:29+08:00",
    "expires": null,
-   "extra": "udn",
+   "extra": "UDN",
    "src": "中文課程/講座"
   },
   {
@@ -4900,18 +5020,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "c2df06bd805d361f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Grok Mastery: Programming, AI and Problem Solving Skills",
-   "url": "https://www.couponami.com/machine-learning/grok-mastery-programming-ai-and-problem-solving-skills",
-   "published": "2026-12-02T13:12+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "f8195ed150afa0c8",
    "source": "新聞",
    "category": "優惠",
@@ -4934,78 +5042,6 @@
    "expires": null,
    "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "c16623f8b848a832",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "港大長者學苑最新AI課程！55歲或以上免費報讀 輕鬆掌握人工智能",
-   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQYkg4ellVZ2xqUkpxYnVJNEE0NXlmeW12clMzOXV3cWpoTW1EU3lJUVpZWlhYeWVMSTRENWdBN3B4NGRqNHkyazNyTjlOWXd3dHlhX3ZUWWtvUEE4MGlPbjNXbWtoYUxlZFlxd0VId095TXlrdXd3YzVPRGc5NGN3LVFhN3N6UDgtV1ZneDNNWEdDaUQ3U3BCeUhlRmZuLWE3S1M4Q2hmZnprdXlHRjJtZGl2VUdLTk9lZGhFX25obHZHNDRDM2F3QXg4c2hDMlAtSm1wY1gyTWV4SXpQb3BCUnlrU256WUNsSS13UDJOMnktU3lmeFZMY2tXMnNSc1hWbXJPYmdJenVVY3ZHSWpLazFydF93c1EwNENGdkdoMml0SlpGYThYcHpYVUVJV3R3WENwWE9jX0hzM2hMTVN5N016ZkpmRVd3OFpUN2l2d3NGOTJ2bExDOGQ3OWdkN1BaRWdpSDV6R19BaHhfVnVGNEtrUm9jcmp4VWF1LWlPMFZWdGszZEdUbm9rSThfbm9sejROTEFB?oc=5",
-   "published": "2026-12-02T10:50+08:00",
-   "expires": null,
-   "extra": "星島頭條",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "61712dea51572c4a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Automation Workflow, AI Voice Agent, Vector Database, MCP",
-   "url": "https://www.couponami.com/machine-learning/ai-automation-workflow-ai-voice-agent-vector-database-mcp",
-   "published": "2026-12-02T10:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6864675872372114",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Product Managers",
-   "url": "https://www.couponami.com/business/product-management-using-chatgpt",
-   "published": "2026-12-02T10:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "5a9d4d3b665ad9bb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Management",
-   "url": "https://www.couponami.com/business/chatgpt-for-product-managers",
-   "published": "2026-12-02T10:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4da010de84fbca8e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Presentations with ChatGPT",
-   "url": "https://www.couponami.com/machine-learning/presentations-with-chatgpt-aece",
-   "published": "2026-12-02T10:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c2da3e3b35309826",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Management & Innovation",
-   "url": "https://www.couponami.com/machine-learning/chatgpt-for-product-management-innovation-aece",
-   "published": "2026-12-02T10:15+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "863a1eee050f7491",
@@ -6397,126 +6433,6 @@
    "published": "2026-11-23T16:13+08:00",
    "expires": null,
    "extra": "Yahoo新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "523eeff2909ebbb2",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 13黑五下殺8千有找！STUDIO A認證機3.1折、Mac筆電省2萬",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sTDAwTjJMN3BTY3NDbWtkWWJQUnMwclpYY2JZbm9OVWVkNmVjNDBEdmNXYU9EUlMxQUptSVY0WHp1QVpJUzBnOWNFQ3HSAVJBVV95cUxNNV92LXUwMjM5bXF1SUE0ZXJSNG11UVhJUWlkWVZRSXEwTzlNQ1Fid0dTZG1DeWx6Ml9WVDAzVmVQa1F2VS1IdzN3S1RQRVpWYXJn?oc=5",
-   "published": "2026-11-23T15:58+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "7048f77e411aea26",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "STUDIO A攻黑五優惠！iPhone 13整修品特價7900元31折起、蘋果新品砍2萬",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScWRkbHNJc192cnZCV0I2MFFObWxLNUJ4VnJmSkpLVGZvdmIzTVV1RE5LN0hNa09peDJoMG1oLU0ta1pxVGNIUFZDTUZkX3hpVElCRXRhOEY1Z9IBX0FVX3lxTE85RDZqTW9QeGtERjZhQ2pwbl92RkhiaXkyUno1N0V5T2pSVHF0eFRYQWJoWkwyWWU4UDAyMnRNcjZFdnBvY2FIbFRNaHlHOVFPUFI1TkNUV0cxTy1ZLXFz?oc=5",
-   "published": "2026-11-23T14:55+08:00",
-   "expires": null,
-   "extra": "udn科技玩家",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "922f748bb5081245",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Razer Kraken V3 X耳機特價1312元重量僅285g、40mm驅動單體、支援RGB燈光 #電競耳機(254299)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TR3VnTlBSTnlCNk9lNmQzSDJsQ1RZaUk2VGlUa1JZNFpkMXJCdENFTWZZRTNiS2t6NXdvd2VxWW95SGFDa19kdlI2djJ6Zw?oc=5",
-   "published": "2026-11-23T13:49+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "5c7f38be0b5915f9",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 13只要7900元！蘋果通路黑五特賣來了　認證機最低3.1折",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Bc2loTmxpY1hvc29wSlBfa2JSSDRUQ2I1eVlDSlVHZjBPOXdvNlJ1dVpXVGNob1B0Z29FVkVOOEgxSFFRSi1N0gFMQVVfeXFMTmY0TXRNcUFYb0dQUXFHT20wYTBpWlR4MVc2REt3VTBwSWRLRDZkN3J5aF9zWjAwWFQxdnVoWjhxdDVvMXYwM2ZCdjRQXw?oc=5",
-   "published": "2026-11-23T13:30+08:00",
-   "expires": null,
-   "extra": "自由電子報3C科技",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "72219b81e481442b",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 13只要7900元！蘋果通路黑五特賣來了　認證機最低3.1折",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mNE10TXFBWG9HUFFxR09tMGEwaVpUeDFXNkRLd1UwcElkS0Q2ZDdyeWhfc1owMFhUMXZ1aFo4cXQ1bzF2MDNmQnY0UF_SAUxBVV95cUxOZjRNdE1xQVhvR1BRcUdPbTBhMGlaVHgxVzZES3dVMHBJZEtENmQ3cnloX3NaMDBYVDF2dWhaOHF0NW8xdjAzZkJ2NFBf?oc=5",
-   "published": "2026-11-23T13:30+08:00",
-   "expires": null,
-   "extra": "自由電子報3C科技",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "31cc4d982e38087f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026黑五電商優惠》PChome、momo、蝦皮折扣與信用卡回饋總整理",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtOXUzS2xFVHo1a20tZDZ2OWFJTmZQN1ItbHotbkFScm4xQUJoZVl5emZPSEMxX19hYWpza004SWFUTy1aRDJEY3V2MGxDUQ?oc=5",
-   "published": "2026-11-23T11:32+08:00",
-   "expires": null,
-   "extra": "TVBS新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "c1626180c74779ee",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五開跑！85吋電視「狂省2.3萬」 首日35款優惠一次看",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42SDdhNVlNY2N4TTZxS3ctQkh2SUxGN1hyZVh4WlNCUURLLUFlX2tHV29BdWhFclNSajhzX2lIOG8tdG5FOHRHbUJwQ1BnWmF4TFRN?oc=5",
-   "published": "2026-11-23T11:03+08:00",
-   "expires": null,
-   "extra": "中天新聞網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "60d21380704a6416",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五開跑！85吋電視「狂省2.3萬」 首日35款優惠一次看",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOMEFlQTN2aURIYnNCdzB5LWdWaWQzME80YnFFWEhPLVFDMENERno1N1lQOFVjcmJpLUZ2SVNBRFhRWUtBMzVFcjhiTF9nVlpRQ1JhMFZNX19jNUM4bVhOTC11NWN0QU5fWmZfdlB0YWNnOHo3NDYwTnQ0c09naTNHY2k5WUtBNEVjR0w1MWduSzNHbVFQS2hOSEtDOXV3amVRcTEzUlNBNEg5QnlLUVhSN1FabG55TW5ScUZUVVJVUkpXX1pCcTEwOVJEd1NNeHE1SjJ4VElmbThjeHdtdUtGVUgyZS1xdWdvTGhzM0NwWm56TE43TVVxUi1KX0VpVkFoNUp5NTRZRE0yRkFmM3lHNFNOdVVxWVBYaGxQTHRBQk5rZmRsWGpBOG5jaVVLakZaWmFWQjZoUkdUSE4tMWlDQ3phOUYwYkxmdEJGdU1hVQ?oc=5",
-   "published": "2026-11-23T11:03+08:00",
-   "expires": null,
-   "extra": "LIFE 生活網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "ee0e26171e0053d0",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮擴大年末優惠 四大檔期「滿800折 100」人人有 助攻賣家成長",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PVW0zU2p2dG5Hd3FIY2ZMNjF3MXRHOVZpbWdLUXlhQ0ttcVl3U3FScUEzMTNjQVpKN1NLbElYbWVFS2dKLU1nTkJrQ3JEQ1ZyLWc?oc=5",
-   "published": "2026-11-23T09:44+08:00",
-   "expires": null,
-   "extra": "鏡報",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "e8e6c77345d38752",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "亞馬遜黑五促銷提前開跑 蘋果與索尼熱門3C降幅破百美元",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YU05fYU15ZEJQNl9QWlN2V0hnc09WUkF6d0hCT0J4YWE2TWxLYWI3dEVodF9HeUdTdEJpcXFTTnR3cDByY0EwRnJEcUhDY1FsdlE?oc=5",
-   "published": "2026-11-23T08:27+08:00",
-   "expires": null,
-   "extra": "蕃新聞",
    "src": "新聞：3C"
   }
  ]
