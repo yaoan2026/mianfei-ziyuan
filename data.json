@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T19:12+08:00",
+ "updated": "2026-12-10T10:56+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 49
+   "count": 41
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 12
+   "count": 13
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 10
+   "count": 11
   },
   "新聞：3C": {
    "ok": true,
-   "count": 6
+   "count": 8
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,318 @@
   }
  },
  "items": [
+  {
+   "id": "db6719e95fa346a3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MCP for Leaders: Architecting Context-Driven AI",
+   "url": "https://www.discudemy.com/machine-learning/mcp-for-leaders-architecting-context-driven-ai",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "fbc1c77658c6d384",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "RAG Strategy & Execution: Build Enterprise Knowledge Systems",
+   "url": "https://www.discudemy.com/business/rag-strategy-execution-build-enterprise-knowledge-systems",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "25eb82343a5e7b58",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The Complete Guide to AI Infrastructure: Zero to Hero",
+   "url": "https://www.discudemy.com/machine-learning/complete-guide-ai-infrastructure",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8a0c667d929cb8ac",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Driven Cybersecurity Automation",
+   "url": "https://www.discudemy.com/machine-learning/ai-driven-cybersecurity-automation",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f4101d96aa8c1955",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Security, Governance & Compliance",
+   "url": "https://www.discudemy.com/network-security/ai-security-governance-compliance",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ca0bbc3ac056be80",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Clawdbot: Build Real-World AI Agents Without Coding",
+   "url": "https://www.discudemy.com/machine-learning/clawdbot-build-real-world-ai-agents-without-coding",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3cea34da0721b06e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Product Management for AI & Data Science",
+   "url": "https://www.discudemy.com/business/product-management-for-ai-data-science",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "e8e53c45e740ea8d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Natural Language Processing, AI Engineers & Data Scientists",
+   "url": "https://www.discudemy.com/machine-learning/modern-nlp-for-ai-engineers-data-scientists",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "604052ca31491e22",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Full Stack AI Engineer 2026 - Generative AI & LLMs III",
+   "url": "https://www.discudemy.com/machine-learning/full-stack-ai-engineer-2026-generative-ai-llms-iii",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "66a0093330471fc5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The Ultimate AI Engineer Job Preparation Course (2026)",
+   "url": "https://www.discudemy.com/machine-learning/the-ultimate-ai-engineer-job-preparation-course-2026",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "090363ab6d976287",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Applied Prompt Engineering for AI Systems",
+   "url": "https://www.discudemy.com/machine-learning/applied-prompt-engineering-for-ai-systems",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "12ba02beacbb86c9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agentic AI: Building the Next Generation of Smart Agents",
+   "url": "https://www.discudemy.com/development-tools/agentic-ai-building-the-next-generation-of-smart-agents",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a3b808b1d309c7cf",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Generative AI Foundational Certificate Course",
+   "url": "https://www.discudemy.com/machine-learning/generative-ai-foundational-certificate-course",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "16ef2da309df1fc7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "[Non-Technical] AI Product Manager Explorer Certificate",
+   "url": "https://www.discudemy.com/business/ai-product-manager-certificate",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "7d204db7b58afe56",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning & Artificial Intelligence Beginners Course",
+   "url": "https://www.discudemy.com/machine-learning/ml-ai-beginners-course",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "e895348467646206",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "[Technical] AI Product Manager Explorer Certificate",
+   "url": "https://www.discudemy.com/machine-learning/ai-product-manager-explorer-certificate",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "de8e01a8905b49be",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Engineer Professional Certificate Course",
+   "url": "https://www.discudemy.com/machine-learning/ai-engineer-professional-certificate-course",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "dfe6be7c879d193d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Engineer Associate Certificate Course",
+   "url": "https://www.discudemy.com/machine-learning/ai-engineer-associate-certificate-course",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "dc64539927f318cc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Certified Chief AI Officer Program: AI Strategy & Governance",
+   "url": "https://www.discudemy.com/business/chief-ai-officer-program-lead-ai-strategy-governance",
+   "published": "2026-12-10T10:56+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ac8ed0b8438fe130",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Xbox首款口袋型手把來了！Xbox Nano控制器只要1,599元，體積縮小超好帶，手機、平板、PC都能連。",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qVGZNTE9JZWRLUE9tNk9IdkNTNjI1VV9WZ1VGNDhuLVc5QXlHall0bm5XVVlkd0NLZTVKNGdIXzFOczVMb2NjS2V3S3huZw?oc=5",
+   "published": "2026-12-10T09:54+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "558a58379d79d002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "雙12電商優惠快搶！蝦皮1.2折券、PChome現折1212元，樂天、momo也有活動",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUTZPa0otRFhibEsydkdTQlVEMnBncFBiSFVPSFE4T0JEWUFiNTZuUnRqRl9NYm5pcVRYdVFoUmx6SGV5Ylg0YmltM1pSOXoxdUlJ?oc=5",
+   "published": "2026-12-10T06:00+08:00",
+   "expires": null,
+   "extra": "食尚玩家",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "915eb598562bafd8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮雙12夯品12元起momo電玩贈經典遊戲- 消費新聞",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXp5Wk9KQ0t6d1Vid21McWZ4R3UtS2FZc1k4LUpuQUw3cDloS0lzY3pRSE80T3ozSU5iaXM0VXNSRzZucGlOZmp4dGlsZHRDbmZrOUthcm5ZSS1BdkhkSEg4Q1o0eC1sZmZRV1cydVFPaFFDb0p1MFlVWVFwX3NVVnlrR01zWXBq?oc=5",
+   "published": "2026-12-10T02:45+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "d53ceadd069ee4d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮12月11日起調漲免運專案服務費！抽成6%升6.5%、每單60元變65元，3方案一次看！",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiRGNBc1luT3psdXFUdjV5Y0tiYXJvVE5aUmhxc09QQy1Zb3ZoZFI0R0JCbXpCN05rSGNvN1pBTHdXa1lua1A4MkZFNHg?oc=5",
+   "published": "2026-12-10T00:25+08:00",
+   "expires": null,
+   "extra": "JUKSY 街星",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "43610b2eccde1079",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 收工搭車返屋企，都可以冇命。紐約地鐵華梁傑財，42 歲，廣東恩平人，喺紐約布魯克林做廚師。11 月 25 號晚收工搭地鐵返屋企，俾幾個少年圍住打，昏迷九日之後腦死亡。\n兩個施襲者，12 歲嗰個最多判 18 個月，17 歲嗰個最高判 25 年至終身。法官仲同被告講「只係指控」。相差幾日生日，相差二十幾年，點解可以咁荒謬？\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#梁傑財 #紐約地鐵 #華人廚師 #JackyLiang #布魯克林 #少年犯 #美國夢 #司法爭議 #紐約治安 #亞裔廚師命案 #BossMind",
+   "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxPRFRCXzM3cmNTdjFkYTJtcDJUVTdFQ0VpMEJMc1dYdHpWeTBfUmtOQnQ2VklmOUFyTlI1QVdKWUMzZXE1QkxqcHhsYmE1OU1LbDVMampzTDRWLVJoUmd6cnNlUzY3eEs4SUoyWVMtbTNnT3ZBWmNkS1dKTE5LQTFITGxBQ0NKaUNJM3ZlMmx2NXhnZWFzZnRXeG01dVV2cGVkWm9BY1VBdndLTjNFbWJuR0x4R0J4ODBGbG1TQVBzV2FSb3pCOXNDVjJhdzFIT0c3bDFoUGM2X2hWTmxUS21XRVRTRkxLVmpieXlLZXg3MVNwN3plWm1GbG1CLTduZ29pRl9KSU05V2lUdmNPMmVSRThvT2dVRjlIak9FSWFMUThocHR1N01zVF81QkNlUzZ3bF9sT29aZHk1ZGFRNkRiTjQ5Nnp2NDU4UTBoa2FNZjF3angtZGpWY0szRGFxbktMdHVpeVkxZjFVRWVNaV91MXpLS2xfVmUzX0NBbG83d0pPbm5UZVVGSFRlSTU4cGx2c2JrZ2tpN01mVFRpVlg3S2huSkkxYkU2ZGUtNUY1ckl0RXBsMnE1d0JRa1FYQXdFWi1wSkx6RlNoTzkwbzUzUEJ4cjhMVVB2ekhHYkJlZVRlbnBkOC1Yc0FmRHE1QzQ0VnZncGs2TXBadlhjSUtOZ211elhITmtoQWFpcnNVUVBReERSMEk2cUo0UkR1eXAtOHVaUXBoNC1IR3l6Q0hBLTVpVW5PM1FQWlg3ZllpODBSWGgzODVLckZTSHdCc1RUbXU1NFhKWDM3d1Q4ZUtnYmhPeGZoMzRpVzI0dnNZY2tpdV91RnJZZUMwUUdMcVJWR19ld19sWXdKN2Z4NHVxNkljU01pbEwyZG5ObjRYdGotb1pVYkNBcnYzYWhNVjlkZElQVi1vYTJfMjlwend5R1dJaTFGMnRBaHFfUnB3aHJZVTVYcjhUTWRjRFhwOU1HcnlYM1Nfdko3blJYSEQ3bTJqcFV1eEw5ZFpwb3dkY1FIdjFET1oxc0s3UGVOTk9oczA5aFJaYWNGUkI5NGFxLU8xRkxybHNvbFZheGoxX2ZnVUFpS3IwaFg2UFV2WExPcmZqY05XOEZjeWZfQk5ld3R5YmtEbU5PVTJ2Z0pGYmJycy05eXg1LTdKeEU3RXduWjFWUTZqRWc1Q2xyUXRXZzV3TXZzREszaWUtMkQ0bC1udjlqZ2hDeXhIM0RqSmV1OWxXSmwwUkhiUDkzdlI2OWxJaDNJeXlUNXlzVg?oc=5",
+   "published": "2026-12-09T22:00+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "4e4a9bb85c1263cd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "27吋2K螢幕3799元還送掛燈微星MAG 275CQF E18支援180Hz更新率與0.5ms反應時間#曲面螢幕(254738)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kTUJQWHJpLXBhVkNwOThWYTlRNlQtS3RoSk44MEYyUklzT3NlckhYYTZQSmdpMkxsVGFKWVREYWQ0aEJqRW1RUjJiUjZHQQ?oc=5",
+   "published": "2026-12-09T20:40+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e1b0857aea27b651",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "股票",
+   "title": "掌握台股投資新契機 統一投信12月全台六場免費理財講座報名中",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yQ2ZfSlRpbWJaNUM0R29jcUhjWF9jRVE1eVVCazVzdUc2MTgtTHRhUFNPeHhrOVhzX19sdXFNREx2VDN1RERpUnJMRnlSSk9W0gFWQVVfeXFMUF9Ocllpakk5T2t0TmwwNzJtRkVfWG0xVjExQVRjcjJhcHNWTUp6U241ZjMtZ3Q4QUhTcTBjV19WTzBSUkdxd2RWSUJhS1JxWDFES2JreHc?oc=5",
+   "published": "2026-12-09T19:30+08:00",
+   "expires": null,
+   "extra": "UDN",
+   "src": "中文課程/講座"
+  },
   {
    "id": "fb3593b845e9d321",
    "source": "Udemy",
@@ -292,18 +604,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "03031c9f5416c5f0",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "DJI Osmo Action 4出清特價5984元前後雙觸控螢幕、支援120FPS的4K錄影、18m防水 #運動相機(254689)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OSWtKUWlZUlZKNG9wa3ExTGJTSEtWM01lZDBYX3FxSDNvUGh4OXhYcEJtSGpHVEpXMzl5RlFleTlyZUN4X0xvdHREdng1UQ?oc=5",
-   "published": "2026-12-09T18:41+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
    "id": "c260032ad5216fdf",
    "source": "新聞",
    "category": "優惠",
@@ -542,6 +842,18 @@
    "expires": null,
    "extra": "卡優新聞網",
    "src": "新聞：蝦皮"
+  },
+  {
+   "id": "03031c9f5416c5f0",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "DJI Osmo Action 4出清特價5984元前後雙觸控螢幕、支援120FPS的4K錄影、18m防水 #運動相機(254689)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OSWtKUWlZUlZKNG9wa3ExTGJTSEtWM01lZDBYX3FxSDNvUGh4OXhYcEJtSGpHVEpXMzl5RlFleTlyZUN4X0xvdHREdng1UQ?oc=5",
+   "published": "2026-12-08T12:49+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "d189d4bc321c9c46",
@@ -1540,6 +1852,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "03e0bb7c6f129027",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI寫歌、自媒體經營都能學！ 新北30堂免費課程助青年跨域學習",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GYWlSNldjcWdZUjAyY1RrbjRYSVhndjRRSzJGd1BuTzNXWXNNTHlRQ3lEX04xalFjNDFNZnM5alJQUkNoVU5uWWUwRmVPNDA?oc=5",
+   "published": "2026-12-05T16:00+08:00",
+   "expires": null,
+   "extra": "品傳媒",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "a68d488ab4278e22",
    "source": "Udemy",
    "category": "課程",
@@ -1804,30 +2128,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "deb0254ec95bdcdc",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Image, Video and Music Creation",
-   "url": "https://www.discudemy.com/development-tools/ai-for-image-video-and-music-creation",
-   "published": "2026-12-05T06:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "092711425c09e83c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Investing in Africa - Key factors for Investors to consider",
-   "url": "https://www.discudemy.com/business/investing-in-africa-key-factors-for-investors-to-consider",
-   "published": "2026-12-05T06:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "15fdc6be626d6185",
    "source": "新聞",
    "category": "優惠",
@@ -1838,18 +2138,6 @@
    "expires": null,
    "extra": "民視新聞網",
    "src": "新聞：3C"
-  },
-  {
-   "id": "63f25853cd3ba100",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude Certified Associate Foundations (CCAO-F) Exam Prep 26",
-   "url": "https://www.discudemy.com/machine-learning/claude-certified-associate-foundations-ccao-f-exam-prep",
-   "published": "2026-12-04T21:29+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "9d885adc7a5a8112",
@@ -2905,30 +3193,6 @@
    "published": "2026-11-26T11:30+08:00",
    "expires": null,
    "extra": "新假期",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "2cba47367d6f411e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026好市多黑五到什麼時候？14天優惠商品一次看！電視/黃金/生鮮...搶購規則、營業時間、黑鑽卡會員｜ 不斷更新",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QVm9fRkxIajdnMGdETEdSVktKWXRac1pkTy1HVGp0SHh1d0YtdnNwZGdXSHh6bE4xVDlEdzRnS3UzRkNxMENYYkZBSlZDRGtF?oc=5",
-   "published": "2026-11-26T08:00+08:00",
-   "expires": null,
-   "extra": "風傳媒",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "8cad9809cd567648",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "燦坤黑五購物節開跑！家電3C最低5折起 滿額再抽歐洲遊、藍牙耳機",
-   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOZ0dhWnM2eGc1UnpMRmdLU203VGNlcUtsNG1IbENvQ1ItZ2toYXFQTWJia25EVWg0eHpzeFdiMEpOUkVXalhHd0ZGQVl6ajY2MW1vSFIzbl9uRjFHcXdxUG1xM2hPM3o2Yl9zMklPdUo3bXZOZUhjMGNxdWZEczdYdHJ0NmFRRk9BYWRKRmlLWGtqWWd5TUxvbmFabTNPTG1nSG4yMEV2WUdmRmo3SzRKUm14bnBaR2hKNlkwS2ZvVTNaUjZRMm9HMGJpc3ZWM3N5VGszWGViYU9tQUcxNURiQkwwNDdHQmt1SUJXbGJOVVVITGdLcW85NUFHelItU0UtaDFZSFRlZTlBMTNIRzJHSmk2anNsWGh0b3RlYkthZE1LMUtRaVBvV0JPdGxVUEc0dGM0NnQ4Nzg5RTdZSTZXMjdua3dpblZYenpCZlFmcEdjSExEclhQRkZmNDZSZktvZUhBM250M1BjdHRiMlc0?oc=5",
-   "published": "2026-11-25T22:21+08:00",
-   "expires": null,
-   "extra": "LIFE 生活網",
    "src": "新聞：3C"
   }
  ]
