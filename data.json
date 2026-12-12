@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-11T17:11+08:00",
+ "updated": "2026-12-12T10:25+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 24
+   "count": 6
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 9
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 14
+   "count": 15
   },
   "新聞：3C": {
    "ok": true,
-   "count": 10
+   "count": 15
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,222 @@
   }
  },
  "items": [
+  {
+   "id": "aae9258347dfef03",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI PRODUCT MANAGER Skills for Agile: AI Product Management",
+   "url": "https://www.discudemy.com/business/what-is-a-product-manager",
+   "published": "2026-12-12T10:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "27e326e1a95204f2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Technology for Non Technology Decision Makers with AI",
+   "url": "https://www.discudemy.com/business/technology-for-non-technology-decision-makers-with-ai",
+   "published": "2026-12-12T10:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1f8f972723de0f8e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Financial Services: Introduction to ETFs",
+   "url": "https://www.discudemy.com/business/financial-services-introduction-to-etfs",
+   "published": "2026-12-12T10:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "092711425c09e83c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Investing in Africa - Key factors for Investors to consider",
+   "url": "https://www.discudemy.com/business/investing-in-africa-key-factors-for-investors-to-consider",
+   "published": "2026-12-12T10:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "15688259b3364b7c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MS Office With AI - Word Excel PowerPoint with ChatGPT",
+   "url": "https://www.discudemy.com/office-productivity/ms-office-with-ai-word-excel-powerpoint-with-chatgpt",
+   "published": "2026-12-12T10:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2d2a95c58eb146e2",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "雙12購物節開打！蝦皮、全聯、大全聯優惠一次看",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zMWs1b09PMzV5NFFJVEVMV2VnZ1lqeWNxb0lGVjd5cEhaM29tcEx3RmFseFJ4Wmk3aFhxX1o1SUY4WktkcDRYM1J4aXJsQQ?oc=5",
+   "published": "2026-12-12T10:02+08:00",
+   "expires": null,
+   "extra": "newsdaily.tw",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "2a93308fd3de6e9c",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2026 雙 12 優惠懶人包！12/12 今天買一送一、超商咖啡、速食餐飲、蝦皮優惠一次看",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OVW51RlU4NXZjaTBtalRVa0Rmd3luUzFnUy0wbS1EbGtFamgzOGN1Tk9JNVFMZmVCNnRId19McVJaN1VjNFhfQVZJNEM?oc=5",
+   "published": "2026-12-12T09:02+08:00",
+   "expires": null,
+   "extra": "蘋果仁",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "7f5052dfb2608e20",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Uber Eats十週年慶邀徐佳瑩、ØZI華山開唱　自取5折再抽 iPhone",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43ZXY1SmhSQ1JUbU1xMExYTWp0UlBYXzJuUVZYOVNLZ1JaeXhzZGRGeFVDb0JOdThFV3JwR1Fobm1oVllISnZDRDJrdjLSAVJBVV95cUxPckZWNFNjVElOQUhGbEM5SFFMSHk0cDhmM0xXd3Q5YzhjUklmUXRnRjhSRlJPcGhTVnJ3dWRSWlhqVzZNek11SWpDNjVLbVpMUlFn?oc=5",
+   "published": "2026-12-12T05:24+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8bc2e45531a7b781",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "討論牆 | 助攻賣家業績年增55%！蝦皮年末加碼折扣",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42eTd3WU5WMWVaU1A0ekVWYVFmc0MzMUJBVDY1clA2R3RBQ01QbUdoWWdZTVdSdGFwU2hNUkczV2I1eHVDODRtVnRyaC0wZXRqWldoMXE1R045dEFYVDNwTkVyU0Q?oc=5",
+   "published": "2026-12-12T00:46+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "7d4266e869506ac8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤雙 12 感謝祭開跑 全館 5 折起抽歐洲旅遊與BOSE耳機",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zbVFncVdKSXZQMWIzUHAtQ2N5cEZqUXl2ckdJNlVTeVdSUzhTSHBSczM5dWZZTk1NdUp4NVVaczlLNGpPQnZlMjM3cmJUX285dWc?oc=5",
+   "published": "2026-12-11T22:33+08:00",
+   "expires": null,
+   "extra": "蕃新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "845f266b548a7d9b",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 美國眾院通過禁止中國車賣到2042年，但參院被蘭德·保羅一票攔住，法案仲未生效。中國車本身已經幾乎冇喺美國賣，比亞迪、吉利好難打入，最諷刺係平治都差點中招。你估最終會唔會過？留言講吓你點睇。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#美國眾議院 #中國汽車 #比亞迪 #吉利汽車 #平治 #美國禁令 #中美關係 #特朗普 #參議院 #BossMind",
+   "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOSDZDTGJ1a2ZkSFAwWDVINmY1ZlVfempNalBGNGtBOE5EZzVoUTZNRmxSSFlRLWhlRzZlb2NtdlVMeUpNRWR1LUFlUnZndXI0aDBjV2l4WGt6M2NveXVoWEpWOER3NHlJbmdNV2hSZjA2bURwb2k5NkdGZ1FyWjJBRWl0NzN2QzBYSkF3NmQxbkFtdl9aWlVsM1NOeGtLU0VoN0hiLXZxZlR4ZmktaUhkS0RQUjk3eDczM1l2eWNPRGpjRXVKZG5SalM0ODBXd0V0Q21iMHZ0NUd6eE90V1VQWXp2NWNFUG16WXl2dGRxTU04Qy03RjBqNVpDSWw0LU4wZzU5bzZmbEgxdTRpdlpxWkZFaWo0NGlXclVTNk5BQ2pyYTlRcTlzd256UmVqTExEbVNjNGJNM0c5Vm4zRVVrYTMxNUprQ0o0SlJvSmZKNEp0TlRtdzV4QTNtaDl3VTFMeklvemlsSTIyaTRQeTJUZzhTSEpSZ3ZfT2tXYVNFSi1mcEVJYmJpYmhZRlJTZC0tTkhOZjNJU2NpTGpfYXE0bU4xVktrUmwtTl96MExNWmpGb2Yyc0FKdktOY3RtbndxTjQ4b05YMmdEX1RIbzUyLU1lTE50clVPcjFiR0dWQWhBLXlVdW9Fa296Tk56WlBralJBelliUjROakxPNTZQUTdtQjRrVnl6OHpRZkJsY0F4R2haaVh0R0x3c2tLLWVGaWx2MWVKWk5GbzBIamkwcWFHRUNOMDYyaEx0TDhxcFJxNUFXZWxjWU5TVlZkQUNyMDVkc0lNcFVQMkw2YUNMVzJxaHd0X1dCeHdGSmp6cWhkZm9UZW8xeDdXTnFvcUduSmlUeDNlM1BUWTZGNDE1cjhDMmpZbEREemF5X0Y4TXd2MzZXUC1iR2t3RmFGX1pyNi1zQWtReDVCTWtCeml1T3ZSNjdpZFhaYmwzMzhmOXQ2TjZCOVJNb3BQYVRNMTNWQXViNnM2UWNuOGFuX2RWOTBKTVVid2VQQVUxcVV2ODQwYmpSVGtNa1VHMGtvQnktMXN5V094V0xpb1Z5OFdReDQxekxTQ0thSFY4Q194cnlNWFVqYTA1VHBaSzZNVFRpendpd0J6dkpGZlZGWXk5dVkwc2VESUQzOHN5dkZPUnBKTlRjWWF3RERNMGY5aHBZSDlXOXpVaDRrOURQaEdoUTMwN0RNcE1fWW1FSXd3X3FuUkFoQ2owSVdZdTdQQ2JMeXNIN2ZxRXh6ODJtWmNXWFpOUzdadXlEOXVYQ1hDSFo0a3R3cDdaVTFYWWJwckJtRzF0bjZaMnBKaVBmU0pEeVYwZ3B5Q2pHenNRbVE0aEFnbG1BN2ZacVZQZEVURXJ6eGI4NHBrZw?oc=5",
+   "published": "2026-12-11T22:00+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "7b599b9b8106bc4a",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "雙12購物節開打！蝦皮、全聯、大全聯優惠一次看",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGUVp4RFhQelNMT3IzbjdTSnlGRkVMZHBXMzZIYzZMSHNOcGlyZ0xrbDRnTVNydGVKVXhzcU1jYTVscThUeURjNzA3SUZsUQ?oc=5",
+   "published": "2026-12-11T22:00+08:00",
+   "expires": null,
+   "extra": "記者爆料網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "5b0d8a9524ea5da4",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤3C家電「一起幸福1212感謝祭」全館5折起滿額抽歐洲遊或BOSE耳機",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uQXdTZjNybHEyMWJjYjZ1amUxSmd5ZXFOU3hVUWJ2MXlJZ0lJRmJpVVhUUHIyYkI3SVFtNmJ3YlVWb0hjZDdpeHRJdGJFRnN3eVE?oc=5",
+   "published": "2026-12-11T21:40+08:00",
+   "expires": null,
+   "extra": "Zeek玩家誌",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "fff09711298abb31",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "雙12超市量販優惠懶人包！全電商買iPhone送12% 萬家福疊加最高贈18%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZzd3R19PS19uUXlQUWhOYUhORE1EaC1zSkFBd0dkUnp5YmJYZHIzVmp2bFlqSDVoUU9yZmdLTlFVUHNYcGY3TERPYnJxSmNtMkZ5UktmYTI5RjJWdEU4RkYxQUl4YWY5MHRGSzQ4TDZZcklG?oc=5",
+   "published": "2026-12-11T20:15+08:00",
+   "expires": null,
+   "extra": "UDN",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "f93816086235c2ea",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "免費 AI 網課明年四月開課：再培訓局易名技能提升局 進階班亦免費",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPVVFOU0E4bUZla3VNUXF5ZDlNNFp5cVo4U1dRZk1nNFZfOHNLRjExWEViWm1qMW81eTQyYVo3RUpISUNZZElVZDlBa3R2a1hXaDJ3UzAtWVZOWmlaSVZncFpuSFpyVVU4MnlfZFNleHZ0NVcwbWRHTWMzNVJPR3A1aG1HWEZCeGhCVUsyOThjYkcwVG9lMXptMHRkUlE3OFd4U215MUdIQmJVUXBncVNiSHFza0dfSDQydFFpVVdSalpESllrXzNRa21RUnFDSzdaY3d3Mk94c1NrQ0s5allGT0o2MmtGRFRwMnJJMld3M3hldU04T21CeVdjc0xHdVpJTGh5WTZqOTYzZDVvX1pwS0lCR3JyeC1vS0tIS1hUX2NJWUI3eElJWWJvYjVNVXZzQTJlT1J0Tm0yUEFqX2dzSG1PUFd0aGZWMUNfWi1ZazB3Q1U2am1CMk5DYkpCY3BYS2sxV05FQU56eEwyMG1BRE5zV29xNVZRQXRPblgwc2wwbHpGRDR4WnRIMXpnUFA3Q3VINEpPLS13S1NHZ3VQM09BQmtORDJmY2R4dlZJdjZ3bjZSSWhCdGcyTmdlQWNsZG5HTTVOb18tTkdZU0Uwb21QLUlSYlU?oc=5",
+   "published": "2026-12-11T18:55+08:00",
+   "expires": null,
+   "extra": "ezone.hk",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "5cbcbc6449c598f8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "雙12優惠！PS5不到萬元開搶　Switch 2限時下殺1212元",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kRnpaLUF0cVVlOUVnNzlENUMtVGdJS0pacl84bE1pV2lYSkgySUM4MjMwXzFQdm5lUmtOR0VaRXZINjZjc1Z1UzlXb1VpQUZaYXRXOGQ4WlFkQ3RQQnfSAUtBVV95cUxQM2Z6cVBKSTJ3bnFud0VDOWNvS3dVS1gyMFlzUnNGWldkc0hudGhGV2hzRkZPN0h2dDdtQlFESHJpNndxTkh1dkZKbWs?oc=5",
+   "published": "2026-12-11T17:55+08:00",
+   "expires": null,
+   "extra": "ETtoday新聞雲",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "1018d20c81e7ff9e",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "香港技能提升局明年4月推免費AI課程 18個月計劃｜AI 新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Xd08tOEZPNzhXNmp3TFVvWUJaN0JmczRhbHhfVjBhYjRQQlFkWHFrVWUwNEM5QkhYWTV4ZGhyTDR1bG5NOHpLdzhCX0NwM0xkNTh1OEZCbnVjY0NX?oc=5",
+   "published": "2026-12-11T17:24+08:00",
+   "expires": null,
+   "extra": "Techritual",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "b525cf0269b08c3c",
+   "source": "PTT Lifeismoney",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "[情報] 平台:小樹購 airpods pro 3 國泰卡友優惠",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796980438.A.FE2.html",
+   "published": "2026-12-11T17:13+08:00",
+   "expires": null,
+   "extra": "",
+   "src": "PTT 省錢板"
+  },
   {
    "id": "7fc89b10aef24559",
    "source": "新聞",
@@ -134,6 +350,18 @@
    "expires": null,
    "extra": "CMoney",
    "src": "新聞：蝦皮"
+  },
+  {
+   "id": "153c239c5320c37b",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Google Pixel 11 Pro XL大砍7000元新旗艦支援Hilight光效、30小時續航力、內建12GB記憶體#導購推薦(254795)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ITmRBa3dkQVpuWko5bGtFdlRsLTdrWHc4S3lReENjSEtydG5xUVI4WEc0N2xJa2ROT0gyY25MWl9YYUEyb3luZGszTGVFdw?oc=5",
+   "published": "2026-12-11T12:36+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "c3e6e9b448f95488",
@@ -673,6 +901,18 @@
    "published": "2026-12-09T19:30+08:00",
    "expires": null,
    "extra": "UDN",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "b30c8528179f69e8",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "股票",
+   "title": "掌握台股投資新契機 統一投信12月全台六場免費理財講座報名中",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZS3JlSDJpS0laaUpfQ0lTTjRvTWtETEhmMlM0WUMxSlE0VFdlVjczNDJMYmdyMl90SkZnRkRQZjhNejgxVEZIU05ZTVFFdVBpMFA4RUZJQ1MwUdIBX0FVX3lxTE5MTU5vUFJTSGk5U1J3OHRjdjR6Um9MdVNjeV84YWF5SWN6alZWMVdzSEtJRmh0VFNCaDdWamp4U1VSdHhPZ2ljQUQybk92SnRoa2xzaUF6Zk9xbEtNUTdz?oc=5",
+   "published": "2026-12-09T19:30+08:00",
+   "expires": null,
+   "extra": "經濟日報",
    "src": "中文課程/講座"
   },
   {
@@ -1816,42 +2056,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "a6cc06f4fdc05413",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "股票",
-   "title": "【免費台股講座】台北12/1、高雄12/8登場",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUNpN2dHdVJnb1BzbE9mY1RIVDV0TG02REtrb3pOVTAzeGRRUThlSC1qT1JJNW5MSFRXbUhZbXZJUG9rN1VkQVB1RFVQUVJfN0lDR2hUbUNRNjBlanN6NzAtV1FSSi1FX2JGUk1Hd29WNXpPRFNrZ1hxOG92OTFEUkh1bkNWVnNH?oc=5",
-   "published": "2026-12-07T09:07+08:00",
-   "expires": null,
-   "extra": "富聯網",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "6d925e029605569f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "CV for Developers using ChatGPT: Land Your Next Tech Job",
-   "url": "https://www.discudemy.com/business/cv-for-developers-using-chatgpt",
-   "published": "2026-12-07T01:50+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "660a284c3fee01ed",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Masteclass - ChatGPT Gemini Midjourney Stable Diffusion",
-   "url": "https://www.discudemy.com/machine-learning/ai-masteclass-chatgpt-gemini-midjourney-stable-diffusion",
-   "published": "2026-12-07T01:50+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "e05f9c8a8f85ca3a",
    "source": "新聞",
    "category": "優惠",
@@ -2713,90 +2917,6 @@
    "published": "2026-11-28T12:26+08:00",
    "expires": null,
    "extra": "ETtoday新聞雲",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "718d2fbe959839a7",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物「12.12狂歡生日慶」暖身開跑！「生日賓果」連線拿優惠券| 品味生活",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRG5qOHZuX011VXJac25XWDVJUlozeFRkaG5XQUlqY19YOTNPcWVCUmxiNE9meTAzWG9ZU2dHd2hBekltVVk2N1VfYWR4SFhpTE5ud2UwUFE4QmxXcFA1b1JGNkE5ZGo0VjM1WkxRTC1fT2loUE1LRHRrckFteEdBTg?oc=5",
-   "published": "2026-11-28T09:28+08:00",
-   "expires": null,
-   "extra": "udnSTYLE",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "ec12c392185a6494",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "手機特價快閃！iPhone Duo現省3010元 三星S26+下殺近萬元",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qZU5SLW9nRDNlMlhYa2N3TTBtWV94alpVUTdrODk1bHRMSUVIYXZJSXhfTTg1VUtNcndLMFQtYjJCRXJuc0ZvUmtqY1dRbWNWYXdHWHpZN2ttaVpRREJ30gFfQVVfeXFMT2plTlItb2dEM2UyWFhrY3dNMG1ZX3hqWlVRN2s4OTVsdExJRUhhdklJeF9NODVVS01yd0swVC1iMkJFcm5zRm9Sa2pjV1FtY1Zhd0dYelk3a21pWlFEQnc?oc=5",
-   "published": "2026-11-28T07:50+08:00",
-   "expires": null,
-   "extra": "udn科技玩家",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "a81a54654783546e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12賓果連連樂 PChome 24h回饋12%",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrekQ5Z3ZZNUg0U3R6UndOZ2hNNnFHYk5CcnNqajNYcTN2T2JQUnBOMUdSczQ2ZUl5YmtBMndqWUdsX05NVHp1SThRRGZyOGRUU05lMldMYVE1QQ?oc=5",
-   "published": "2026-11-28T03:38+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "d4bf5bff775e4cc8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物「12.12狂歡生日慶」暖身開跑！「生日賓果」連線拿優惠券| 旅遊",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82Z3JQbkhsZ2NLQUdNU01UQVVMazVLclBhOENjaUtkN2lNZ2RWcF9aVE5BX0hCcEdOSms0Uk9Xb1U3bWNVTExLdU5WbkFtODc5?oc=5",
-   "published": "2026-11-27T22:45+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "12cdd4fd76f581f2",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物「12.12狂歡生日慶」暖身開跑！「生日賓果」連線拿優惠券",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5STHpSOTRYQ1FVTElrSWk5b25nYlFCOURoY0VadVZ5UmpSWnVHbHJMU0R4M2tCUUpZS0d1WndxLXMzZ290SDk4MVZvWlJNNmYweF9RVmxPVm1XWWg0QzdueVhn0gFiQVVfeXFMTlJMelI5NFhDUVVMSWtJaTlvbmdiUUI5RGhjRVp1VnlSalJadUdsckxTRHgza0JRSllLR3Vad3EtczNnb3RIOTgxVm9aUk02ZjB4X1FWbE9WbVdZaDRDN255WGc?oc=5",
-   "published": "2026-11-27T21:36+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "07e9c26a4cb43132",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物「12.12狂歡生日慶」暖身開跑！「生日賓果」連線拿優惠券",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2RXcG1TdU0zcy0zeUVJU1hLTXJwcW5EZTZOZERyTXhRYVpZZXNtaXllNXVIdGVockJJSjdqMGxhMUNVZFdiVV9INTg3aWZJTW1IOXJsWGxsd0tMOXV0ZFhkemdoM3dNOHNwVlVnNzdlTlhhTFQ2U19ZM0FmTTE5Zkx3?oc=5",
-   "published": "2026-11-27T21:28+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "471178ef64d956cf",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "討論牆 | 搶攻黑五與尾牙採購商機 3C家電通路祭全館5折起優惠",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVTDRMWDhRS041Y1MyWDZ0Q1pZdjdBRE5sZXZaNmtqczNSNlRtcVc5djdTaklscTFqeXQ4OGdQOFBuSzg0czlwc3VTRkNDRmdMNlZlN19hbTVIaWFSd0JlTnJTQ1U?oc=5",
-   "published": "2026-11-27T18:17+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
    "src": "新聞：3C"
   }
  ]
