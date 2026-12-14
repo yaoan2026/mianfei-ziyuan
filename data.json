@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-13T15:31+08:00",
+ "updated": "2026-12-14T08:50+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 56
+   "count": 44
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 11
+   "count": 8
   },
   "新聞：3C": {
    "ok": true,
-   "count": 10
+   "count": 4
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "3a7491989f4704ca",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Neural Signal Processing & Applied AI",
+   "url": "https://www.discudemy.com/machine-learning/neural-signal-processing-applied-ai",
+   "published": "2026-12-14T08:50+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c4860b35b4bb48ea",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Passive Income Playbook: AI Tools, Automation & More",
+   "url": "https://www.discudemy.com/business/passive-income-playbook-ai-tools-automation-more",
+   "published": "2026-12-14T08:50+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "06994d777ab1dd59",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Coding the Brain: AI & Machine Learning for BCIs",
+   "url": "https://www.discudemy.com/machine-learning/coding-the-brain-ai-machine-learning-for-bcis",
+   "published": "2026-12-14T08:50+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "9e1db2d690422125",
    "source": "Udemy",
@@ -388,6 +424,30 @@
    "src": "新聞：3C"
   },
   {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-13T11:38+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "0d1f533f75ebf219",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米618最低55折！POCO M8s 5G同步亮相　618萬蝦幣這樣拿",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q28tZ0xKQWpnS0x6NHBoQWZHRXRZUkpjMjVKcng4aUdQTVJhZ09aZ1Zzc2wzdjl1NTNJcElhQ0p3bDhjYnp5ZtIBTEFVX3lxTFBrLTBaT2hpWXYzVEg2V2s3UzdCVnVwT2YyUGIwc0xhdzJkOTdYN2xuUHRqZ04tdnQzNWRlVVQyQzU5VUhwUmtiazFoUzE?oc=5",
+   "published": "2026-12-13T07:34+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
    "id": "1d6f0585a978ebfa",
    "source": "Udemy",
    "category": "課程",
@@ -652,13 +712,13 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "bbec3ff6b0c9feb9",
+   "id": "e38beda8ea20f484",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "有線電視、網路同步升級！凱擘大寬頻推1G雙向高速上網優惠",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96WlktNzBHTGlIN0Y4T3d2ZjJIU0MzUmpKRXJ6RnBnXzF1dEY2bHJndU5pU3hOVFdOYzdRSEh3SUNzR0x2a0hzRtIBTEFVX3lxTE96ay1DRUhUOTc1b0RNSENIV0RMclVsSkZsdkE5aXFUZE9TVnA0LXhZQ3dJazNTZ1dXZGo5YllBUEd5cElKVTRISEJzWHI?oc=5",
-   "published": "2026-12-13T00:14+08:00",
+   "title": "vivo X300 Ultra正式登台！49900元起、預購優惠一次看",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LNTNWdU1zRGZEZWdwUUQ2NmVkYmNPa2hTRzBYNTFfamNTME1ab1k3YU9PNGRiTjhWRk9kQkFwYmtDTFdhWnk3StIBTEFVX3lxTE5vQk8zbWUwanpHc1NERFIxa2Y0QUxWMWcxV3MxdjBtbS1ROUdUWmFiWjNqeWpoVWFoSzhUd25rMHg0SnBHR1hVTTNVaFk?oc=5",
+   "published": "2026-12-12T23:21+08:00",
    "expires": null,
    "extra": "三立新聞",
    "src": "新聞：蝦皮"
@@ -673,6 +733,18 @@
    "published": "2026-12-12T17:41+08:00",
    "expires": null,
    "extra": "TVBS新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "bbec3ff6b0c9feb9",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "有線電視、網路同步升級！凱擘大寬頻推1G雙向高速上網優惠",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96WlktNzBHTGlIN0Y4T3d2ZjJIU0MzUmpKRXJ6RnBnXzF1dEY2bHJndU5pU3hOVFdOYzdRSEh3SUNzR0x2a0hzRtIBTEFVX3lxTE96ay1DRUhUOTc1b0RNSENIV0RMclVsSkZsdkE5aXFUZE9TVnA0LXhZQ3dJazNTZ1dXZGo5YllBUEd5cElKVTRISEJzWHI?oc=5",
+   "published": "2026-12-12T17:29+08:00",
+   "expires": null,
+   "extra": "三立新聞",
    "src": "新聞：蝦皮"
   },
   {
@@ -698,6 +770,18 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
+  },
+  {
+   "id": "827fc2d7370ec1b5",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "雙12購物節開打！蝦皮、全聯、大全聯優惠一次看",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPck1rWHpjMks4NUZjM05RZUNSVkNLYS1XTUdoV09JQ2J6Wi0wZDJwX3JUTWgyam5QemxNcTJzWk45TEN5NlV0TThRNE9UVVRhRW1GdmYwQ003UFd1aHRRMGhTQjFyd0FsVjR5bnpuN25fT2R6V3c?oc=5",
+   "published": "2026-12-12T11:28+08:00",
+   "expires": null,
+   "extra": "警政時報",
+   "src": "新聞：3C"
   },
   {
    "id": "bcc3f8529c8a1994",
@@ -796,18 +880,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-12-12T05:46+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：3C"
-  },
-  {
    "id": "7f5052dfb2608e20",
    "source": "新聞",
    "category": "優惠",
@@ -818,18 +890,6 @@
    "expires": null,
    "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "0d1f533f75ebf219",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "小米618最低55折！POCO M8s 5G同步亮相　618萬蝦幣這樣拿",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q28tZ0xKQWpnS0x6NHBoQWZHRXRZUkpjMjVKcng4aUdQTVJhZ09aZ1Zzc2wzdjl1NTNJcElhQ0p3bDhjYnp5ZtIBTEFVX3lxTFBrLTBaT2hpWXYzVEg2V2s3UzdCVnVwT2YyUGIwc0xhdzJkOTdYN2xuUHRqZ04tdnQzNWRlVVQyQzU5VUhwUmtiazFoUzE?oc=5",
-   "published": "2026-12-12T05:24+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "8bc2e45531a7b781",
@@ -1960,18 +2020,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "24c8437d07a1c33b",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "BossMind. . 比特幣四日蒸發 1.8 萬美元！52 萬人爆倉，真兇唔係 AI？呢場加密貨幣血洗，今次唔係量子電腦，係 AI。連銀行都要緊急停機。AI 未破解比特幣，但已經破解咗好多人嘅止蝕紀律。你係撈底、止蝕，定係已經離場？睇完片再留言傾啦。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#比特幣 #Bitcoin #BTC #加密貨幣 #爆倉 #幣安 #AI人工智能 #量子電腦 #財經新聞 #BossMind",
-   "url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxQNFdtWnJaY1pvU3NKTUs5akhmWWNGcEFkUHRyZ05vcUg4eV9hRlpZbnltT3ZCZGdnN3M3RUdVVlZlZ1k3U1AxMC1TanFCVEpNUmtjVW5ETWEwdE1RUzduQ2NrTllteUhQZ0lwNjZFQ1VUbFI2WkxTWGVpNmpDX19yUFFDTFBiaWtrU2xwTWxZb1RncHhmNS1GMVNSTXAtZUplaV94Mmw4Y3F4eU5wQ3BUTkpDbjN6MTNKN2lNNENZS2hhOGFGWmNRVFF6Qkg1dXhDZ2hmZVktbEFNbWpqejVkVFV5cUgwOHdRenprLTFyU3BILU13VTBwTXQydGZtNlY2Sm54ZFFqMzFLTE5vUEkwY2gwbEJ4NkhWOE9zZk1zVzR5VU16VnRhR0F3dm5XLUt3M3NKb1lhZHowdlZ2THRnWnREeW5CSV9MNVd3WlZZSFowbW5qUXkwbFI4cUdiMFZrbldYbE1RTkhiaWdULVRCU25ZcU9zanZRVDhjQWxxd0Y4S0JMRGhtWGQ2NUpVZ2tDN2wweW1RNU9qWmw3YldjaTlxQWc5SUxERVNqR09Ucld2Mzc5X18yTjc4N2dtM3hUaHp2VGpzeTF1NTlNUnJLcTM4QURiZE1qN25ZekZiXzd1NTVuU2JOOWRCZ3VMb3l4dFNXNGo5Y1VlU28xbWRuUGRRNnEtcGNSYlhVMW9zM0NtanZqdURtZndmdHB1emRuUHRsZDc0NUg2eVNrNFJfRlpYOGZmenlfXzJOeFhJdUVMczNRdEwyeVREY0ktaEFsUnR2NjRqNGhBelJFcl9sRHZmSWZYY0lYbEpCaTJ6SzE4NDZxZEJrbk0zQUlwRG90RndoQWVjSUVDWnpjQ3hFRXJFb0JvM0Q4dnhBLWw3eDU0bU5pdlpVQld4X2JoazhRdWc0ZC1FR193aHBqTW5ha2VWOHphcmNydFFvOTFOVlMtLVJ6SnBOZTVUb1RTc2UyNG9PcEQxWEc1dHpBZTR1dU1GQUVLV2tRMVdva055UkQzZUxwWXNabHAzX3dXUzBlang4T2xvQ1I4dDBUUmFUTDYxRDZ4azlhdTBSX2pFVVJRSW1xM25CeVlEVmQ3WFc3d3JXNGkxSXhGNnVneG00X3VYb2I4MkpWRkg4eE5rbkplRXF4TDQwQXpBdHhES3VRQzBSdVJmZjNqVjRpRzhpT0VZR3BiYUE?oc=5",
-   "published": "2026-12-08T22:00+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "dda1cbe6f0a5508c",
    "source": "新聞",
    "category": "優惠",
@@ -1996,90 +2044,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "6c5e87499b8fdf1b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Modern Excel MasterClass and Google Sheets with AI ChatGPT",
-   "url": "https://www.discudemy.com/office-productivity/modern-microsoft-excel-masterclass-and-google-sheets-with-ai-chatgpt",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b39dd51b2526dc9d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Python Machine Learning: From Beginner to Pro",
-   "url": "https://www.discudemy.com/machine-learning/python-machine-learning-from-beginner-to-pro",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "225555d6de671c0a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT: Earning Money With ChatGPT - Easy Way For Beginners",
-   "url": "https://www.discudemy.com/business/chatgpt-earning-money-with-chatgpt-easy-way-for-beginners",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ce0e9ff8d20eb610",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Learn ChatGPT, Midjourney, AI and Use it For Passive Income",
-   "url": "https://www.discudemy.com/business/learn-chatgpt-midjourney-ai-and-use-it-for-passive-income",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c98b2b382422ecda",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NumPy, SciPy, Matplotlib & Pandas A-Z: Machine Learning",
-   "url": "https://www.discudemy.com/python/numpy-scipy-matplotlib-pandas-a-z-machine-learning",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b56593edb6f66f9f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT Masterclass: The Complete Guide",
-   "url": "https://www.discudemy.com/machine-learning/chatgpt-masterclass-the-complete-guide-u",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a7abd8c1ca0dac32",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude Certified Developer Foundations (CCDV-F) Exam Prep 26",
-   "url": "https://www.discudemy.com/development-tools/claude-certified-developer-foundations-ccdv-f-certification",
-   "published": "2026-12-08T18:53+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "ade11e07bca82b0c",
    "source": "新聞",
    "category": "優惠",
@@ -2102,18 +2066,6 @@
    "expires": null,
    "extra": "PChome Online 新聞",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "14f19c0ef0a15e61",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "2027 Google×Kaggle免費AI課程！報名資格、步驟一次看！",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uMzVPZkxiWWhyc2oySWZ0ZW1ZTUlMZzRlbXN5RS1qN0ZIUms1czZZSlI5ZFhCd2NjNFBNbXg4V050ZEY1NEFzZmJiQVhQY1d2bHRGRDBkaUhpV2pUMDhQSnc1RWtGQklYUzZj?oc=5",
-   "published": "2026-12-08T17:35+08:00",
-   "expires": null,
-   "extra": "104職場力",
-   "src": "中文課程/講座"
   },
   {
    "id": "f9fd13e4a6edba13",
@@ -2978,18 +2930,6 @@
    "expires": null,
    "extra": "Yahoo股市",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "8a7624a75dc95448",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多網購星期一明登場！線上滿額現折880元 黑五Day8優惠一覽 | 3C車市 | 生活",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZXBVVmdYYUN6SWRuOWNfNjZibVVHX0kxS2RLdmV1ZnFBVTZWdU82bXFZOVowLVc4RVpRSlAteDZyMnNOaThSMzRwXzd1bWhXUGc?oc=5",
-   "published": "2026-11-29T17:16+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
   }
  ]
 }
