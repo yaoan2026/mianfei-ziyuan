@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T23:23+08:00",
+ "updated": "2026-12-16T16:30+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
    "count": 42
   },
   "中文課程/講座": {
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "51e9e5e0c80610f0",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Corsair無線耳機HS80 Max出清砍2479元支援Dolby Atmos、Nvidia Broadcast、130小時續航力#電競耳機(254915)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14SWFzU1RGaWFMVnZzR3ZfdXlfYU10M05iSktUUER2clUxQ0JXMF9ITERNSjkzS2ZSRXNzY3FYVG1ZYlVPOU1HVkl0MFVNZw?oc=5",
+   "published": "2026-12-16T13:30+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "0bb2e41d87411859",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "宏碁首款18.5吋可攜式螢幕PM191Q E來了！12月16日開賣 建議售價NT$7,999元",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbUZadHdoU0h0akVpem1YQjNYb2pGQ1ROeWVJVG91TjhqTnRfZGM2Szc1dmV4dVc1VllZUE5hSGR4YnhVODVQOVhrZ2VySmZYdFhDLWEwRGVnVlktaVkxRld1X3NWZUI1UUdfazZjS1hrQnVZcmNELVU2QjVNczFGSVcxTWhuZlkzZG45OG1NNmhTYThGRjVxX091QS1XTW5kT2s2UmtnemNfSWZ1bGVFZkY4VTVob3A5V2JzNXk3SC1mdEhoZWRVdEtWSjgwQ3dfcVdOWXpiVnZJZmFqRXdhWkFOSXRQUDVfZGZDRjRVd1JYVkxXT2hScktpamxMSDljblRYaA?oc=5",
+   "published": "2026-12-16T11:37+08:00",
+   "expires": null,
+   "extra": "LIFE 生活網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "af7eda2c84d71fd8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤雙12感謝祭 指定商品最低5折",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3d0VhRWNiRlBtSEl6ZnNyWGNYSG9qLUlneVdBbHBwQ2NtRW9ZdlRTRGJSeVczVHhNbUtiQWNBTEpEaWx3NEkwZUQyMXdFQmJITXFWd1Y2LWFPaDBkcFlj?oc=5",
+   "published": "2026-12-16T03:00+08:00",
+   "expires": null,
+   "extra": "工商時報",
+   "src": "新聞：3C"
+  },
   {
    "id": "8ac99c6b06c0d452",
    "source": "Udemy",
@@ -589,6 +625,18 @@
    "published": "2026-12-15T11:56+08:00",
    "expires": null,
    "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "291c2c25e26ab144",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Sony電視、耳機限時下殺！最高現省1.5萬",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sVTNkXzFfSXZEMEJOZ0tULS05NmNPUjBobzNhWElHQXhVaFBTTjhmLXJKZnlHMWlFRWZQVVN4R1lLaFBjY1NYcjdzd3Z5UGFpUUlVVDdlY0JZNUFu?oc=5",
+   "published": "2026-12-15T11:55+08:00",
+   "expires": null,
+   "extra": "鏡週刊Mirror Media",
    "src": "新聞：蝦皮"
   },
   {
@@ -1984,18 +2032,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "dcd4a4a20ae76873",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局明年4月升格技能提升局 同時推出AI免費課程",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdThieW5wUl96OHAwOTAwU2wyeEFNclk2MlZCWVg3ZG0wWkNCU3MwNmRZRlpaY0RXTnBZTG4tU25fVzk5RF9HMEU5dXhrR0lYVFFKbUVVRFF3OFotQlFyeDJNT1pYT1dLVkUwNFlaWk42ZlVzNF83U2hmdmZScTJEcFlIeUs?oc=5",
-   "published": "2026-12-11T12:53+08:00",
-   "expires": null,
-   "extra": "www.5news.com.hk",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "077bef1b1994714a",
    "source": "新聞",
    "category": "優惠",
@@ -2126,78 +2162,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "652c348fb0114381",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "股票",
-   "title": "不敗教主-陳重銘. . 唉，股市又崩了，還讓人活嗎？\n\n2027 投資佈局攻略｜#免費90分鐘精華講座\n名額有限，立即報名 > \nhttps://shifuclass.com/5UZUO \n完課即可獲得《2027 台股投資指南》",
-   "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxQZjdMcm9vUE9qaFhwZ1ozVVotTGJ5SXl1TnczQjY1RHlFNkljYlNScGRWWDdpT19pUHo2TFpYZ21RSm9GVE0wdV9PLU9YOUxrcDFjMVg3c2lSRnlBXzJ2RGpueXVJdVQ3bUtpWjFEbkpnemhyYS1GQXFvR0hBQlRVTUZTVmQwcG41TVF0UTVmbU00OUhCM0Z1MlZLczM5REVoakdiR2lJbThKUlAxVDBFdXhGcHdsWWtLQTFlWUpkX21aaU8xdkowSzN0QUkyZ0xZOU4xZFJEamhia3U0TlR6ald6Wk5hN3FNMi1TdjB0WWV5YnpscUstR2V4S3dKb25kaWtlcDh6QThkbWd1WDJvY1BmbWVSbTZUd1E3VVZJODdOTE95THJpSHBQR2stcmtoZDZjWnEtRERMWUJtWGFlQ0d0S1ZUYUt6YlNEUTE4UUlaWV95TkZpalVsdWhxYnN2TTlCcjJrY1NxRDd0UnhjemV3WUVjZE5tQlFaUnJGbllLZDBMVnVoZFh5TW1XZGNzR0lSbTBhRWNKajdIWnJFQ1RxNUNJTHF4ZmJLcVl0cG1reGR0cXRMZjFMRHhOV3hFU0I5cmNLX25PNUs1RWFmSmNrR3A2WjJsN0NLRGhkdkVoSDF0WTdrcmRackVUVXo4NXNtc2dFeGV4SEsxaGFtbGpSY3RzSV9tQ1p5dG1iWklxaHRTSnYzQk5KbVB4bDEybDBiRmgyN3UyWmk4NHQ5T3EyS2Y5eGpuekkwdS1SNEhXNTFDdjRWWEx5Rm9Zc0RLSEpfd2tBdjE3Zl9WZENRLUhUUmx5cldtOVl3cExqajBjZjFhSEZqV3RnYWktQWw4YmhQRGRCSmFYenNydm9wTmZpYkJwOUhhSUxfdg?oc=5",
-   "published": "2026-12-11T09:14+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "a7c550bf8f49b34a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Freelancing Mastery: Get Clients, Build Agency & Scale",
-   "url": "https://www.discudemy.com/business/ai-freelancing-mastery-get-clients-build-agency-scale",
-   "published": "2026-12-11T02:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "7ed3ca5ef04cd271",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "BPO Quality Auditor Certification 2026: AI Audit & QA",
-   "url": "https://www.discudemy.com/office-productivity/bpo-quality-auditor-certification-2026-ai-audit-qa",
-   "published": "2026-12-11T02:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2abeb12372f8f3f8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Chatbot Development & Marketing Masterclass 2025",
-   "url": "https://www.discudemy.com/marketing/ai-chatbot-development-marketing-masterclass-2025",
-   "published": "2026-12-11T02:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "728c7970a0122796",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete Email Marketing Course with AI 2025",
-   "url": "https://www.discudemy.com/marketing/complete-email-marketing-course-with-ai-2025",
-   "published": "2026-12-11T02:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "ab32658584371c45",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "YouTube Mastery Course with AI 2025: Rank, Grow & Monetize",
-   "url": "https://www.discudemy.com/marketing/youtube-mastery-course-2025-seo-ai-tools-monetization",
-   "published": "2026-12-11T02:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "a6285d10f9bce318",
@@ -2797,78 +2761,6 @@
    "published": "2026-12-02T17:15+08:00",
    "expires": null,
    "extra": "TVBS新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "b27465f1a43ee1ed",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "指定3C通路刷卡消費 分期滿額最高贈1200元",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0OHgzTGoycGhSSU5iajFLeUxzNVRua0ZwQVBYUTBQdlVLaVN1T0VDNEdUc21BM3dLME5uamZ0Q3Y4UDhIXzRPdU1WckxwQ3c0b1pmalVsd3hrSnFSZ3c?oc=5",
-   "published": "2026-12-02T15:51+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "cb09ef97473688ee",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "蘋果HomePod mini 2新品折391元 支援聲波光暈與Siri AI 尾牙採購可考慮 #導購推薦 (254510)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lcVlic0Mtd0E1YmJHYjQ5MnBwNkVrZEZSVVNCVnY0eWlnb2hIMnkwSVJvRzR6aTdnQnN3czBVM1V2WVhHZ0VLR0F4VVRmdw?oc=5",
-   "published": "2026-12-02T14:04+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "8a0aefb1088f5a60",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone換原廠電池現省500元！年底最後一波優惠　6代機型適用",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByV2g5TlhMQThFbWpmZDlUZzlXOTd2cGY3b1R5OVRqbUQ5cHBBZnRwSlZ4bmlLdnFUaWwwRW85dmxTQU1GVFhOTExuZUXSAUxBVV95cUxQcldoOU5YTEE4RW1qZmQ5VGc5Vzk3dnBmN29UeTlUam1EOXBwQWZ0cEpWeG5pS3ZxVGlsMEVvOXZsU0FNRlRYTkxMbmVF?oc=5",
-   "published": "2026-12-02T14:00+08:00",
-   "expires": null,
-   "extra": "自由電子報3C科技",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "f8195ed150afa0c8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五iPhone 18特價！規格、比官網省4900元　12/2優惠清單",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TT05GeTdBcUFqejd3Z1hMTWtVd3RZNGI1TVIwWDNMSDlXcnY5dFBuUDN0dGxjbktHa1RhWFFXWlg4elctbnUxWDBSN01DNUl6N0HSAVJBVV95cUxPU09ORnk3QXFBano3d2dYTE1rVXd0WTRiNU1SMFgzTEg5V3J2OXRQblAzdHRsY25LR2tUYVhRV1pYOHpXLW51MVgwUjdNQzVJejdB?oc=5",
-   "published": "2026-12-02T13:05+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "6960b7773302b93a",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五iPhone 18特價！規格、比官網省4900元　12/2優惠清單",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43Qmt1LWpDTzhZUzVaeHAwZERUTG9lVWpNaWw2Ym1yTHF3Z0J4QlQxQnFUUWEyU2dsT05PUEFIRWJOei1RMGUyekpESGzSAVJBVV95cUxPU09ORnk3QXFBano3d2dYTE1rVXd0WTRiNU1SMFgzTEg5V3J2OXRQblAzdHRsY25LR2tUYVhRV1pYOHpXLW51MVgwUjdNQzVJejdB?oc=5",
-   "published": "2026-12-02T13:05+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "863a1eee050f7491",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "迎接GTA 6上市，MSI 4K OLED超大螢幕直降12090元，把握特價入手。 #QD-OLED (254467)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aY19EcEZtTDZfZ2xxb0Z6dmd2MGhYbGRWajdGOTlPSUtYYWt2RzBLcVR3czFHUWJuSFVvNWxHaUhlNUt6QVRDSHdxS1BYdw?oc=5",
-   "published": "2026-12-02T08:14+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
