@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T16:30+08:00",
+ "updated": "2026-12-17T03:25+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 42
+   "count": 36
   },
   "中文課程/講座": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,78 @@
   }
  },
  "items": [
+  {
+   "id": "deb0254ec95bdcdc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Image, Video and Music Creation",
+   "url": "https://www.discudemy.com/development-tools/ai-for-image-video-and-music-creation",
+   "published": "2026-12-17T03:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "eb71e682a61eb91a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Websites Every Professional Must Know in 2025",
+   "url": "https://www.discudemy.com/machine-learning/ai-websites-every-professional-must-know-in-2025",
+   "published": "2026-12-17T03:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a3fa6c4733062311",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Complete 5 ResNet Deep Learning Project From Scratch",
+   "url": "https://www.discudemy.com/machine-learning/complete-5-resnet-deep-learning-project-from-scratch",
+   "published": "2026-12-17T03:25+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4e4d19d65534694e",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "任天堂Switch 2主機特價14680元 小幅回降可買 過年搭配派對遊戲剛剛好 #pchome (254933)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DSEQ2S2FPM21vcnp4dEdqMkEwZlJhTGtKOGItS0Y5YlB5NW41cXlqcFFfRkREcVdRWjBJWDJwTlpBU1Z1d2ZHbkdDYkVBdw?oc=5",
+   "published": "2026-12-16T20:55+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "2140625bab136443",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "12GB版三星Galaxy Z Fold7福利機大砍27210元 256GB容量、2億畫素鏡頭、原廠活動展示機#折疊機(254930)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tM2REam04VW1xQ2RxcXBnZGpIZkpBNHctRFhRazd4d1Ezb3BlY3dYcFVEUTZIbVFZRndTbUE1eDlkcW9nQWJQc19pUWdZUQ?oc=5",
+   "published": "2026-12-16T18:56+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9ca45a698f9a4335",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Apple One可退訂了！與升級版iCloud+剩1差異 換方案年省2340元 | 3C車市 | 生活",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kdnA5cmVjRHgxM1UzVGxNMUZfY3ZUY1g4SGN4Zm5BSXZtanFZSTVKRUM2WHptQzRabmIxSjEwbUdvYUlwQktQb1JjM1E?oc=5",
+   "published": "2026-12-16T13:50+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "51e9e5e0c80610f0",
    "source": "新聞",
@@ -1816,18 +1888,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "845f266b548a7d9b",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "BossMind. . 美國眾院通過禁止中國車賣到2042年，但參院被蘭德·保羅一票攔住，法案仲未生效。中國車本身已經幾乎冇喺美國賣，比亞迪、吉利好難打入，最諷刺係平治都差點中招。你估最終會唔會過？留言講吓你點睇。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#美國眾議院 #中國汽車 #比亞迪 #吉利汽車 #平治 #美國禁令 #中美關係 #特朗普 #參議院 #BossMind",
-   "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOSDZDTGJ1a2ZkSFAwWDVINmY1ZlVfempNalBGNGtBOE5EZzVoUTZNRmxSSFlRLWhlRzZlb2NtdlVMeUpNRWR1LUFlUnZndXI0aDBjV2l4WGt6M2NveXVoWEpWOER3NHlJbmdNV2hSZjA2bURwb2k5NkdGZ1FyWjJBRWl0NzN2QzBYSkF3NmQxbkFtdl9aWlVsM1NOeGtLU0VoN0hiLXZxZlR4ZmktaUhkS0RQUjk3eDczM1l2eWNPRGpjRXVKZG5SalM0ODBXd0V0Q21iMHZ0NUd6eE90V1VQWXp2NWNFUG16WXl2dGRxTU04Qy03RjBqNVpDSWw0LU4wZzU5bzZmbEgxdTRpdlpxWkZFaWo0NGlXclVTNk5BQ2pyYTlRcTlzd256UmVqTExEbVNjNGJNM0c5Vm4zRVVrYTMxNUprQ0o0SlJvSmZKNEp0TlRtdzV4QTNtaDl3VTFMeklvemlsSTIyaTRQeTJUZzhTSEpSZ3ZfT2tXYVNFSi1mcEVJYmJpYmhZRlJTZC0tTkhOZjNJU2NpTGpfYXE0bU4xVktrUmwtTl96MExNWmpGb2Yyc0FKdktOY3RtbndxTjQ4b05YMmdEX1RIbzUyLU1lTE50clVPcjFiR0dWQWhBLXlVdW9Fa296Tk56WlBralJBelliUjROakxPNTZQUTdtQjRrVnl6OHpRZkJsY0F4R2haaVh0R0x3c2tLLWVGaWx2MWVKWk5GbzBIamkwcWFHRUNOMDYyaEx0TDhxcFJxNUFXZWxjWU5TVlZkQUNyMDVkc0lNcFVQMkw2YUNMVzJxaHd0X1dCeHdGSmp6cWhkZm9UZW8xeDdXTnFvcUduSmlUeDNlM1BUWTZGNDE1cjhDMmpZbEREemF5X0Y4TXd2MzZXUC1iR2t3RmFGX1pyNi1zQWtReDVCTWtCeml1T3ZSNjdpZFhaYmwzMzhmOXQ2TjZCOVJNb3BQYVRNMTNWQXViNnM2UWNuOGFuX2RWOTBKTVVid2VQQVUxcVV2ODQwYmpSVGtNa1VHMGtvQnktMXN5V094V0xpb1Z5OFdReDQxekxTQ0thSFY4Q194cnlNWFVqYTA1VHBaSzZNVFRpendpd0J6dkpGZlZGWXk5dVkwc2VESUQzOHN5dkZPUnBKTlRjWWF3RERNMGY5aHBZSDlXOXpVaDRrOURQaEdoUTMwN0RNcE1fWW1FSXd3X3FuUkFoQ2owSVdZdTdQQ2JMeXNIN2ZxRXh6ODJtWmNXWFpOUzdadXlEOXVYQ1hDSFo0a3R3cDdaVTFYWWJwckJtRzF0bjZaMnBKaVBmU0pEeVYwZ3B5Q2pHenNRbVE0aEFnbG1BN2ZacVZQZEVURXJ6eGI4NHBrZw?oc=5",
-   "published": "2026-12-11T22:00+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "7b599b9b8106bc4a",
    "source": "新聞",
    "category": "優惠",
@@ -1888,18 +1948,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "f93816086235c2ea",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "免費 AI 網課明年四月開課：再培訓局易名技能提升局 進階班亦免費",
-   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPVVFOU0E4bUZla3VNUXF5ZDlNNFp5cVo4U1dRZk1nNFZfOHNLRjExWEViWm1qMW81eTQyYVo3RUpISUNZZElVZDlBa3R2a1hXaDJ3UzAtWVZOWmlaSVZncFpuSFpyVVU4MnlfZFNleHZ0NVcwbWRHTWMzNVJPR3A1aG1HWEZCeGhCVUsyOThjYkcwVG9lMXptMHRkUlE3OFd4U215MUdIQmJVUXBncVNiSHFza0dfSDQydFFpVVdSalpESllrXzNRa21RUnFDSzdaY3d3Mk94c1NrQ0s5allGT0o2MmtGRFRwMnJJMld3M3hldU04T21CeVdjc0xHdVpJTGh5WTZqOTYzZDVvX1pwS0lCR3JyeC1vS0tIS1hUX2NJWUI3eElJWWJvYjVNVXZzQTJlT1J0Tm0yUEFqX2dzSG1PUFd0aGZWMUNfWi1ZazB3Q1U2am1CMk5DYkpCY3BYS2sxV05FQU56eEwyMG1BRE5zV29xNVZRQXRPblgwc2wwbHpGRDR4WnRIMXpnUFA3Q3VINEpPLS13S1NHZ3VQM09BQmtORDJmY2R4dlZJdjZ3bjZSSWhCdGcyTmdlQWNsZG5HTTVOb18tTkdZU0Uwb21QLUlSYlU?oc=5",
-   "published": "2026-12-11T18:55+08:00",
-   "expires": null,
-   "extra": "ezone.hk",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "5cbcbc6449c598f8",
    "source": "新聞",
    "category": "優惠",
@@ -1910,18 +1958,6 @@
    "expires": null,
    "extra": "ETtoday新聞雲",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "1018d20c81e7ff9e",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "香港技能提升局明年4月推免費AI課程 18個月計劃｜AI 新聞",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Xd08tOEZPNzhXNmp3TFVvWUJaN0JmczRhbHhfVjBhYjRQQlFkWHFrVWUwNEM5QkhYWTV4ZGhyTDR1bG5NOHpLdzhCX0NwM0xkNTh1OEZCbnVjY0NX?oc=5",
-   "published": "2026-12-11T17:24+08:00",
-   "expires": null,
-   "extra": "Techritual",
-   "src": "中文課程/講座"
   },
   {
    "id": "b525cf0269b08c3c",
@@ -2749,18 +2785,6 @@
    "published": "2026-12-03T12:31+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "83050cd0003a541f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 Pro四萬元有找！好市多黑五限時特價 網友評價兩極",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pbm5fWjZ6OXQyb2RJQk12aGZsNUpfLTM5TlI1QTRuTENiQll0XzNiczZYbFdVVjk0N3ZTNHVJWFFJRjdvYXc1dkxlUmRnUQ?oc=5",
-   "published": "2026-12-02T17:15+08:00",
-   "expires": null,
-   "extra": "TVBS新聞",
    "src": "新聞：3C"
   }
  ]
