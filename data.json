@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-17T09:46+08:00",
+ "updated": "2026-12-17T17:41+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 40
+   "count": 30
   },
   "中文課程/講座": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 17
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "新聞：蝦皮": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   "新聞：3C": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 11
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,162 @@
   }
  },
  "items": [
+  {
+   "id": "32bcaa530059ba1a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Prompt Engineering Pro: From Beginner to Advanced",
+   "url": "https://www.discudemy.com/business/ai-prompt-engineering-pro-from-beginner-to-advanced",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6c5e87499b8fdf1b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Modern Excel MasterClass and Google Sheets with AI ChatGPT",
+   "url": "https://www.discudemy.com/office-productivity/modern-microsoft-excel-masterclass-and-google-sheets-with-ai-chatgpt",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a0194a4db1e4972d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Cybersecurity & AI Safety Awareness for Employees",
+   "url": "https://www.discudemy.com/network-security/cybersecurity-ai-safety-awareness",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9f36ec921981f1ec",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI Masterclass for Everyone",
+   "url": "https://www.discudemy.com/business/claude-ai-masterclass-everyone",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "e6da4888297d6b9a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Implementation for People Managers",
+   "url": "https://www.discudemy.com/business/ai-implementation",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "74e9781177e5eb7b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Human Judgment in the Age of AI & Algorithms",
+   "url": "https://www.discudemy.com/business/human-judgment-ai",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "77e1c49850542289",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Build your Personal Website using ChatGPT",
+   "url": "https://www.discudemy.com/web-development-other/build-your-personal-website-using-chatgpt",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9105cfc08471d32c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Python with Machine Learning: Start Building AI Models Today",
+   "url": "https://www.discudemy.com/machine-learning/python-with-machine-learning-start-building-ai-models-today",
+   "published": "2026-12-17T17:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b35ff5059619d496",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "32吋電競螢幕特價4999元 AOC CQ32G4曲面螢幕支援180Hz更新率與0.5ms反應時間#高CP值 (254947)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XUUFYbWpTcVFNdDZLSmR4bERMcktxVmJRVnc3ODRCUDhzWGo3blJlWG5obVhUaGRIeFZaYV9rNUVmQmJDbEhicm9DbmF2QQ?oc=5",
+   "published": "2026-12-17T14:57+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "a35be941571c5688",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中大長者AI課程｜免費學健康管理＋手機私隱防洩 附報名方式",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNakdreF9aVm13RVYyUk51eHVmbmF1bi14SUQ3Y292XzkzQmVjTkhzQm9NZzZ0SGQwUkpSLUlLM1VXUC1GTlBmbENjT3J1d0lRZjgySHp4dFdZN0NTdXYyVjBBMmc4RkpFSGJReDJjMDVFRXM5T21MVHU3MDBrRHJTV1hXMEhmaUFvRFJaOGo1dUxHcXFnYm0tU0J2enlOLWRleFJfOUEyWXR0Z04ydDVjOG1kd3ZjM1RmOXNXUklEb2VSd3FRZmVuM2NCZUt4anVpc3dDQ1NBeVQyVHJ2aTdEV0pJdF9oOXZvQ25xdVpVU25vbklMR091QXR0ZHl3T3ZhXzU5bXg1ZDkxUjBWaWdsMG1HS3c0OE9GMHg4UkdLSEJGVzhVRnpib3F0VHJEUXE1dUJaLXVuNFRKS29NTkRJdFFoYmQyM1o3Q0xVaXRzVVh4cEkyVVZldS1HTWg2Wld1bTNKcW1JUkFVdGFETkczd2Z1RUNGWmpQV1hVcWlUeDZLb3JUbHU4ZlZ5T2xrTlpqMmV5bjlmNk1kMy0z?oc=5",
+   "published": "2026-12-17T14:35+08:00",
+   "expires": null,
+   "extra": "香港01",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "9c41dfa5d48c6428",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Sony Inzone Buds降噪遊戲耳機降1300元再送300元商品卡支援360空間音效、12小時續航力#PS5 (254945)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84bWdIQXlwOTBaR0hhN3NHLUdsYjhXcUFCM1JQUUZ3QkNTZ1hVY1hsWmEtM3czUmluWEI5bDdyTDRnVkZ5WmVWYlByb1JaUQ?oc=5",
+   "published": "2026-12-17T13:19+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "0c975845666da952",
+   "source": "PTT Lifeismoney",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "[情報] 蝦皮賣家chatgpt 商務版六個月免費",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797475010.A.F87.html",
+   "published": "2026-12-17T10:36+08:00",
+   "expires": null,
+   "extra": "",
+   "src": "PTT 省錢板"
+  },
+  {
+   "id": "b69b964f53de2593",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "千元預算聖誕禮物之選：soundcore Select 4 Go 藍牙喇叭 PChome 優惠價 990 元",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TEFmLTZSUXZWOThkTV91SDZNV2FTbEdYS2VtVEZ6ZmFVWm9RQ3VmVE01R3FyZlptRzlVSEdIcWFTOFdSNTBLWmZWUnZ5aTVnbHUwRWtLNDlQY0xhR04yZHdRUnhjWk03ZXBQbEx3a1F1Z0ZBUnc?oc=5",
+   "published": "2026-12-17T10:27+08:00",
+   "expires": null,
+   "extra": "www.5news.com.hk",
+   "src": "新聞：3C"
+  },
   {
    "id": "deb0254ec95bdcdc",
    "source": "Udemy",
@@ -64,6 +220,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "ffa04e35ee2f961f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "直降3500元跌破20000元門檻，三星Galaxy Tab S10 FE+ WiFi SM-X620 13.1吋平板特價19990元 #S Pen (254901)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1abVY2YlZpemRUU0hYRlB6WEEtTEVvS0RRT3lSVERuXzZzTjVEOGZfUFc2akRlSWJTbGFZbEJoNklJQTFURGRyaXlZUXhNUQ?oc=5",
+   "published": "2026-12-17T03:08+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
    "id": "4e4d19d65534694e",
    "source": "新聞",
    "category": "優惠",
@@ -86,6 +254,30 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
+  },
+  {
+   "id": "d1510204a0473fbf",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "長者免費讀中大AI課程｜60歲可報讀！3堂學AI數據健康管理 12.21報名（附報名連結）",
+   "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNZzlRaEVvRWVGMDNrckgzdm1Ga1ctZEYxOWFZTEFfNHQ1akFiSVhzVjRuRHdFa3ItT1VqT3lhTXplMGdtZ0VqVUJIMGdpM3JiMHdZazUwRjFZRnlFNTVDQVg2N3k3RTRyd0RCNC1LSmFZdE1XX2RuQS1JN3l2a1hrMG5pSHB0S21qb0lwWmdGaFlqVURmZHNUVzdTbkFpVnNxSm8ycEdPb2JVOUN0NzhDUmdEZy1lcElhekVYRnoxYWJJSU4wYkozX1ZfelBkSlN1RHNmWTI3SzBaNmJjZUpYUVQxSkR3bUxwbV83cGZUYVh5WERPem5OZTVnWUpvRkNkYVpxYzZTa0I3X00yNmVYUmR6d01Pb2d4WTg4cExuUW5qM05Wcl9RcFNZemhJSTVoWHg1ZDBrU2JvUUxqNFJ6LVUteGpaTEFuUmcyU3c4eV9GdXpNUFRCY2NQbXJ5NnJjVmxKd2pKRTNmbV9CQ0ZMY0ZoczF5X19xSktRVUdfMG5YbmZYZjlaeEVZOHNSNXM4VzVXQ3VxaDNURXV2MExZaWRDNDQ2WXRNOXgybGc1Y3dIUURKNFl0UFBkSFdhMzNGQkJkTFNaRlFaNGREdzJSMlkycllnMzJTdWF0cVpVVUliZ08xQUpUVnc5UnM4clp5TlNOUlA2U3ZudVNK?oc=5",
+   "published": "2026-12-16T16:01+08:00",
+   "expires": null,
+   "extra": "myTV SUPER",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-16T14:17+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
   },
   {
    "id": "9ca45a698f9a4335",
@@ -112,6 +304,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "42b7cfebd0903a49",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中大免費長者課程｜60歲或以上學AI！3堂網上學大數據管理健康 即睇報名詳情",
+   "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPU2VNMlFQTktpd1FJc2xWR2hCWjlKX1JjVlpjT3RObUFaRUhMSG9BSGt3UkhwMF9oNVE3amVjdW90RmlpS0ppYkhFNEZNSFF1M1Fpcng2S1hJdEc1ZW5qeHV4YkswcnVvRDl1TGg3OHdRTmdXeE85andMV21fcW83TDNNcUc3QlVTTGwyNDgtbVNCZ29mTUNBMWllMVFCNkppdFpJcnpYTUxYUmRZR0VrU3pFdFRBV0VNSXdMeDU4Y0M1Rjd4ZkdfelY5ejNWVkNmY2NiQUl4ZGtXcXpVXzhjZjdfY01QekNIc25iZnV1aHVTbzhlT2N5c2dQY3J6RTRCT3QwSFAyVzgtN053aU0yS25HU0hVSGFTMHpXbEJOeFM3dVZ4ZkF1QkFQOWdFWmI3alRhMW14eHd0clFNd1VUOFZMMzl0c2VUTnFRYXdWLXRfaFlrY014bkVES0cxUnZacTljb1l5SkMyYXhSSUNnal9STzVGUk55UGM0WW5QMWhuT1JLeXpwU1RFbnR5c19oYTBoLU9rUG9LMkUtdjdEV1dvYzBDMzhRY2YzMnF3SHZubXc2bXBmWVZQbjRzSVI0V2ZXdUhqQQ?oc=5",
+   "published": "2026-12-16T13:17+08:00",
+   "expires": null,
+   "extra": "星島頭條",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "0bb2e41d87411859",
    "source": "新聞",
    "category": "優惠",
@@ -122,6 +326,18 @@
    "expires": null,
    "extra": "LIFE 生活網",
    "src": "新聞：3C"
+  },
+  {
+   "id": "d622cda8cd944dd1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI課程2026｜史丹福MIT 4大免費線上課程推薦！新手到進階附連結慳百萬學費",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVGNGVFRyWTVleWRBNU1XUTdQZGNvVEFRU2RvcFNqQXpqZlpxSFRtMEJ2cW1VLVlKN2lRTERwTGF5QW5kcEgwdUtDVl95SFEtdDR5TEotTzlyUEZOdzJ3OWJzc2xYQ21DeGRfUnJkaDVPR0pPejNSYmRkYks0ZEdQekxRclE1YWtaaG9Ec0xNV0NaV2s0eER2NTV3TVNwTk0ybmVpUVdlTUxDSVdhREh3bTg5cU5fWWlheWVVMmE3T2tzQWtjbk9HZU9NYUcxcDNGVjdLTHVmU1IzbG94amE5cUFwUWNLOFROVmpkRkg0S0NEcDJ2U1RCTllB?oc=5",
+   "published": "2026-12-16T07:30+08:00",
+   "expires": null,
+   "extra": "新假期",
+   "src": "中文課程/講座"
   },
   {
    "id": "af7eda2c84d71fd8",
@@ -724,6 +940,18 @@
    "src": "中文課程/講座"
   },
   {
+   "id": "4ec8d65c56126521",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "加拿大推出人工智慧教育免費課程助民眾認識AI及其運用| 世界萬象| 全球",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NVFMNjRDQVJ0OEphTWV5ODlrYm45cmh3MWpZcVRKZ1hRSXJOOTByek5WUTQ2VzNVQ0k0YkxFdUVKWmdUQ3NjSDdQc1duWUQx?oc=5",
+   "published": "2026-12-15T11:09+08:00",
+   "expires": null,
+   "extra": "UDN",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "f6ed430fae202082",
    "source": "中文課程/講座",
    "category": "課程",
@@ -754,6 +982,18 @@
    "tag": "AI",
    "title": "加拿大推出人工智慧教育免費課程　助民眾認識AI及其運用",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YeHJoNEpDenlLUXBHWHhYVXQ5XzBza2I1aHFMNkItM0NOc2dXNjRYQlN4Y0txMUNyd1JuelA1VGhmcXZBbFB6RjdwQzFZYlhFTmdadjhlYUROZ9IBX0FVX3lxTE0xeUYyNnZENEg3YTFBcy11d0JwX1IydTdTdG84MGhwQUd6SHNMNWJabVYyaGoydUNUSnVoYlRCQVUtSUJ6WEFPRHNQVE1DSjI5UXZDWWVfNnhXOUdILTJZ?oc=5",
+   "published": "2026-12-15T11:01+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "72d635024dd40352",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "加拿大推出人工智慧教育免費課程　助民眾認識AI及其運用",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xeUYyNnZENEg3YTFBcy11d0JwX1IydTdTdG84MGhwQUd6SHNMNWJabVYyaGoydUNUSnVoYlRCQVUtSUJ6WEFPRHNQVE1DSjI5UXZDWWVfNnhXOUdILTJZ0gFfQVVfeXFMTTF5RjI2dkQ0SDdhMUFzLXV3QnBfUjJ1N1N0bzgwaHBBR3pIc0w1YlptVjJoajJ1Q1RKdWhiVEJBVS1JQnpYQU9Ec1BUTUNKMjlRdkNZZV82eFc5R0gtMlk?oc=5",
    "published": "2026-12-15T11:01+08:00",
    "expires": null,
    "extra": "經濟日報",
@@ -890,6 +1130,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "4a22a73cba7ee935",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "加拿大推免費AI素養培訓 助民眾應對深偽技術挑戰 | 民視新聞網",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqVHFKUVBNcHBRclVwQmh5NEVhNVhtbDJoaGVnNUJuTkJmMm5RZy1KYnN0Tm5tTTk1TzBSd1RldnhJSDJFeksza3hTcW1memV0SjByMlJTZm84dGJGUG41ZVZVeEFjNTJmSmJOWDhHVkFZUVpBbmJrQTJhdDd0dw?oc=5",
+   "published": "2026-12-15T01:47+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "中文課程/講座"
   },
   {
    "id": "847d4666ff07f922",
@@ -1720,18 +1972,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "eb4661d967d8bc25",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "討論牆 | Meta在日本推免費AI與社群課程 攜手中機構助中小企業轉型",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzeEhnRGNJZy14WlBOSXhOSW05UXBOaTlhRnB6Yl84RzdLSWhXZ3AxRXVYVjhXU2o4cGl3clJFaHd4bmdlNGRCVlVEX1pnVGdBMUpsWk9Vc3A1azZLYkp6MHBBN1Q?oc=5",
-   "published": "2026-12-12T13:52+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "e85df5a2a3b6d1b8",
    "source": "PTT Lifeismoney",
    "category": "優惠",
@@ -1754,78 +1994,6 @@
    "expires": null,
    "extra": "警政時報",
    "src": "新聞：3C"
-  },
-  {
-   "id": "bcc3f8529c8a1994",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Meta在日本推免費AI與社群課程 攜手中機構助中小企業轉型",
-   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOb1llSkxEbzBCMGpYOHpnMmVGQ3p5SzdtSTZTcXFUQ09GbnlrY0NRMEhTTkdXcnV5ckRGc2s5VlBXblI0X0I0Y1lHWWJUazNNaDQxUEFyX2JtZXBhUDRfclhrbXpwZnV5MjVyRjEycjlpLXAzVGlKUTVfS3gzQnpWR1dBMEZGU2E1M2ExVHAwWEc1akNDdHFaZzA3RHVLcEx0bktCVTMtdVAtRWVfa2ZMZUc5NWp6OXBVMk9DVGlJN0I2VTBnOFBnc3Mwd3libkROT1phRjYwSWVOUWI5d1FCdnVHbTZoRlYwcURzdzZtbk1OVGRNOEhBV3RIWjNKTFR6N0M2RWM4ekZvV3V6YmtBR0JMdTlaUVRIakZTS2V5RERGbjhwUm13SXBzTFJoZ3owdVFvRVVJTFRpNDB3eFNVa3JpOVBZSTVWTVBMamNJS2lJV0ZnRndMM3lXWFhhem1QcThoQlplN09INWY0Wmlmb2lVa0VMdncxZzlYY3RndEsxTjg?oc=5",
-   "published": "2026-12-12T10:57+08:00",
-   "expires": null,
-   "extra": "商傳媒 - SUN MEDIA",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "aae9258347dfef03",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI PRODUCT MANAGER Skills for Agile: AI Product Management",
-   "url": "https://www.discudemy.com/business/what-is-a-product-manager",
-   "published": "2026-12-12T10:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "27e326e1a95204f2",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Technology for Non Technology Decision Makers with AI",
-   "url": "https://www.discudemy.com/business/technology-for-non-technology-decision-makers-with-ai",
-   "published": "2026-12-12T10:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "1f8f972723de0f8e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Financial Services: Introduction to ETFs",
-   "url": "https://www.discudemy.com/business/financial-services-introduction-to-etfs",
-   "published": "2026-12-12T10:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "092711425c09e83c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Investing in Africa - Key factors for Investors to consider",
-   "url": "https://www.discudemy.com/business/investing-in-africa-key-factors-for-investors-to-consider",
-   "published": "2026-12-12T10:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "15688259b3364b7c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "MS Office With AI - Word Excel PowerPoint with ChatGPT",
-   "url": "https://www.discudemy.com/office-productivity/ms-office-with-ai-word-excel-powerpoint-with-chatgpt",
-   "published": "2026-12-12T10:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "2d2a95c58eb146e2",
@@ -2749,42 +2917,6 @@
    "published": "2026-12-03T17:48+08:00",
    "expires": null,
    "extra": "LINE TODAY",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "ca124ab321ec35fa",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWtlVnVBZS12aVFCdlhPY2IyT0tRQ0t1SElkT0JiNnd5TFByaUg0c2lxTUpQQlZXLW84REtpU3FRalNhT2RkXzJDZGk4REdWak1GNVhzTm5yU0tRQ0FNVmxxQmNmQU83V2VDNWxjQjVZMU0zeUZtS3NSOTVVeld5Q0lMRVU?oc=5",
-   "published": "2026-12-03T16:03+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "b1307555972a4da5",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zbnplT2lFbmxWT01wLThWNEE4WmdyMEkxYlhGOXpzSWlzT0k4b0hMUjFLOTFqS044c0kxV2FCV0JZdXcyeEJxbjdoNHVSUQ?oc=5",
-   "published": "2026-12-03T15:07+08:00",
-   "expires": null,
-   "extra": "TVBS新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "7ebd892a39f46a2e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "三星65吋4K QLED電視特價19111元再送聲霸採金屬量子點顯色技術、支援7年軟體更新#Samsung (254549)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QVUdaZnJ3Z3V3ejE0dXdSMmh5emljU01VTVU1Z3o2SWF3SUhRaHJ2Z3JRbHpKb3BfUTFfN0lFenUxTFlMSFFCMTFETi1PUQ?oc=5",
-   "published": "2026-12-03T12:31+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
