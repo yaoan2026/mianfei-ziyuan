@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:41+08:00",
+ "updated": "2026-12-18T01:54+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 17
+   "count": 19
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "新聞：蝦皮": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 11
+   "count": 9
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,66 @@
   }
  },
  "items": [
+  {
+   "id": "dce5ea4aa4df9793",
+   "source": "PTT Lifeismoney",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "[情報] 蝦皮開寶箱 5蝦幣",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797529431.A.B98.html",
+   "published": "2026-12-18T01:43+08:00",
+   "expires": null,
+   "extra": "",
+   "src": "PTT 省錢板"
+  },
+  {
+   "id": "b35ff5059619d496",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "32吋電競螢幕特價4999元 AOC CQ32G4曲面螢幕支援180Hz更新率與0.5ms反應時間#高CP值 (254947)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XUUFYbWpTcVFNdDZLSmR4bERMcktxVmJRVnc3ODRCUDhzWGo3blJlWG5obVhUaGRIeFZaYV9rNUVmQmJDbEhicm9DbmF2QQ?oc=5",
+   "published": "2026-12-18T00:45+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8773fa2d170b0a0e",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NeTdzTS1HN0JpTjYxanJGOFVOM2RrenVwNHh6ajIyWHNibHZMc01yU29UN0lKeXNXd2NhajRtbkk1bDBxdHpJUGVoNTdOdFRnWnEzNVY2NVJOQ1BCU21tRlpfUERjTk9OWXc?oc=5",
+   "published": "2026-12-17T22:13+08:00",
+   "expires": null,
+   "extra": "TradingView",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "3e82d4c7738ddb4b",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWpmMElFdEg2TEF1Vy1VMnM4Tk8zaVd2UlNTYTNLd254ZU9fX0E1Sjh6QkVJc1lKNUtXVzhNdlgxb0JYY1FqWlhwSHNhN3hqRVA2YURLZ0tQTjc3TEwyazQtTGhoUU95YUxVc2RWcTBUVHJ1ZzUyVkhZVnJMNmRWaGtR?oc=5",
+   "published": "2026-12-17T22:13+08:00",
+   "expires": null,
+   "extra": "AAstocks",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "1235396dbfb97c6b",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "騰訊夥僱員再培訓局推 AI 技能提升計劃 合資格僱員免費學職場應用",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Hc014RDRUT0h5ckNYcE9oT2FTckYtWjlkVVdDakZXdFlFZDlBbEZjeXB1UjFJYm4wTnFabXZINV9MS0t2cE84U2hSZ1BxMEhBOWVvM05xWjUtVHBmdmN3cTR4NzNfZDJnZEctVDVPQ1dTWEo4S3A0ODNJZEU?oc=5",
+   "published": "2026-12-17T20:42+08:00",
+   "expires": null,
+   "extra": "unwire.pro",
+   "src": "中文課程/講座"
+  },
   {
    "id": "32bcaa530059ba1a",
    "source": "Udemy",
@@ -124,16 +184,28 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "b35ff5059619d496",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "32吋電競螢幕特價4999元 AOC CQ32G4曲面螢幕支援180Hz更新率與0.5ms反應時間#高CP值 (254947)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XUUFYbWpTcVFNdDZLSmR4bERMcktxVmJRVnc3ODRCUDhzWGo3blJlWG5obVhUaGRIeFZaYV9rNUVmQmJDbEhicm9DbmF2QQ?oc=5",
-   "published": "2026-12-17T14:57+08:00",
+   "id": "edc1c42d120bc44a",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "僱員再培訓局明年4月改名為「技能提升局」 分兩階段推出約百項AI免費課程 (16:20) - 20261217 - 港聞",
+   "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQRHhmQzhWZkZKTngxaFRoTW4tYU1BaThzVkQ0cWRzWXpMd2NPRURlTWxydU04bjdtUzZtNDQ5dmQ1WFZ2bzJ0RjJrUC1MMFgwZ2tFMUtIY1lQbExpWEZxeDh6aG16Y0cyVGNGTlBNRGpDdVI4Tm9mS0JteFh6bFBFZm13VVRZczJkcmVDR19aQ2EzYXdwaDZCZ2FNRVBNSVlVUjc1cURRVDVuM1FrUXNWdDFYODhfYWR5N0Zad2VnMW44OW92NU83MFJNNzFmZ0FfSmxOZ0Z0YjN6Y3JicDJfOVBjMTZORUFFUThxQ3haVncwU1FudFEwTnFxdnBYc1c0WXpZa0N1WDhQYVc0Z005SXpELXhGSFhrWDFxd0l4T1k3VkNDOEp4TUFXMDdUakpVSXVNYnJoZlNKWnJ4X0lwTnAzVjNHWTZaWlhsMjhPRDdaV2dqTXdzZjYxekFCbFFOQ1hKeWl6dDVXV1kxZ2daT18yTjlxakJGSkM5QnNwR1BKWkdGNUpkUVJXZEVFNEhBU3ZIYnRLOWdDckdXYTF2OERmSzEwT2VEQldWWTlnZVlLQXVPMXdiRWp0QkkxNWFUVXJzSVNmNHVYRnVsWWZwUXVOYTJSdDdmVjdWaEZGZGdlRlhuV2Y1UVNGdkU4aGhjaWsyeV8yZ3A0RzA1a1ctaGhpeEdkX3lwa3lrR2E3bTV3bjhv?oc=5",
+   "published": "2026-12-17T16:20+08:00",
    "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
+   "extra": "明報新聞網",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "e68be8620496256d",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局明年4月升格為技能提升局 提供免費AI培訓課程",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPZ2pFWXJaeGlSTUhiMWw2QU4wdnpkNnpWSXdRVll6TkxEeVdUNXVWdVZuQWctR1ZtekVvWlphR1VxbjFybzFKYkx6LVhfblluUFRMRVNjSkU4cy1oaWJjVTdBY2d5aTgwUzFfek80MkNjSC1JSE9LZVJvSDE4UXpYREtFY3hhdlFYQ2NrUFBldnhMZkktSUVWMl9sTzU0dVQ3X1RGRHA5S2N5UThCVnF1MHowd2RvWXJCN00zZEVnZ1REbGlOM3NDeV8yOV9yS3pVYmJjVjFlazZ4SzNicVNUZTNFUjJveHpCd2lFUjh5bjJKLWg5VTdVR1gwWjczajRpUGdVMDZBS1A0RVFSaDlKdjZXR05JQnVya2FqcTNmS0UzSFpNdUZfMmkwRWFaYzRaSjRZRlpyWnBFdWp1dTlxNm5GX2ZSVUozNm13M25ud05lU0IyNFlKSkd3ODVCOXpFMDE0M0dGNzVILVBQ?oc=5",
+   "published": "2026-12-17T16:06+08:00",
+   "expires": null,
+   "extra": "Yahoo",
+   "src": "中文課程/講座"
   },
   {
    "id": "a35be941571c5688",
@@ -2893,30 +2965,6 @@
    "published": "2026-12-04T11:16+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "fc15a8a972878210",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "friDay購物雙12年終犒賞季開跑：3折起搶購iPhone 18 Pro與暖冬家電",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3WUFoOVNWNXhyODhaMXNOcDFXeTA4dGdXcDQ5Q2wtVE1pNERlRzU2Yzg0YjBfdWQ3UGdDaEFEM2tyYUtUaFZOV1VnY3VBN2VLN2c?oc=5",
-   "published": "2026-12-03T21:46+08:00",
-   "expires": null,
-   "extra": "Zeek玩家誌",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "6b52f0120f0f2e70",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元 | TVBS",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZ1NpSVpWa0tvYUJZWE5OREdVZGlWaFVvRXF3Y29uY0hYdWt3REJuQktjb3NLOUZWMmZRUHFHNkxWbVVrdHc0OERZcEdwYWZYWkFpUENB?oc=5",
-   "published": "2026-12-03T17:48+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
    "src": "新聞：3C"
   }
  ]
