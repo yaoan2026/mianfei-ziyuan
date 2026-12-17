@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-17T03:25+08:00",
+ "updated": "2026-12-17T09:46+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 36
+   "count": 40
   },
   "中文課程/講座": {
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "PTT 省錢板": {
    "ok": true,
    "count": 0
   },
   "新聞：蝦皮": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "新聞：3C": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "PTT 禮券板": {
    "ok": true,
