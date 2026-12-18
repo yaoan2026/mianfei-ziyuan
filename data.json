@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T05:59+08:00",
+ "updated": "2026-12-18T13:13+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 28
+   "count": 23
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 20
+   "count": 27
   },
   "PTT 省錢板": {
    "ok": true,
@@ -27,6 +27,66 @@
   }
  },
  "items": [
+  {
+   "id": "1f8f972723de0f8e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Financial Services: Introduction to ETFs",
+   "url": "https://www.discudemy.com/business/financial-services-introduction-to-etfs",
+   "published": "2026-12-18T13:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "921a687bb457c542",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
+   "url": "https://www.discudemy.com/development-tools/ai-agents-copilot-studio-azure-foundry-microsoft-foundry",
+   "published": "2026-12-18T13:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "48f70f10dd50f22f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "跳水價999元陶瓷版小米手環10 高階版反而便宜、搭氟橡膠錶帶親膚抗汙 #出清 (254968)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZmp2bGNJTzBObjVDVnhLTTdTVzQ4ZklPSXhKZ1ZWRTYtQzhEOWp3RlItYmlCMHhtOUxBLVNfNUIwYzc3VmhMaVE0Z0djUQ?oc=5",
+   "published": "2026-12-18T12:52+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9511104971aad7de",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "僱員再培訓局推課程｜打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQR0p6Y2p3d2l0SkFhYmNNQXlkOTRVejBEeURGVXkzRXFYR3hfUmR1VDNuWjlCVFhMQVgtWXR6R3AtQThweGRVRk9sRXE5UnhOSzh6Rl94TGd5N0pMZVN4TzVhM29wMU5JMG93ZXlDZ2tHNlh0UkJpRnpCTzIzM1hVaWVvZ3hJRFQ0MVE4U29nQTVjUXFORjZ0VWxIY1V1dzhKZWhfV1hIM1FnZmloaXE4SzhiakNtMU82YzZZdkVPZGUyXzVSZm5ISUxzc1BoNDFZYUV3REVTczB5TXVGV3IzUTJsR092Q3c5Q3dIcVBQTkZIWnJQQ2VNZy16T1RDOUR6cVYtQ1JMSnZlMDBjMUFDZjBRamV2TE4xS1hjSTZUUlRBQUxmaElqN1VaWXlnRnoxSGNxU3duS2VIYzQ1Y0ZCVkdna1JqWUpvX0psWG1iZkZxOG9Wd3d2TFRkZVRIVkEtcnhYWnNBTEVKbzk4MHVxTk1jVEt3QQ?oc=5",
+   "published": "2026-12-18T10:24+08:00",
+   "expires": null,
+   "extra": "EJ Tech",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "2851083f16fc0596",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局將推AI免費課程 首階段針對較少接觸AI市民",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQblNCSDhpTnBjalJTOGlXekE5cDd6SFpGcEU0QVZHXzhnVmpiWjlwUUFBZTVvVEtONTFRZXh0OXhYMm5aV0VJNmhuNjVtOU0zZm40bHAtS3lnYlhyUC1sUHRhMTF2SWEyclZfLWN4b2VFYXNmaERlZkdXNFRBQ0lSTVBldnNEc1d1bjF4YVROak1NMTNKSkhsNzZUS0hIS1hTakE5eWc2Ql9tbC1qTUI0SzZmT0lWSnhQeUdGY1BVbTYwc0c0YnY3dll0MThndnhiamdYT2dCczN4RENveWJlRDZadDhvUGVuVE5HMzBGNzdwbWNheTNFVF81SEZHeXl1bGlJUExGVVpoZXhYam9pelNvVUFxNElrblp5S2tpcl9VX0o1TlN2Q1FHS1NaWEI4NlVjNXJ5SXlDZVpzYjd1U2NoNVhwQmpw?oc=5",
+   "published": "2026-12-18T09:11+08:00",
+   "expires": null,
+   "extra": "TVB",
+   "src": "中文課程/講座"
+  },
   {
    "id": "0b05c41836ab18b0",
    "source": "Udemy",
@@ -112,6 +172,54 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "2d6618d982665b96",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局4月推百免費AI課程 首階段騰訊網課 - 20261218 - 港聞",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNNHhTN3FTSkFXSEpWSVJ1dTZ3dTZ2am1sS1JPOEwtSVBjdVJ6MVY3YTJCSDU0TVEwRzgxNXR6UmpMUmNyT3JrekJMWUhiOTlBc21wemhiLTRGSy1KRnlLNzFDMFZUMVVqYm90VzQ0Q1ZEaUg5QmkxOXlPUE0yRHBGOHNYZTdXNWdzZWg0aFFqWHhRQVlkVUpGQldja0dxanZFdGx1WTFrN056OFRXQ0dXWHFUNWJLbVE2RFVNS2lFdXpSYTZfMUg2cWhmbmtlQUVzOUNLRjFHeW5fRVBpdkstQlNFaW5WOTJwZVduSTMwbVF3clRiTVhWTUtkaFVJektwZDJmU0xCU3FDcnVJSXNCZVVkd3lUZkttdDU1RGRkSThoZld1Z3k3RUtCd21EdXJ5aUIyTi1uXy1Hd3FSanBrMHdWVUpaeWFlajVmdy1XaTdhbGNCd3FlZHVrTVVlTW1MMmludTl0TGt5Wk9Z?oc=5",
+   "published": "2026-12-18T04:30+08:00",
+   "expires": null,
+   "extra": "明報新聞網",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "92b8125b318070e2",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局4月推百免費AI課程 首階段騰訊網課 - 20261218 - 圖片看世界",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXd1VURHQ0JQTXBHcVZYVnB2anAtSWctbzM0WHNLVzFyMEJDNzRPbUtDX2UzYUM4MUJRTzh3Y1hJTW15YmxvVHpRVVVURkk2STZINkI5dVVoWTkyWC1HNFJNUEdXcjdOMmZkTFFGbC1DdWM3YTItMVpLYTFzQmdDR2NYRHlKVVJCUzlndkxHT25kUlZVRDRUbjVNdG1wMGs?oc=5",
+   "published": "2026-12-18T04:30+08:00",
+   "expires": null,
+   "extra": "明報新聞網",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "3567f5534e1e8de1",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局明年4月升格兼推免費AI課程 技能提升局助上班族提升職場技能",
+   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZWNDUXFzcVdudV9lRFRkR3YzeU5Kd0VCOFYtTW1NbWlST3VTblVGWG1TUXBzeTMtUHR6QVB1bW54ZWRRNGdmU2g3YUhKMlJUeTRvc2s4UzNVcUNWS2tqS1hMRGNGV1ZJakNkTVFsRFFsZU03TTVpVzVBcVJ6VDQ4bVpDcldzd1BjMkNreDJtWl9Zck1JcFJoZW9EM00tMkFwcVU5QTNkTGxtQ1FvRzNfNlBFWjJhalNuUG9qemo1TEdhWWFXWU1nNnN1ZXc1Q3p4YTljWnRVV0hHZHg4QjdTa3BSalB4ZS1OTzNfQWhfcWRtVE5zR0dPbzNweWQydVpmSVBuM1hVdXVwZmVBeFFZMEZqeTNReDZaQm80eDRhZGZCajBGWUxTWVB1TS1uVWk3bG80dUFqUmg4ckI3SnhJOWR2RG5YWHpsWHNyTUphc3NzT1dhVks5eUN1c2p4N1lBaDJtR1ZVUDhfS0hGbnVaMVVxa0JsWnNwMXFCOVp0UmpEeHMxX09oN21Ra2ZnYnpoTTlzYklpVDVQWkwwX0lpR3k4aThGRFRLRlY1YUJBOHVjRnpzNExHaU9nakRtTEFv?oc=5",
+   "published": "2026-12-18T04:00+08:00",
+   "expires": null,
+   "extra": "Yahoo",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "233cc32fdaed077c",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局推課程 打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdzcyOFE3UVRuV0hnVUloQ0ZjX3FqT1JuWHlHbmRKX091NngxODQtZXVEQ1Q5TDdmZDJyMDBQTW02QVRIcHJuQUpuTERabzlhVk93bXhKSko0QXMxanBmRVo2S1pPUGM5RE16VTByQk0tQm9hVzlXVXFjLXhwTzBRX09GMjFpM1FkX1VmU0ZhLVplTmctWHBZRkFubGd5UUM5S3c2bHhfdHVIWVJSNXAtQnNGSFVDWjBiT3NfOWhQT0ZYSlFKYmozYTZMQlgwbksySGxsVDNBYldxbEtla2ZBOEVPcHN3a1I3cUlRNUN6eGlsd3NrQmZCZF9Fa3F6aC1fRGln?oc=5",
+   "published": "2026-12-18T02:32+08:00",
+   "expires": null,
+   "extra": "信報網站",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "7665362ec730aa6d",
    "source": "中文課程/講座",
    "category": "課程",
@@ -166,6 +274,18 @@
    "tag": "AI",
    "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeV9tUHlJSktlV0hEeWFiR1ctTk5xVExmQU1FRk5QNlNfMDktLTNrQ1hxVktCUVI2akpUazZrYzJRNXJ2VUdkclZWRjhRU3d0VlFrYkNKMDZ4MFJaclBzVml5cXJtaWp5NURfTHUyODJHXzRtR0xyTDUwOTdIV3BGQ2dB?oc=5",
+   "published": "2026-12-17T22:13+08:00",
+   "expires": null,
+   "extra": "AAstocks",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "9d37c6bf73b6015e",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程財經新聞Financial News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFNUTWxpMWttWWtYWjlQRDBxVzk4TG1VYkRCdXhDbE11VGlyS1hGNC1VZ0p3eGRMSnI3eXB5R2s4R01DbDItamw4ZWU4ay0tX2hEbzNUNjgweDlXMzJBMFdqVHIwYm1pQml4VXJRWEozU19RSjh3SGZkTG96RU1oR1B3UnhVbG11amNya1BUU2F2bHFx?oc=5",
    "published": "2026-12-17T22:13+08:00",
    "expires": null,
    "extra": "AAstocks",
@@ -301,6 +421,30 @@
    "published": "2026-12-17T16:06+08:00",
    "expires": null,
    "extra": "Yahoo",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "46e1a4af503bee98",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局明年4月升格為技能提升局 提供免費AI培訓課程",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wU2g4dy1ob203bjhyaXYxMXJxSVBYM3A1bm82TVVJSV8xT0M3VF9VWHppcnRmdVQxU1hMSGIxVFZsYWIzX3pYbGx4ZTJ3RWVHVlFlWUNUNEU2dUx6SmszX253?oc=5",
+   "published": "2026-12-17T16:06+08:00",
+   "expires": null,
+   "extra": "Now 新聞",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "ab70385ef16019ff",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "打工仔免費學 AI｜ERB 明年 4 月升格技能提升局 夥騰訊推百項課程惠及 4 萬人免費獲證書",
+   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQQlQ3dGZWSFo0d2FIUjlsTEZNSmN5eW4yNXQ0OEdIQy1aemhxaGFnOEJiZ05LT1ZZNDMyX1ZRcGxrT2ROcTBudjBZZ3lfNFBRbUc4Z24wWWkzTWFsWDNyMWlYWXg2Y0RMazlfWGVkNzB6ZFhtYlpjc2ZSWTlwLVJvejNVZUc2R1ppaGNlWFpkRnJnaVpMaFVxNUFOcDd4RnVUWTlsUlBzNHp2RVZUX2RoZHEwZFM4TXZaMlA5TWNiczlLdndiQ2R2ZS1PZWVsUHZ3Sm1LN0QxNndHTFhZTlBXenpEYlNNcV9aWnI4T2RweFdLeWFYVFpRZ1VQUkdDaHhfQXRyY2FZRVdUUWxSQzFBTVlnQ2ppMFJPMHdMbE4wVTF3TktLTk1SOE5GcDFNeGtrTTRISFo5SEt6Qk85OUxacXBzTzNBcUVQTHp4ZmRzNkpPUktFUm5ob09IX0ZlUmVoZHpycGlVZ1JMVVFNTVp1YU9aY08zbzNHek91ZU04VUdxU1Nla2lxNGpob3Y4MDlMX09Wd3IydFA4b0g0cEc2dWhkVzFmQTZVOWQycVE4TmR0djJFTndhdmZ2V3lOc2ZzRV95UUxkMFJTN2pid3phX19UUWNMd0Y0eTVtazc4WGFCWnV0?oc=5",
+   "published": "2026-12-17T15:46+08:00",
+   "expires": null,
+   "extra": "ezone.hk",
    "src": "中文課程/講座"
   },
   {
@@ -2785,30 +2929,6 @@
    "published": "2026-12-04T15:43+08:00",
    "expires": null,
    "extra": "PChome Online 新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "1c5562d27042d450",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "輕鬆擴充小米磁吸行動電源折156元厚度6mm、重量98g、支援雙裝置同時充電#纖薄磁吸行動電源5000 15W (254589)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jbl9LLUJ5Tlh6WC1FMzVPbDEyNEZ0aDhfYXlJcHZmWk9zWmlNajJUWWtwTlVxQ19ydi1HSktaWTdRY1JlSU9JOVIwX2NJdw?oc=5",
-   "published": "2026-12-04T12:28+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "36ae0d002eb5a1f9",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "年末優惠不到半價入手Dyson無線除塵蟎機，V8 Focus Mattress origin HH15推薦。 #過敏原(254574)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2SEtLSVUwd01wMVRSdHRkN1c3Z0lPdFU3c3pLX0h4ZHlyWGtJVDBSRkQtS3NORnBoRE42NnVPWmxwSE50MmZsN24zRTBBZw?oc=5",
-   "published": "2026-12-04T11:16+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
