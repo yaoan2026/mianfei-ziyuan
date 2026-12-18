@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T20:36+08:00",
+ "updated": "2026-12-19T03:44+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 16
+   "count": 17
   },
   "中文課程/講座": {
    "ok": true,
@@ -27,6 +27,66 @@
   }
  },
  "items": [
+  {
+   "id": "421a4c90acb38057",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Complete 5+ Machine Learning Projects From Scratch",
+   "url": "https://www.discudemy.com/machine-learning/real-world-5-deep-learning-projects-complete-course",
+   "published": "2026-12-19T03:44+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3b806826b631c2d9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Certified Infra AI Expert: End-to-End GPU-Accelerated AI",
+   "url": "https://www.discudemy.com/development-tools/certified-nvidia-ai-expert",
+   "published": "2026-12-19T03:44+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bdf1adecdb9950fb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
+   "url": "https://www.discudemy.com/machine-learning/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations",
+   "published": "2026-12-19T03:44+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f0f847f3723d2e83",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "School of AI Certified Solutions Architect (Associate)",
+   "url": "https://www.discudemy.com/aws/school-of-ai-certified-solutions-architect-associate",
+   "published": "2026-12-19T03:44+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "eaff7d3f320aab4b",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "遠傳歲末優惠再加碼手機舊換新最高折5萬元AI旗艦手機家電0元起再抽36萬極光之旅",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tazFCZWhGSF9IUTdUZnMySXVxdUMtT1hVdEloN3IybG5HWk5hWkl5UTN2cjFmOWtRLVNKdEVWcWs0WGRQTVNQa1oyVENPcGRNYnc?oc=5",
+   "published": "2026-12-19T00:07+08:00",
+   "expires": null,
+   "extra": "Zeek玩家誌",
+   "src": "新聞：3C"
+  },
   {
    "id": "3b2b9e04072d29f9",
    "source": "Udemy",
@@ -100,16 +160,16 @@
    "src": "中文課程/講座"
   },
   {
-   "id": "48f70f10dd50f22f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "跳水價999元陶瓷版小米手環10 高階版反而便宜、搭氟橡膠錶帶親膚抗汙 #出清 (254968)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZmp2bGNJTzBObjVDVnhLTTdTVzQ4ZklPSXhKZ1ZWRTYtQzhEOWp3RlItYmlCMHhtOUxBLVNfNUIwYzc3VmhMaVE0Z0djUQ?oc=5",
-   "published": "2026-12-18T18:55+08:00",
+   "id": "5ca5d740c83e08f2",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠",
+   "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNWGJRcVp2dkNnU2J2OFFvdklmN2pSa05OY1ZEN1hhR0RaU0RsS1dFZ1dPVWczTjczRXBxaHZtVEppOGhlNXgtcUh6RzY1Ym0xSXpLQVhYQmxoR1NnRnJJT0xXMEJUeXYwRzJ3LWwyMzBFUlE0NlpGNUIyZ3JIRUtmeGEwa2FabUd3d2NERFdhcUVfRGt2QnNOYVkzc1JZNFJuNU5qTG1fSU1MUUt4VUo3SVM1azdKNDBCVEIyZFI1aTBEWjYxa3lhUEVEb2Z6MGt2bHlrYWlSd0R4dzVWcWpoM3M5MDdFMXd0cGRZMnBkQkR5RU1nd3VGTnd0ZG9zYWt3N0dhWnBLajUxUE91M0lEOVV4X3VlN0JRcWJyOHVWTlpUWUNnTE1URHQyUUg2dkdBb3RELVZMMUxuTnJCWkxPakNXTjZCMXBFUVpib2RpSjdhdkpsZ01IVWEwcUIwZ3JURmg5V1lneWVpb25QcWhhcU9vdTFlelFtaGxNbm5ROWl3VTBadWVBOFNvU19RM2J1YnZBbHNHQWl3eDR1MTRMMVBWcmdubVJQRGMzcXo2ZTh3TVRrbDU4YkFiZ1hOUzYtTjRjV1ZpOVA2UFdRQTJWZ0cyOThCbGNJVGtHUFNjN3d6MGhjMWpPMWdyTWNTN3lTMjltbU9aVzRyLThZUGN2ZURrbWhab0xHdGFUUnF4SFhxSkwyM3dCQVQzYk81azhnbGxmcU5CZ3VQZw?oc=5",
+   "published": "2026-12-18T20:15+08:00",
    "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
+   "extra": "星島頭條",
+   "src": "中文課程/講座"
   },
   {
    "id": "5c466b248e078eab",
@@ -140,7 +200,7 @@
    "source": "新聞",
    "category": "優惠",
    "tag": "蝦皮",
-   "title": "沒購物收到「蝦皮9萬帳單」！謝金燕心臟漏一拍 「領優惠券也出事」官方急發聲",
+   "title": "沒購物收到9萬帳單！謝金燕心臟漏一拍 「領優惠券也出事」蝦皮急發聲",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44WGgzb3JqTDF6SzdOS3ppRlJVS2d2d1c4ZmhnZWtHNWFxcnUyOTFvYVNxZHlYSE82TUpnWGhxUkJrdmV3cUxybWNtSWs1ZTNmUzM2T29GOFBWaFVBT1UzaWJQMlQ1b2xUU2sxTm5LWQ?oc=5",
    "published": "2026-12-18T16:30+08:00",
    "expires": null,
@@ -194,6 +254,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "48f70f10dd50f22f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "跳水價999元陶瓷版小米手環10 高階版反而便宜、搭氟橡膠錶帶親膚抗汙 #出清 (254968)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZmp2bGNJTzBObjVDVnhLTTdTVzQ4ZklPSXhKZ1ZWRTYtQzhEOWp3RlItYmlCMHhtOUxBLVNfNUIwYzc3VmhMaVE0Z0djUQ?oc=5",
+   "published": "2026-12-18T12:52+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "9511104971aad7de",
@@ -2653,18 +2725,6 @@
    "published": "2026-12-05T07:50+08:00",
    "expires": null,
    "extra": "udn科技玩家",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "15fdc6be626d6185",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "【快訊】仁德鄉親等到了！傑昇通信插旗中正商圈 小米手環1590元、多款神機破盤免萬元",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMjZtd1R5VU9pMmFLQkZiQkF3N2R6MDZJZlBPRVNVZEZpTEFEY0dFd2lOTjk3OHp1R2d0OWI3bW1mUGNwTi05cTZWYmc4QXZiRUN2NnROcmdSYWxIOTByeA?oc=5",
-   "published": "2026-12-04T23:00+08:00",
-   "expires": null,
-   "extra": "民視新聞網",
    "src": "新聞：3C"
   }
  ]
