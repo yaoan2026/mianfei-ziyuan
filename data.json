@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T13:13+08:00",
+ "updated": "2026-12-18T20:36+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 23
+   "count": 16
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 27
+   "count": 25
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 0
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,150 @@
   }
  },
  "items": [
+  {
+   "id": "3b2b9e04072d29f9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Implementation for Managers: Pilot First, 100+ Tools",
+   "url": "https://www.discudemy.com/business/people-management-for-hr-leading-developing-employees",
+   "published": "2026-12-18T20:36+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "94ea3f9a3ff71c9c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Future of Work: AI, Automation and the Human Advantage",
+   "url": "https://www.discudemy.com/business/robots-and-hr",
+   "published": "2026-12-18T20:36+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f3fa53e8902d19bc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Professional MS Office With AI - ChatGpt, Gemini Copilot",
+   "url": "https://www.discudemy.com/office-productivity/professional-ms-office-with-ai-chatgpt-gemini-copilot",
+   "published": "2026-12-18T20:36+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8d790b39818af85d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Learn Graphic Design Using AI Canva Gemini and Grok Imagine",
+   "url": "https://www.discudemy.com/graphic-design/learn-graphic-design-using-ai-canva-gemini-and-grok-imagine",
+   "published": "2026-12-18T20:36+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2cd1635aa013bbcc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Gemini Masterclass: Boost Creativity & Innovate with AI",
+   "url": "https://www.discudemy.com/machine-learning/gemini-masterclass-boost-creativity-innovate-with-ai",
+   "published": "2026-12-18T20:36+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9f914d9b4f9fb806",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠",
+   "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOZHVBNTM2OGN5QzFaOEZQNXlPbHlVWDh0d1E1QUYtb2ZYVE9mNkk3ZzRtektULXA3bjNMODJQTkg1NlZLNXY3MGRYSUpkMXlMWFM1MnBOdmhqZHgwUUxvekw0OGlQanlRNTZhX1BIMUkySzA2eVJvX0xzTXFqVTd3djBYSGFuNFZ4NEdRaWN3NDZORlE5a25uNzBDQnF4YnNFQmJZaWhvRzE4cGpuY09PWklGTG5kWExqYlVDOVhOZWpDOGY3VFhBemJYYTNkUG81QzNnSS1wZ0VDekRnX2pYNklWTDBGMHVORXRxUlJIaDNLTFFSUl9EczNoa1cxbF84Y3k1NVdXbGVYUDR1M0dWY1JKd295ZGdESHNYQzhWNW1QWlFoTDhQUDVfd2wwbmRUS19UNkgxOXpUdXF6d3FtV2NxTWZVMmZiaTBsdlVVSUwtb3dMN05HczVCd1JpUUNKUlJoc29OZW5OdzZ2UDhLTGZPb1JNT3kzaDctM08zREhLQmZnU2ViN2I5SXh2c1NGVVFqWkllUUNoMmszY1N6Q1d6UVNvb0pXOTlWNFM4SWd1TlhDTE5kOVE3dDdhSzRnUXFmeEFFM0E0ZjdjdWh2NGtsQXpOV25yZHIwOXBDMXNvcUJPUFYzV2k3ajdmZGhKVV9qWEVvLUZmTFJ0amtid0Q5cjZMNUJnaEtYdE1wdXR0RXJjTDh5dFNDRlRZYkJWaC0ta2I5SjJBY0YzYWxUNjVXMTE0aHI2N0gwZ1FHeE5rUQ?oc=5",
+   "published": "2026-12-18T20:15+08:00",
+   "expires": null,
+   "extra": "星島頭條",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "48f70f10dd50f22f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "跳水價999元陶瓷版小米手環10 高階版反而便宜、搭氟橡膠錶帶親膚抗汙 #出清 (254968)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZmp2bGNJTzBObjVDVnhLTTdTVzQ4ZklPSXhKZ1ZWRTYtQzhEOWp3RlItYmlCMHhtOUxBLVNfNUIwYzc3VmhMaVE0Z0djUQ?oc=5",
+   "published": "2026-12-18T18:55+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "5c466b248e078eab",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米Redmi Watch 5 Lite特價1212元 1.96吋AMOLED螢幕、內建GPS定位、最長18天續航力#智慧手錶(254978)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fTXdZaGduVDQyRzBfNjE5OXpjRGJ1R0JsVDJFRDR5RnlsSk9oWDdQVmE0eXlvNTRtY0loNkY0YkNwdUN2N1J5MERqLXRmUQ?oc=5",
+   "published": "2026-12-18T18:24+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "c63de18daddddd90",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "遠傳歲末優惠再加碼 手機舊換新最高折5萬元",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XdW9yWXJfWWpCUXcxTHhYc0xxellDVFN6OWowNEFGdEM4ZzFBT1ZCZWFwOFVWeFFneDNSbVdubkVSZUJtRGstTDQtNHVLY1hjM1E?oc=5",
+   "published": "2026-12-18T18:03+08:00",
+   "expires": null,
+   "extra": "蕃新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "325a9078692e9ee3",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "沒購物收到「蝦皮9萬帳單」！謝金燕心臟漏一拍 「領優惠券也出事」官方急發聲",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44WGgzb3JqTDF6SzdOS3ppRlJVS2d2d1c4ZmhnZWtHNWFxcnUyOTFvYVNxZHlYSE82TUpnWGhxUkJrdmV3cUxybWNtSWs1ZTNmUzM2T29GOFBWaFVBT1UzaWJQMlQ1b2xUU2sxTm5LWQ?oc=5",
+   "published": "2026-12-18T16:30+08:00",
+   "expires": null,
+   "extra": "知新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "15adcf144ed1282c",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多3C大砍價 優惠截止日就這幾天",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bjdNYTlrZnlNa3hkYkRYSlZZdDV5ejh4bEpOZ0d3NE1YZThaRFdCTlltMHJzYlBFQmlsdmc3ZlRJdUhJYnpCSUNueEx5T3huNmZSa2pnaFVOdnZDa3lCV0NuRy05cGRpQ1NWaTdUNnJlR3B6OWV5X1B6OXpWd9IBZ0FVX3lxTE5Ec3NKNjZrM3FBUWlOcm8yRnNQUnBQVWJSbWZqM1pEVEZDWV9La0VmOGs0bjlCWWNsMTlia3pRUVg0N0ZtdmoxREZsZzRKUGJEa3dCZmFteFlNNV9naHZUc0JuMlFTQmM?oc=5",
+   "published": "2026-12-18T16:07+08:00",
+   "expires": null,
+   "extra": "世界新聞網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "0f97fe51679a419f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2026新款蘋果Studio Display顯示器折4901元比教育價便宜 27吋5K Retina面板、2個Thunderbolt 5連接埠",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RMjhBamE5RmJPdDRDYWZkR0JCQ252bTlHWmduREFYeDk0dUVHWGhQOGsyNlFJUTJIRnhuOTNmWjNSZi1VMTQ2RVB1LWpnQQ?oc=5",
+   "published": "2026-12-18T15:58+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "1f8f972723de0f8e",
    "source": "Udemy",
@@ -50,18 +194,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "48f70f10dd50f22f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "跳水價999元陶瓷版小米手環10 高階版反而便宜、搭氟橡膠錶帶親膚抗汙 #出清 (254968)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tZmp2bGNJTzBObjVDVnhLTTdTVzQ4ZklPSXhKZ1ZWRTYtQzhEOWp3RlItYmlCMHhtOUxBLVNfNUIwYzc3VmhMaVE0Z0djUQ?oc=5",
-   "published": "2026-12-18T12:52+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "9511104971aad7de",
@@ -214,6 +346,18 @@
    "tag": "AI",
    "title": "再培訓局推課程 打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdzcyOFE3UVRuV0hnVUloQ0ZjX3FqT1JuWHlHbmRKX091NngxODQtZXVEQ1Q5TDdmZDJyMDBQTW02QVRIcHJuQUpuTERabzlhVk93bXhKSko0QXMxanBmRVo2S1pPUGM5RE16VTByQk0tQm9hVzlXVXFjLXhwTzBRX09GMjFpM1FkX1VmU0ZhLVplTmctWHBZRkFubGd5UUM5S3c2bHhfdHVIWVJSNXAtQnNGSFVDWjBiT3NfOWhQT0ZYSlFKYmozYTZMQlgwbksySGxsVDNBYldxbEtla2ZBOEVPcHN3a1I3cUlRNUN6eGlsd3NrQmZCZF9Fa3F6aC1fRGln?oc=5",
+   "published": "2026-12-18T02:32+08:00",
+   "expires": null,
+   "extra": "信報網站",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "5b5b783b8795edf5",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "再培訓局推課程 打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
+   "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNLXdFQnFfNmRjbDU2QUlMWWFsNFNxcExRTzd2U1R3cEsyRzBlcUxNMlo2SW52X21oRklCRjBIUWc1X05vamRubDFVSXBiYmRObkJNOVBWNzFKT2ZveFNxY0pnZWF5YXZhUm00UXI0dndrTTZSZW5lWnpBbmpQbkZvUWtVMklRa0FHemVQNXRsaTFHZEdkSzBoVHRuV3lWcVo1Z0tZT2k5SXcxd2pod1VNTUZpRkhxSkc0RHVNam1JNE5FUmduTktqc0ZCUVBjSFpsZl9DRy16ek9tNWxhcWttLXpVNWVwd1M1R0pydERkd3p3b25way1LQ3hHRU91YkZ2UmRsQUNTY1JVMDYxcXRJZ0k0dE9KZ1lYTjVFaG1lNG00emlhQXJ3Zkg5aE0zMVdDdHBCaVoxd012YkZjWUdES1FTNThtQmFabXRpSHBVNC1NajJQSXNnMm9XVEJEcTloSlNZaC1DdlVNZVE?oc=5",
    "published": "2026-12-18T02:32+08:00",
    "expires": null,
    "extra": "信報網站",
@@ -434,6 +578,18 @@
    "expires": null,
    "extra": "Now 新聞",
    "src": "中文課程/講座"
+  },
+  {
+   "id": "cc84fc91b6937002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
+   "published": "2026-12-17T16:00+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "ab70385ef16019ff",
@@ -1576,366 +1732,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "cc84fc91b6937002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
-   "published": "2026-12-13T16:00+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "9e1db2d690422125",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Video Editing with ChatGPT Adobe Premiere Pro Canva CapCut",
-   "url": "https://www.discudemy.com/video-design/video-editing-with-chatgpt-adobe-premiere-pro-canva-capcut",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "43e324183f990ace",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering AI on AWS: Training AWS Certified AI-Practitioner",
-   "url": "https://www.discudemy.com/machine-learning/mastering-ai-on-aws-training-aws-certified-ai-practitioner",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "918f213a9ddd842e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Powered Microservices with Vibe Coding & Software 3.0",
-   "url": "https://www.discudemy.com/development-tools/ai_powered_microservices_with_vibe_coding",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3b806826b631c2d9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Certified Infra AI Expert: End-to-End GPU-Accelerated AI",
-   "url": "https://www.discudemy.com/development-tools/certified-nvidia-ai-expert",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4e9a97fa08826dce",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Hero: A 12-Month Journey Taking You from Zero to Expert",
-   "url": "https://www.discudemy.com/machine-learning/ai-hero-a-12-month-journey-taking-you-from-zero-to-expert",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bdf1adecdb9950fb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
-   "url": "https://www.discudemy.com/machine-learning/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3f23a6d1bf0bb4c8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering DeepScaleR: Build & Deploy AI Models with Ollama",
-   "url": "https://www.discudemy.com/machine-learning/mastering-deepscaler-build-deploy-ai-models-with-ollama",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "37a53b796bdb83bf",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mistral AI Development: AI with Mistral, LangChain & Ollama",
-   "url": "https://www.discudemy.com/machine-learning/mistral-ai-development-mistral-langchain-ollama",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b21c6d792c520a23",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Automation Mastery in 18 Days",
-   "url": "https://www.discudemy.com/machine-learning/ai-automation-mastery-18-days",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b4924cc20a0bd648",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Enterprise AI Agents with Open Claw",
-   "url": "https://www.discudemy.com/machine-learning/enterprise-ai-agents-with-open-claw",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f76a7f9cc84a7956",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AgenticOps: Designing AI-Native Autonomous Systems",
-   "url": "https://www.discudemy.com/development-tools/agenticops-designing-ai-native-autonomous-systems",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f1cb35c7b6e84535",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Real-World Applications: From Prompts to Product",
-   "url": "https://www.discudemy.com/machine-learning/chatgpt-for-real-world-applications-from-prompts-to-product",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "54ab22f0cb8deb3f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "The Ultimate Trading & Wealth Mastery Program",
-   "url": "https://www.discudemy.com/business/ultimate-trading-wealth-mastery-program",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8a7a3903394364a3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Base44 Mastery: Build Enterprise AI Workflow Automations",
-   "url": "https://www.discudemy.com/business/base44-mastery-build-enterprise-ai-workflow-automations",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2bd42d02372f4608",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Chief AI Officer (CAIO) Leading Enterprise AI Transformation",
-   "url": "https://www.discudemy.com/business/chief-ai-officer-caio-leading-enterprise-ai-transformation",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9194819b45d72553",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Governance: Strategy, Policy & Responsible Deployment",
-   "url": "https://www.discudemy.com/business/ai-governance-strategy-policy-responsible-deployment",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f0f847f3723d2e83",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "School of AI Certified Solutions Architect (Associate)",
-   "url": "https://www.discudemy.com/aws/school-of-ai-certified-solutions-architect-associate",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "67d6ca1f11fc184e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "School of AI Certified Cloud Practitioner (Foundational)",
-   "url": "https://www.discudemy.com/aws/school-of-ai-certified-cloud-practitioner-foundational",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e6d2e851cd7cc6ac",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Generative AI & LLMs Foundations: From Basics to Application",
-   "url": "https://www.discudemy.com/machine-learning/generative-ai-llms-foundations-from-basics-to-application",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0aec63e550626507",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Deep Learning Specialization: Advanced AI, Hands on Lab",
-   "url": "https://www.discudemy.com/machine-learning/deep-learning-specialization-advanced-ai-architectures",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4cb71fad51c96a60",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Machine Learning & AI Foundations Course",
-   "url": "https://www.discudemy.com/machine-learning/machine-learning-ai-foundations-course",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6a152a20fcba6076",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering LLM Evaluation: Build Reliable Scalable AI Systems",
-   "url": "https://www.discudemy.com/machine-learning/mastering-llm-evaluation-build-reliable-scalable-ai-systems",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4b7169e156ea68a8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NCA-GENL: SoAI-Certified Generative AI LLMs Specialization",
-   "url": "https://www.discudemy.com/machine-learning/nca-genl-nvidia-certified-generative-ai-llms-specialization",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0d6f475bfc3b73ac",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Engineer Explorer Certificate Course",
-   "url": "https://www.discudemy.com/machine-learning/ai-engineer-explorer-certificate-course",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9f1192f6d86b69a2",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Shadow AI: Security Risks, Policies and Governance",
-   "url": "https://www.discudemy.com/business/shadow-ai-security-risks-policies-and-governance",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "94f8b67004178f0f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Loop Engineering for Agentic AI",
-   "url": "https://www.discudemy.com/business/loop-engineering-for-agentic-ai",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "891d2f155448c9b6",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AB-210 Microsoft Dynamics 365 Sales AI Consultant Associate",
-   "url": "https://www.discudemy.com/business/ab-210-microsoft-dynamics-365-sales-ai-consultant-associate-q",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a2f95ad16bcbed5e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT & Generative AI for Product Managers",
-   "url": "https://www.discudemy.com/business/chatgpt-generative-ai-for-product-managers",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "7649cd825d905efa",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Adobe Firefly - Master Generative AI Art Content Creation",
-   "url": "https://www.discudemy.com/graphic-design/master-generative-ai-with-adobe-firefly-genai",
-   "published": "2026-12-13T15:31+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "865507be6e8397d3",
    "source": "新聞",
    "category": "優惠",
@@ -2869,66 +2665,6 @@
    "published": "2026-12-04T23:00+08:00",
    "expires": null,
    "extra": "民視新聞網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "9d885adc7a5a8112",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五12/5優惠公布！AirPods、iPad Air、Apple Watch全降價",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51WjkxdVVxWlA5RzJ6RWpXb19nVEJENmNOVnd3TFlLSFoybU9PUkNpSWF1a1RJQ0xmaldKYVlKSUp2U2RVWllIRUxENHBBZUFPNWfSAVJBVV95cUxOdVo5MXVVcVpQOUcyekVqV29fZ1RCRDZjTlZ3d0xZS0haMm1PT1JDaUlhdWtUSUNMZmpXSmFZSklKdlNkVVpZSEVMRDRwQWVBTzVn?oc=5",
-   "published": "2026-12-04T17:54+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "5d6f9e56ec1dc1b1",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "陶瓷版小米手環10跳水價999元 氟橡膠錶帶親膚抗汙、高階版本甜甜價 #特價 (254604)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqTkMyOW5DUGNzeTNBRVFiYWZfMFo5UFhRQ3UwdEtCcVBlU01lVDFuU3NTamU2eDliekpRVnByTHNtV1ZNMnVNZHJMSjN3dw?oc=5",
-   "published": "2026-12-04T17:45+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "7f05dfb6563233e5",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五壓軸優惠！蘋果3款商品同步下殺 13吋iPad Air省3600元",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BUUtWS05YeXl0Zmg1M3ZrLWFBMFlOQ245VTRQN1dsVk1vbHpyLTZXQWJuZ1AzaW5vc3BEV0o4VEtYb0lpMFNzTEx5SzVaR3p3cGwtbkI3VGVoMWdndjdIckFLWXc3SGRtb3R0eEZR?oc=5",
-   "published": "2026-12-04T17:31+08:00",
-   "expires": null,
-   "extra": "中時新聞網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "4aa13dbb1ee128a1",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "快訊／好市多黑五倒數2天優惠　iPad省3600元、Airpods入列",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50SEJpUjNWLXhsY05jX2NoWTdBM0Q3VGJnRU9DbFdOVDQyV09Sdm5ZOGk0TnEwYVotN2ZleF9oQ19yN3hHb3RtZFlPMNIBS0FVX3lxTE50SEJpUjNWLXhsY05jX2NoWTdBM0Q3VGJnRU9DbFdOVDQyV09Sdm5ZOGk0TnEwYVotN2ZleF9oQ19yN3hHb3RtZFlPMA?oc=5",
-   "published": "2026-12-04T16:20+08:00",
-   "expires": null,
-   "extra": "ETtoday新聞雲",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "be50873f34b36366",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "交換禮物商機提前開跑！站上「聖誕禮物」搜尋量週增近一倍 PChome 24h購物揭「三大預算熱門送禮指南」集結居家微醺、潮流3C到純金好禮 聯名卡最高享34％回饋 「PChome 超速配」連續10天199免運應援",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalpOZmlyZG93ZGtxVWlkS0NvTGdseHpRLXZRVWRTRk1PTkJFbkZ6cEt5MEE0SVJnN09HWk5GWGRtLVJuMmRtNUM1aENBR2JRWU1xQ3hXZTZRcGI3TzZEUHRzeHBDVFVCMlZjQjV1OWV1R2tNX3prSTZtd25DWkFubFI3dFl6WGZWRVE?oc=5",
-   "published": "2026-12-04T15:43+08:00",
-   "expires": null,
-   "extra": "PChome Online 新聞",
    "src": "新聞：3C"
   }
  ]
