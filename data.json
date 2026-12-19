@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:57+08:00",
+ "updated": "2026-12-20T03:05+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 24
+   "count": 23
   },
   "PTT 省錢板": {
    "ok": true,
@@ -27,6 +27,54 @@
   }
  },
  "items": [
+  {
+   "id": "06a7ad5bebdc389a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agentic AI Playbook: Complete Guide for Tech Leaders",
+   "url": "https://www.discudemy.com/development-tools/agentic-ai-playbook-for-tech-leaders",
+   "published": "2026-12-20T03:05+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "29d789fa9ee07053",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Driven Infrastructure as Code (IaC) and Cloud Automation",
+   "url": "https://www.discudemy.com/development-tools/ai-driven-infrastructure-as-code-iac-and-cloud-automation",
+   "published": "2026-12-20T03:05+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5a0d9c7433e8a8d8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "[New] Ultimate Docker Bootcamp for ML, GenAI and Agentic AI",
+   "url": "https://www.discudemy.com/machine-learning/mastering-aiml-with-docker",
+   "published": "2026-12-20T03:05+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a1801c9d838adef3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI/ML Foundations for Absolute Beginners (AgenticAI + MLOps)",
+   "url": "https://www.discudemy.com/machine-learning/aiml-foundations-for-absolute-beginners-agenticai-mlops",
+   "published": "2026-12-20T03:05+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "978dda7bb32d6e2e",
    "source": "Udemy",
@@ -1609,150 +1657,6 @@
    "published": "2026-12-15T11:01+08:00",
    "expires": null,
    "extra": "經濟日報",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "04aa5f47eff37319",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Project Lifecycle: Practical Implementation Guide",
-   "url": "https://www.discudemy.com/business/ai-project-lifecycle-practical-implementation-guide",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "20cc9786cb5b2be5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Shadow AI Governance: Practical Implementation Guide",
-   "url": "https://www.discudemy.com/business/shadow-ai-governance-practical-implementation-guide",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "177b6c575447c4c5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Conflict Resolution in Cross-Functional AI Projects",
-   "url": "https://www.discudemy.com/business/conflict-resolution-in-cross-functional-ai-projects",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "633a7a0e1ae1d3ed",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Governance for Product, Legal & Technology Leaders",
-   "url": "https://www.discudemy.com/business/ai-governance-for-product-legal-technology-leaders",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "aeeacaabf1824ff2",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Readiness & Data Literacy: The Future of Work",
-   "url": "https://www.discudemy.com/business/ai-readiness-data-literacy-the-future-of-work",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "fb5a93c06be03f99",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Literacy and EU AI Act Compliance",
-   "url": "https://www.discudemy.com/business/ai-literacy-and-eu-ai-act-compliance",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "40a2f9db59e0631d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI -Ethics, Governance & Other Considerations for Businesses",
-   "url": "https://www.discudemy.com/business/ai-ethics-governance-other-considerations-for-businesses",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8cb1955e7d2ff0bf",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Mastering Adobe Illustrator Projects: Build Your Portfolio",
-   "url": "https://www.discudemy.com/graphic-design/mastering-adobe-illustrator-projects-build-your-portfolio",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2ab229683fef2612",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Business: Generative AI, Prompting and Agents [EN]",
-   "url": "https://www.discudemy.com/business/chatgpt-for-all",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "913100a51e648d35",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Chief Transformation Officer Course: AI, Change, 200+ Tools",
-   "url": "https://www.discudemy.com/business/ru-vxara",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f9e5d5234d3a3063",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Poetry Course: Write Beautiful Poems With ChatGPT",
-   "url": "https://www.discudemy.com/personal-development/ai-poetry-course-write-beautiful-poems-with-chatgpt",
-   "published": "2026-12-15T03:00+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4a22a73cba7ee935",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "加拿大推免費AI素養培訓 助民眾應對深偽技術挑戰 | 民視新聞網",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqVHFKUVBNcHBRclVwQmh5NEVhNVhtbDJoaGVnNUJuTkJmMm5RZy1KYnN0Tm5tTTk1TzBSd1RldnhJSDJFeksza3hTcW1memV0SjByMlJTZm84dGJGUG41ZVZVeEFjNTJmSmJOWDhHVkFZUVpBbmJrQTJhdDd0dw?oc=5",
-   "published": "2026-12-15T01:47+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
    "src": "中文課程/講座"
   },
   {
