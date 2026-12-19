@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T08:26+08:00",
+ "updated": "2026-12-19T17:06+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 17
+   "count": 15
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 25
+   "count": 24
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "新聞：3C": {
    "ok": true,
-   "count": 8
+   "count": 6
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,30 @@
   }
  },
  "items": [
+  {
+   "id": "2d00dab7631723c5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Hands-On ChatGPT AI: Build AI Powered Tools and Workflows",
+   "url": "https://www.discudemy.com/machine-learning/hands-on-chatgpt-ai-build-ai-powered-tools-and-workflows",
+   "published": "2026-12-19T17:06+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "847aae0b3ee277a3",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "騰訊夥僱員再培訓局推「AI技能提升計劃」 免費助全港打工仔轉型",
+   "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQVG9wU0JBc2lhTW1JemMtWElGSXRGZk1NbE55QjY0OFpHbWtMUFNIQXk3ZGFMYmRWal82VFBBWW91VF9CcXB3UDQyRkY5WURPQTJiNEtaZTV6MWs4NHV1Y3U4Zl92NFdRNnE0UlNUNjZqcDEtdFhvZzRiVjU2QWp0VkFkOVN0bnZFTG5wMkxsRDdINDFUa0drcUdEUWw3Mmhsa0tpZW80TExqOERlQXp1VC1IZGcwMEVRQVV6UUlUcWRtYzd1TDB4eFF4bTNHd3RKaWJNUjlJd1NNaVlhcjdOdm1RWmVZa0JRaVBUU0t1bGc5WXlZNF9xQloxMmVudTdMdFhseWVZYjNheTN5ZWlHVUpJWnk3dV9BdWl4akdpV3phc3BXZy1Od1laM3hmSXd6Qk5HMVhzc1h2RHRoR1hjRjlWWHdBZzhOYmU0U3p2bEtOb2xQcVh6c2RBZlZqM1VZYXVGRFJ4Y0swRHFkSFMzTHJDSkpleFl6c2F4XzFoWmYzSFVLVEp0cmtxN0tjdTVzWFBrUHBCMWx5Sm1USHQ0bTZMWU42QmtDcFB2czQ2ZEtRRHc?oc=5",
+   "published": "2026-12-19T13:25+08:00",
+   "expires": null,
+   "extra": "香港01",
+   "src": "中文課程/講座"
+  },
   {
    "id": "421a4c90acb38057",
    "source": "Udemy",
@@ -214,6 +238,18 @@
    "tag": "3C",
    "title": "好市多3C大砍價 優惠截止日就這幾天",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bjdNYTlrZnlNa3hkYkRYSlZZdDV5ejh4bEpOZ0d3NE1YZThaRFdCTlltMHJzYlBFQmlsdmc3ZlRJdUhJYnpCSUNueEx5T3huNmZSa2pnaFVOdnZDa3lCV0NuRy05cGRpQ1NWaTdUNnJlR3B6OWV5X1B6OXpWd9IBZ0FVX3lxTE5Ec3NKNjZrM3FBUWlOcm8yRnNQUnBQVWJSbWZqM1pEVEZDWV9La0VmOGs0bjlCWWNsMTlia3pRUVg0N0ZtdmoxREZsZzRKUGJEa3dCZmFteFlNNV9naHZUc0JuMlFTQmM?oc=5",
+   "published": "2026-12-18T16:07+08:00",
+   "expires": null,
+   "extra": "世界新聞網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "22adedea7b3ba1cd",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多3C大砍價 優惠截止日就這幾天",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQT2dSbkptd09wNS1sVWtOUWttU3BMSkhoQ0ljTVpJVzNVVDRqeFlmd3diczZmLVA4eEFjVHhKRDJWUkpPR3RhUkJYaDJ4RlFHUC1BUmZlVDdnUWw0WFBZLUJ30gFnQVVfeXFMUGpaU2I2V1JNLWpCUkNvWVFWWmxLWXRKTlZVVl9fT0lkVGh0aG1hUFNWT1VVSkNaYVFCaU9rSzVrZnEzbW41NUVrS0c5TVJyRGxSX1hDdUxveDhMZHM0dEh5VWVYT0Uycw?oc=5",
    "published": "2026-12-18T16:07+08:00",
    "expires": null,
    "extra": "世界新聞網",
@@ -812,9 +848,9 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費讀中大AI課程｜60歲可報讀！3堂學AI數據健康管理 12.21報名（附報名連結）",
+   "title": "長者免費讀中大AI課程｜60歲可報讀！3堂學AI數據健康管理 12.21報名（附報名連結） - 東張+",
    "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNZzlRaEVvRWVGMDNrckgzdm1Ga1ctZEYxOWFZTEFfNHQ1akFiSVhzVjRuRHdFa3ItT1VqT3lhTXplMGdtZ0VqVUJIMGdpM3JiMHdZazUwRjFZRnlFNTVDQVg2N3k3RTRyd0RCNC1LSmFZdE1XX2RuQS1JN3l2a1hrMG5pSHB0S21qb0lwWmdGaFlqVURmZHNUVzdTbkFpVnNxSm8ycEdPb2JVOUN0NzhDUmdEZy1lcElhekVYRnoxYWJJSU4wYkozX1ZfelBkSlN1RHNmWTI3SzBaNmJjZUpYUVQxSkR3bUxwbV83cGZUYVh5WERPem5OZTVnWUpvRkNkYVpxYzZTa0I3X00yNmVYUmR6d01Pb2d4WTg4cExuUW5qM05Wcl9RcFNZemhJSTVoWHg1ZDBrU2JvUUxqNFJ6LVUteGpaTEFuUmcyU3c4eV9GdXpNUFRCY2NQbXJ5NnJjVmxKd2pKRTNmbV9CQ0ZMY0ZoczF5X19xSktRVUdfMG5YbmZYZjlaeEVZOHNSNXM4VzVXQ3VxaDNURXV2MExZaWRDNDQ2WXRNOXgybGc1Y3dIUURKNFl0UFBkSFdhMzNGQkJkTFNaRlFaNGREdzJSMlkycllnMzJTdWF0cVpVVUliZ08xQUpUVnc5UnM4clp5TlNOUlA2U3ZudVNK?oc=5",
-   "published": "2026-12-16T16:01+08:00",
+   "published": "2026-12-16T16:51+08:00",
    "expires": null,
    "extra": "myTV SUPER",
    "src": "中文課程/講座"
@@ -1756,54 +1792,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "02bbd1b4397dcb6d",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI免費課程點揀？比較入門Prompt數據分析3條自學路線",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVklIeGw2VGFUMWltMkY1aHVUaEdUOFowUl9OQnluS3pfbnFITmVnRUdzdVV1TU54QVhKY3VsUEpQTC11d3A0T1dLOVhwU3N2Q0pkbjVmS2x3eTg2YkQ5ai1wRFl1cWJOenJ6TEQxR0xwY2NGUTdjNTJsU0tuTTRBdGtNS2tjTUxCNWRlRzhnQnpUak00X0E3RDU2RDR1RHR0LXByYTlnWXY0VkZtSEJUdTlpUXFqRHRTZ2c?oc=5",
-   "published": "2026-12-14T11:16+08:00",
-   "expires": null,
-   "extra": "新假期",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "3a7491989f4704ca",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Neural Signal Processing & Applied AI",
-   "url": "https://www.discudemy.com/machine-learning/neural-signal-processing-applied-ai",
-   "published": "2026-12-14T08:50+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c4860b35b4bb48ea",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Passive Income Playbook: AI Tools, Automation & More",
-   "url": "https://www.discudemy.com/business/passive-income-playbook-ai-tools-automation-more",
-   "published": "2026-12-14T08:50+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "06994d777ab1dd59",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Coding the Brain: AI & Machine Learning for BCIs",
-   "url": "https://www.discudemy.com/machine-learning/coding-the-brain-ai-machine-learning-for-bcis",
-   "published": "2026-12-14T08:50+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "865507be6e8397d3",
    "source": "新聞",
    "category": "優惠",
@@ -2629,90 +2617,6 @@
    "published": "2026-12-05T22:22+08:00",
    "expires": null,
    "extra": "PChome Online 新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "03031b8f46e6ba60",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "2026 好市多黑五 12/6 最後一天優惠！iPad、PS5、電視折扣與白米蝦仁清單",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RMUVSOTduYUszcV9TUDFueVNjS1lNOF81Y0I1Z0VwYmdCSC16Sk1wRlA3eTk2MFljeDFhOTlNSk1VMUtDTGg1aVNSVW4?oc=5",
-   "published": "2026-12-05T16:30+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "63634f69f3f4950c",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "全國電子「雙12歲末鉅獻」開跑！指定大家電6折起 滿額加1元送AI眼鏡",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3c2t0dTVvcHo5cFhmanZaQjFBTTM4Y1ZfWm9JdGdxcF81RjRkbnNTSUU2REY1WkVUanNmd0oyeFZMS01uTXZkNEVZbl9wdGdMT09TOTVYVncwdnJuUVE1ZkVseFFBXzJUXzFzN0RMNG44RjVLbmlkdlg2MXJ4dw?oc=5",
-   "published": "2026-12-05T16:07+08:00",
-   "expires": null,
-   "extra": "udnSTYLE",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "b5b1327abd5e7d89",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "全國電子「雙12歲末鉅獻」開跑！指定大家電6折起 滿額加1元送AI眼鏡",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1femJtcWgtcjZIZVdfWW9GcTNxM1FqcTc0MldfNDZhRnFFcUJiNW5lYmhWWEJyTUxrX3c3UXg5b2dDQXQxY3ZzUkNEMkU2LVVSem9vNTlwQWgydjA?oc=5",
-   "published": "2026-12-05T16:07+08:00",
-   "expires": null,
-   "extra": "udnSTYLE",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "645dcb5f144012ad",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五壓軸來了！蘋果3大夯品齊降價 黃金戒指直接砍3700元",
-   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOaDYyNHVNSWR2c2RwdDZ3TEJTdHZoYVBtV0hUSDFHZmxRTmlVbjlJbS02c0s2OVlKY0kyU1F6c1ZFenltdVpkX0JyMEptWVhQWjREcHdIRVY2RXE3N0NlVkdNY25sU2xHaWVJTmlrcG40djNmMG1zcE1YTGxsLTVoUjMtdHZsY3JPNWhaVGh5VWp1WUxpQjJTVXhqRjI5bU01dHJkNU5ScGRQdHdqb3U1ZnMxeW1uNHlWNUxrNTFOQ05fQUtGTTlsN1JCOVBXNk8xZk5UWFVsMS1zSWZsb1Bza1pfUEdBZHlrX3ZYR2cwa2xVSi1KdFd0Wm5RcG92RTVfaTRNazF3cWdEQzhIQVhEVGc5OHNYczh3WW9JbU4xeXIyYzRJQUhRcnRsci0wbF9DN0hNUUxVVzlxLVJRRVJsRk94a2hKdEo2Y3dKM2tELTFLQ2VxcjRLSGRISWFTaXE4NmJIX3pWLXdaV1o5OGlMbk9WWG9VWmR1NzZ0UXRiR2pQUFByZExEeQ?oc=5",
-   "published": "2026-12-05T11:07+08:00",
-   "expires": null,
-   "extra": "Yahoo新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "d930b161ed692a13",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五壓軸來了！蘋果3大夯品齊降價　黃金戒指直接砍3700元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44OFRnRFVGaDhWeFJmY0x1b2VJckl2NFM4cVUxS1ZuWWxjOFRwWEl5YUdIR1I0eGZxbjk5a0ktbHZvRWtxM2ZicW54MWTSAUxBVV95cUxOODhUZ0RVRmg4VnhSZmNMdW9lSXJJdjRTOHFVMUtWbllsYzhUcFhJeWFHSEdSNHhmcW45OWtJLWx2b0VrcTNmYnFueDFk?oc=5",
-   "published": "2026-12-05T10:54+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "4e642e60c239b1f7",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "全國電子雙12歲末鉅獻12月5日開跑！指定大家電6折起 滿額加1元送AI眼鏡",
-   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxONkh4V2ZRV2NpUTN5LWdmOUJnSDc0azVtMkpEYUVabUROSHlDUzJpT2xpU0lTVmZaVUh4cnlrTVNXdFZnZU9tV1RBREl1SHFrTWZUMWNsUWFYVzQybVVwM2FEN0lqdnFuSV82amJLOXpKMmJCQkY5NmVIYTI2OEIwSVhqZ1VENGxXY1JXYmJXN3VEcFJoZjVQUng2ZTg2OU1BN2hSb3MxRkRTcUhQVnRTLTFuZHFWSEdyc0lHNlgxX05UNVBoYnlhVjdnR3hVZ0VnaVdaNFFvR0M4VzdYNm5TVlBKTlVjb05rS1FCMFloajFObnA5STNRaGJ4YzlwS1ZOSEZfODRMMEVNZnBpSW5Fc1dSMHpLUkdPbk9TUFktWDQtMkhKN01yVFhwUXZGZnd2NmEtQXFLSDJmZGdHRW9iUXUyZFZZS20zTXlDWlY2TmVIaHZZQ0FOcnlB?oc=5",
-   "published": "2026-12-05T10:07+08:00",
-   "expires": null,
-   "extra": "LIFE 生活網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "71afb0162d98631f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "索尼旗艦電競耳機突降價 110 美元 黑白橘三色全特價",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYjZIWS1NWmxWeHAtUi10RUNpeVl2Tnl6dFNjaEx5YlFWYUxhSXZqcnV4TU9aYUdIY2FvUFppN2tyaF9vdDBLdC1lZEFjNjFTeWs3RWRhVGw0ajV0MFoxYU1Ydl9nRnA0UC1MM3JzaDJaV2R4ZkI4Y21pSi1veU9kb3RmT0JYazlGMkxHMDBVOExKazlFMW1KWWZZc3cwemNoWlhqZm91aGtBUGdoMFpTWHlyMUhCMG03dUVrY1BJRjROMTF1RFdlMWM0VXJpekNabUEtc1JUd3JNMHZxOEl3SmlRYUlHamZCN3VycHY4UlIzZUNPN05KYmdUNDVxSHdFV3FpTWlBcW5BSnBUNzFkaXRaWlF6TF84Q0hxeXdYd2tGbS12OGs2Y25MTGFUSE8xa0ZFbzdmMXRxNlU1Zngtbms4cWN5d0t4dGoxMU1vTkJ6R1pKWExSdGtoT2tDZkZiX01zcGJUR01kd3J6?oc=5",
-   "published": "2026-12-05T09:40+08:00",
-   "expires": null,
-   "extra": "商傳媒",
    "src": "新聞：3C"
   }
  ]
