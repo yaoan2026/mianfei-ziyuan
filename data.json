@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T03:05+08:00",
+ "updated": "2026-12-20T07:51+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 14
+   "count": 12
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 23
+   "count": 24
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 6
+   "count": 7
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "2d63df52b86007e9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MULTIMEDIA: COMPLETE GENERATIVE AI COURSE for Video & Images",
+   "url": "https://www.discudemy.com/business/best-generative-ai",
+   "published": "2026-12-20T07:51+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "06a7ad5bebdc389a",
    "source": "Udemy",
@@ -98,6 +110,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "d2192ecf60554c2e",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "宏碁推出18.5吋可攜式螢幕新品！PM191Q E上市優惠直接半價開賣| 手機王",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16T2cxcXp5QXY0U2g3amdfR0VWTWs2T3p1MHZfLXBpUV9sbVlJOGVNQk0wazR2eTZEMkxLUVhSYmU3dlJoNXhUblB3QW9iU2tEZVE4Z2Jn?oc=5",
+   "published": "2026-12-19T14:37+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "新聞：3C"
   },
   {
    "id": "847aae0b3ee277a3",
