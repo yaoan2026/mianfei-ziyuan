@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T17:06+08:00",
+ "updated": "2026-12-19T22:57+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 15
+   "count": 14
   },
   "中文課程/講座": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "978dda7bb32d6e2e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The Complete Beginner’s Guide to Prompt Engineering (2026)",
+   "url": "https://www.discudemy.com/business/the-complete-beginners-guide-to-prompt-engineering-2026",
+   "published": "2026-12-19T22:57+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "2d00dab7631723c5",
    "source": "Udemy",
@@ -265,6 +277,18 @@
    "published": "2026-12-18T15:58+08:00",
    "expires": null,
    "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e204443cbfee5b55",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "好市多3C大砍價 優惠截止日就這幾天",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44bHlxNVBVdDU0V1JTaW1kT3NQNTNEajNBZ2Q3aWlSby1ZelJtRk1ObDZ3bEFkaDZxek9WRU5YZW5XcjFocE5TazAwenozSGFOV2J2eDR0aHl0Vk9DUUVFLXdB0gFnQVVfeXFMTkRzc0o2NmszcUFRaU5ybzJGc1BScFBVYlJtZmozWkRURkNZX0trRWY4azRuOUJZY2wxOWJrelFRWDQ3Rm12ajFERmxnNEpQYkRrd0JmYW14WU01X2dodlRzQm4yUVNCYw?oc=5",
+   "published": "2026-12-18T14:13+08:00",
+   "expires": null,
+   "extra": "世界新聞網",
    "src": "新聞：3C"
   },
   {
@@ -2593,30 +2617,6 @@
    "published": "2026-12-06T12:40+08:00",
    "expires": null,
    "extra": "中華新聞雲／中華日報",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "278e481b18f91395",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "全國電子「雙12歲末鉅獻」12/5限時開跑 全館折後再加贈、滿額加1元送AI眼鏡",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rSnhUUkxwRW9KWFBBdE5qaEdVQ1YycDBkcWhWRkg3OTY0QW43a3ZSNFNLZGVoOW9hcTB1Ym8tazhSODgzQUdPLTVDbWJOTFE?oc=5",
-   "published": "2026-12-05T22:22+08:00",
-   "expires": null,
-   "extra": "www.winnews.com.tw",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "3dbf3c0d74a1b301",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "全國電子「雙12歲末鉅獻」12/5限時開跑 全館折後再加贈、滿額加1元送AI眼鏡",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3NpU2Z6ck1yOHBoWGtEZnByNlZXeTZnSFFuS081VW5xaktXUnFveDRqMExrTlBZMHJnb2kxVjBRR3kyMEpWYUpMZWh3WDJFdTY5elhHV0E4YmZkVk9oRVprRXVyMnZjNU1Cazk5MlFTSVl5cE1yd19xLU1LZGVwaDdSc0MyaG4xZlZJ?oc=5",
-   "published": "2026-12-05T22:22+08:00",
-   "expires": null,
-   "extra": "PChome Online 新聞",
    "src": "新聞：3C"
   }
  ]
