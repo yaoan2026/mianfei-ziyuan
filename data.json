@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T07:51+08:00",
+ "updated": "2026-12-20T12:53+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 12
+   "count": 10
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "PTT 禮券板": {
    "ok": true,
@@ -86,6 +86,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "8b5dbf99f79c3224",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "討論牆 | 雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjYllsbW9oN3NpT2xPeWstb2ZUQm1sM21VOEc5NE14cFI1RGJkMkxWcl95UjJIYkJqN3I4QjJjYWI1NEtQZmN1ZXB5VjVTLUpISmRaaVVUR0wyOXQyNUVvUjRyUVk?oc=5",
+   "published": "2026-12-19T23:58+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "新聞：3C"
   },
   {
    "id": "978dda7bb32d6e2e",
@@ -944,9 +956,9 @@
    "source": "中文課程/講座",
    "category": "課程",
    "tag": "AI",
-   "title": "長者免費讀中大AI課程｜60歲可報讀！3堂學AI數據健康管理 12.21報名（附報名連結） - 東張+",
+   "title": "長者免費讀中大AI課程｜60歲可報讀！3堂學AI數據健康管理 12.21報名（附報名連結）",
    "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNZzlRaEVvRWVGMDNrckgzdm1Ga1ctZEYxOWFZTEFfNHQ1akFiSVhzVjRuRHdFa3ItT1VqT3lhTXplMGdtZ0VqVUJIMGdpM3JiMHdZazUwRjFZRnlFNTVDQVg2N3k3RTRyd0RCNC1LSmFZdE1XX2RuQS1JN3l2a1hrMG5pSHB0S21qb0lwWmdGaFlqVURmZHNUVzdTbkFpVnNxSm8ycEdPb2JVOUN0NzhDUmdEZy1lcElhekVYRnoxYWJJSU4wYkozX1ZfelBkSlN1RHNmWTI3SzBaNmJjZUpYUVQxSkR3bUxwbV83cGZUYVh5WERPem5OZTVnWUpvRkNkYVpxYzZTa0I3X00yNmVYUmR6d01Pb2d4WTg4cExuUW5qM05Wcl9RcFNZemhJSTVoWHg1ZDBrU2JvUUxqNFJ6LVUteGpaTEFuUmcyU3c4eV9GdXpNUFRCY2NQbXJ5NnJjVmxKd2pKRTNmbV9CQ0ZMY0ZoczF5X19xSktRVUdfMG5YbmZYZjlaeEVZOHNSNXM4VzVXQ3VxaDNURXV2MExZaWRDNDQ2WXRNOXgybGc1Y3dIUURKNFl0UFBkSFdhMzNGQkJkTFNaRlFaNGREdzJSMlkycllnMzJTdWF0cVpVVUliZ08xQUpUVnc5UnM4clp5TlNOUlA2U3ZudVNK?oc=5",
-   "published": "2026-12-16T16:51+08:00",
+   "published": "2026-12-16T16:01+08:00",
    "expires": null,
    "extra": "myTV SUPER",
    "src": "中文課程/講座"
@@ -1612,42 +1624,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "ae664a8f1bacf4f3",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "加拿大推出人工智慧教育免費課程助民眾認識AI及其運用| 世界萬象| 全球",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XeVUydEFYTy1XV0pzSGdrcXhTOVNxVjZfUXhyckpuRGxwQzhibkhwUXJuNGpyMEtFbWxLdmxEMzRZTWZ1QXdIVjY0Rk9aNUg2U3hja0ZHMXhWTUpzSl9hX0l2dWxNZE9vU1FwS3RoZ1VKdGhleTdmU0ZBOVA?oc=5",
-   "published": "2026-12-15T11:09+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "4ec8d65c56126521",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "加拿大推出人工智慧教育免費課程助民眾認識AI及其運用| 世界萬象| 全球",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NVFMNjRDQVJ0OEphTWV5ODlrYm45cmh3MWpZcVRKZ1hRSXJOOTByek5WUTQ2VzNVQ0k0YkxFdUVKWmdUQ3NjSDdQc1duWUQx?oc=5",
-   "published": "2026-12-15T11:09+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "f6ed430fae202082",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "加拿大推出人工智慧教育免費課程 助民眾認識AI及其運用",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBMlNFUTNKbExmQmpzaW5sQnpnSzJJdUpkZ0FCdXFfZE9VZV9jdFVwc0tPdFZjN3JFNEFuMVBBdEtTc05ldEZqcm45UF8?oc=5",
-   "published": "2026-12-15T11:07+08:00",
-   "expires": null,
-   "extra": "聚財網",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "2c58f7905bbd9eb3",
    "source": "新聞",
    "category": "優惠",
@@ -1658,30 +1634,6 @@
    "expires": null,
    "extra": "LIFE 生活網",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "4354c5a707bf2ee2",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "加拿大推出人工智慧教育免費課程　助民眾認識AI及其運用",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YeHJoNEpDenlLUXBHWHhYVXQ5XzBza2I1aHFMNkItM0NOc2dXNjRYQlN4Y0txMUNyd1JuelA1VGhmcXZBbFB6RjdwQzFZYlhFTmdadjhlYUROZ9IBX0FVX3lxTE0xeUYyNnZENEg3YTFBcy11d0JwX1IydTdTdG84MGhwQUd6SHNMNWJabVYyaGoydUNUSnVoYlRCQVUtSUJ6WEFPRHNQVE1DSjI5UXZDWWVfNnhXOUdILTJZ?oc=5",
-   "published": "2026-12-15T11:01+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "72d635024dd40352",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "加拿大推出人工智慧教育免費課程　助民眾認識AI及其運用",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xeUYyNnZENEg3YTFBcy11d0JwX1IydTdTdG84MGhwQUd6SHNMNWJabVYyaGoydUNUSnVoYlRCQVUtSUJ6WEFPRHNQVE1DSjI5UXZDWWVfNnhXOUdILTJZ0gFfQVVfeXFMTTF5RjI2dkQ0SDdhMUFzLXV3QnBfUjJ1N1N0bzgwaHBBR3pIc0w1YlptVjJoajJ1Q1RKdWhiVEJBVS1JQnpYQU9Ec1BUTUNKMjlRdkNZZV82eFc5R0gtMlk?oc=5",
-   "published": "2026-12-15T11:01+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "中文課程/講座"
   },
   {
    "id": "847d4666ff07f922",
@@ -2534,18 +2486,6 @@
    "expires": null,
    "extra": "風傳媒",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "a96e59e598185f6a",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "全國電子「雙12歲末鉅獻」限時開跑 搶搭政府節能補助最後一波",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSUtpb1JWWVItWUJIUUpBV0VhWWRIeHJfOFFLQ1Fsd1praW83Uk5vcVJVRXRnRjlNdTlWcW4xa181Y0xOWVhOaFB0eTFoNWxvWXc?oc=5",
-   "published": "2026-12-06T12:40+08:00",
-   "expires": null,
-   "extra": "中華新聞雲／中華日報",
-   "src": "新聞：3C"
   }
  ]
 }
