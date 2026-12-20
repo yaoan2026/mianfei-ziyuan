@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T12:53+08:00",
+ "updated": "2026-12-20T20:04+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 10
+   "count": 13
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 24
+   "count": 23
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 6
+   "count": 3
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,90 @@
   }
  },
  "items": [
+  {
+   "id": "b47dd26878123e93",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Hands-On Python Machine Learning with Real World Projects",
+   "url": "https://www.discudemy.com/machine-learning/hands-on-python-machine-learning-with-real-world-projects",
+   "published": "2026-12-20T20:04+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "fe00db15b34721b3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Video Editing with AI ChatGPT for Content Creators",
+   "url": "https://www.discudemy.com/machine-learning/mastering-video-editing-with-ai-chatgpt-for-content-creators",
+   "published": "2026-12-20T20:04+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "de3c0eea2f8d9431",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Perplexity AI: Transform Your Research and Writing Workflow",
+   "url": "https://www.discudemy.com/development-tools/perplexity-ai-transform-your-research-and-writing-workflow",
+   "published": "2026-12-20T20:04+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a2d93174581119e2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Professional PowerPoint AI Course: From Basic To Advanced",
+   "url": "https://www.discudemy.com/office-productivity/professional-powerpoint-ai-course-from-basic-to-advanced",
+   "published": "2026-12-20T20:04+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "55520f5a46acf6c6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MS Office with AI - Word Excel PowerPoint ChatGpt Gemini",
+   "url": "https://www.discudemy.com/office-productivity/ms-office-with-ai-word-excel-powerpoint-chatgpt-gemini",
+   "published": "2026-12-20T20:04+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9d5bf9b9635d2f48",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "歲末優惠！來這裡手機舊換新折5萬元 抽36萬元北歐極光之旅",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOa3JFRHpGVnJFWXhtZHBQOExtRVZ3Si1UVV9KT3RZLTI2eHlaZXdsZ3dneHlWYzBMOGFrdzREenVSVE41dERISkZ3dGdHVDZXSDJONG52ZlYyNE55eklyMXcxSlBaSkdOVnAtSndQQlNQSHRZNU5IRncxemkwTmd3bjJ5SU9PcjZZaDNabW9rZUUyZWI3c0gtSG9ZNEtCc3hsdDhyUnYzbzdNRThZeUJrcjZ6WHhNRnU1QVRYOEp5NnBtNmg3djlUT3JGMS1DR1J3X2RBNGxKejY1Ym1zTXJCN1F2ZWtSN1hPaVRMZ2dYR2ctX1pPeW5jcTdua2g5WXhmMWdCWEhiYWdDLWZwUndVd2xKRWFmUGRvckhLN1hXYTJVQk0xamY0QkhFWV9faXdLU09hN0w0TEtfay1ycEVoSnpPRGJxMEpaN2hfVl92aklfcVVnZmEzc3NveEYzOHotSm5DckhXaFNsTWVpWUhKLTY5Wlh0UjdTcVE?oc=5",
+   "published": "2026-12-20T15:17+08:00",
+   "expires": null,
+   "extra": "Yahoo新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "aa7d306b0ad055e9",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "歲末優惠！來這裡手機舊換新折5萬元　抽36萬元北歐極光之旅",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Sbnc4eUhHQlFDZHdxVjNWOUVzTVF6aDZ1UTNVQUZJSGJpdGlTMmU4b25LN3hNam1UVTdwR3lYSnA4R2hDUzctWNIBTEFVX3lxTE9Xc0EtQ3h3U09RdVhlRmFKTlItX0FXVjgyQlJtMkRqcmEyLXBVR3gxOThUUndqamFIMzhtUDBRdTJmRHZfaHRnbWxlZEM?oc=5",
+   "published": "2026-12-20T15:04+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
   {
    "id": "2d63df52b86007e9",
    "source": "Udemy",
@@ -2474,18 +2558,6 @@
    "expires": null,
    "extra": "品傳媒",
    "src": "新聞：3C"
-  },
-  {
-   "id": "e05f9c8a8f85ca3a",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026雙12比較》蝦皮、momo、PChome優惠怎麼選？12折券12/7開放、神券滿8,000折1,212 | 江勳紘 | 風生活",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fVm5RTmZvdXFJc1ZmcGp4d1kxQmFJY2RvNm15RFdWRWhWQVE0TXJSR053aldKcGhYaEVhZHhQQllLOHFHbnhHN1NEQlBRMjJs?oc=5",
-   "published": "2026-12-06T17:41+08:00",
-   "expires": null,
-   "extra": "風傳媒",
-   "src": "新聞：蝦皮"
   }
  ]
 }
