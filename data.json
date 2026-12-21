@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-21T23:01+08:00",
+ "updated": "2026-12-22T06:35+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 38
+   "count": 33
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 19
+   "count": 20
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 12
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,90 @@
   }
  },
  "items": [
+  {
+   "id": "9015fe79a525659a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Microsoft Copilot Studio : Future of AI Agents [2026]",
+   "url": "https://www.discudemy.com/business/mastering-microsoft-copilot-studio-future-of-ai-agents",
+   "published": "2026-12-22T06:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1812874a2a92f787",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AB-100: Microsoft Agentic AI Business Solutions Architect",
+   "url": "https://www.discudemy.com/business/ab-100-microsoft-agentic-ai-business-solutions-architect-i",
+   "published": "2026-12-22T06:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-22T02:48+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "0b5a2fb5858cf11d",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "年末優惠買一送一，入手指尖量測血壓錶，ASUS華碩VivoWatch 6 Aero推薦。 #智慧健康錶(254959)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XQ2tYeFhfbkZwV2F3Q1Y5b2R6c3hWSXloY0hkOC1MaktYb0ZpNi11U0JxdUIwN0p0REhQRXlLU1ZxNjVYemk5U2MyWnhfQQ?oc=5",
+   "published": "2026-12-22T02:17+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9952771893b1db7c",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤年末優惠登場 冷氣冰箱汰舊換新最高省萬元",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ21nUkoyd3lIalVSUnlyQzcxNDNEUzlYWjVrZF9fZ0NreUxMQUdDY0dvbnpBREh1QzNNbUFLVGszVVpIYmc2NmRzLTdrS3U0VkVPakxSQUlnVW95ak9MOEp6cDBMSS1qeGJqbWhYNUhsMDdrcWxYRlBuLTN3TXpNcUxJRWhCbFU?oc=5",
+   "published": "2026-12-22T00:46+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "925d0a51aface96f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "美國百思買聖誕前折扣！AirPods Max 2 現省150美元，Shark 吸塵器直降300美元！",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rSEhfU0ozWi1ndWdxbUdtNnFaSXpLVlFaLTlNSmdDZGlKOC1fYURGZHJ2VC1ZaVYxVk5QNUVJZlFpektyN2wwTmJ4TGw?oc=5",
+   "published": "2026-12-22T00:24+08:00",
+   "expires": null,
+   "extra": "JUKSY 街星",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e5c9b2573b176374",
+   "source": "PTT Lifeismoney",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "[情報] LP3 紅蝦皮",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797865790.A.32D.html",
+   "published": "2026-12-21T23:09+08:00",
+   "expires": null,
+   "extra": "",
+   "src": "PTT 省錢板"
+  },
   {
    "id": "42b6c1a9f47a098b",
    "source": "Udemy",
@@ -424,6 +508,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "edf7097c565ecb99",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "升息、股市雙重夾擊 年底省錢大作戰 燦坤3C家電教您聰明換家電「歡樂聖誕禮物節」全館5折起",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mNXJUa2drTXRNdHdSLXdyc2FDc0tOSnJOeVV1OVV1NHVRdWZiS3Z5TEFlV1ZpMExQM0lJMHFmR0l4ZHJvNEE3bmxaQnVNRU9BOXc?oc=5",
+   "published": "2026-12-21T22:55+08:00",
+   "expires": null,
+   "extra": "蕃新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "4cf999f3ae238f7a",
    "source": "新聞",
    "category": "優惠",
@@ -434,6 +530,30 @@
    "expires": null,
    "extra": "樂聯網",
    "src": "新聞：3C"
+  },
+  {
+   "id": "a4e2f0cef06d4c98",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤3C家電「歡樂聖誕禮物節」全館5折起 搶節能補助最高省逾萬元",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5RmxGdGNtUFBORDRQNm1PZlFvX0JSdm4zVlJmTkFWSll0X2M0cTJub0VVc0ZiRHA1T3gyVExPOHdSb1c4V3BiRnB1aWFOcWxkaXc?oc=5",
+   "published": "2026-12-21T22:07+08:00",
+   "expires": null,
+   "extra": "Zeek玩家誌",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "f6d883e5a9ea3b75",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 事緣文匯報派記者 Aria 去維園工展會做現場報道。條片一出，大家唔係問工展會賣咩、$1福袋幾時搶，而係洗版問一句：呢個女仔，係咪 AI 生成？但當「真人」都要出動 hashtag 去證明，呢條片真正報道嘅，已經唔係工展會，而係我哋對「真」嘅信心，跌到一個咩位置。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #不是AI #是真人 #工展會 #ARIA #文匯  #文匯報 #盛事經濟 #大學畢業 #港股 #美股 #樓市",
+   "url": "https://news.google.com/rss/articles/CBMi5wZBVV95cUxQbzQ5YXI5UTVZUEl6YnVUUDhqSWlZVm42dnJ5VnM0c1dhWWpUMXNSZ1BFRXc1TlJxU1pYMmtCSGQxdkxNaUNsVTF6S0NKM1U0bWV5QnR3UWhfeUk0MWpUZ05OMVVMRmhEUXBTN2xwZnB4TVVnd0NsY2hiZGM1YnRhbnp1b3FZcEwtVGlfNU9TWFZoQWhiaWFoVlBmT3gyemg0N2JIN0g0ZEZFOHZacFJJSGROc3VCdXRWcXJhRXZ0a0daZnNpZWJvWWk1MVJINDh4UnlEc1JPaFhnTkRoQUJWTm1lYTZJTmp0WElPYWY1bVFvVi1uN0x3QWtDamZPSURsWDc4dVJFemtXY3dVcnd0TGhuX0RoZkl0M2wxTVB0M2E1OHR1NHFmUmoxOWJUSVdBSFg4aEdYZUJ1dnc1bGZMUWFfaEE0MG1XcFhyLThGQlVWUkdLUkZwdm8xbHlCbWFiVkN4eEltTmlTa2IxUFJaTVBPb2wtbU1lRU15aXdfeTBlNjhiT01DeUJHM1o2OVVvVVFiQ2lTZGxaRVpTakhrUl9JaGVYV1dCaVAzRlZDV3NXbk1pazZaZmhOSWg1eHdpeDRaaTA5TnZnc1pvU0xmbHFaT3VCZWZkTmpDcWVMZnluQURwejM2M2oxdkp5UjZsMjFLamtVVENhaE1WTTlhZ1Vnbm9zdFdqNjVzRjlhaEtYdEQ2WUFsekVkWjBQQ1l6dnNRMUxOR1dYdFR0amVuNjd4WjE5c3dYd0VrTkZwbjdad2ZJdTl1X2pNeFZtYURkYktWTU91VThtNVpYbnE2dXVQX1dSMlg5N0JyMzRubWRoc0FlVkJYMDJNYWdOb0hYNkFHQW5kOHQtZWtVMVdodWdHVHRQVzZrNE5LS0dNaGVhRG1VSnk4RUw3OVQySjJFNzg5ZkVucXBENGRBWnI4NWxjanpGWEl3aFVQMVVWUVlGOGlGekkxSjB5ZFZKNGRVdkVDSEdHQnZMengtMXdDNFRpQ3lhUlFQVkxDYnRkMnI4aEJPTUdhY090Q1pDd2V6RUJ5OGRLYW5lMjFoZnMzTnoyNFNJbkhMbUFVOEdjRzVKTUF6ekJCWGQ3OEQ4WW1DcHpXWWg5OGp2TlZGODJsLVA3RnhVa1VYLU44cERVWGZIT1NraFJF?oc=5",
+   "published": "2026-12-21T22:00+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
   },
   {
    "id": "c34a35cfbc7007aa",
@@ -556,18 +676,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-12-21T07:56+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：3C"
-  },
-  {
    "id": "1a2b5e0c11c1da49",
    "source": "Udemy",
    "category": "課程",
@@ -604,16 +712,16 @@
    "src": "PTT 省錢板"
   },
   {
-   "id": "bcb1f4b0353efb87",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-21T00:41+08:00",
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-20T21:36+08:00",
    "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
+   "extra": "三立新聞",
+   "src": "新聞：3C"
   },
   {
    "id": "bbec3ff6b0c9feb9",
@@ -706,7 +814,7 @@
    "tag": "3C",
    "title": "歲末優惠！來這裡手機舊換新折5萬元 抽36萬元北歐極光之旅",
    "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOa3JFRHpGVnJFWXhtZHBQOExtRVZ3Si1UVV9KT3RZLTI2eHlaZXdsZ3dneHlWYzBMOGFrdzREenVSVE41dERISkZ3dGdHVDZXSDJONG52ZlYyNE55eklyMXcxSlBaSkdOVnAtSndQQlNQSHRZNU5IRncxemkwTmd3bjJ5SU9PcjZZaDNabW9rZUUyZWI3c0gtSG9ZNEtCc3hsdDhyUnYzbzdNRThZeUJrcjZ6WHhNRnU1QVRYOEp5NnBtNmg3djlUT3JGMS1DR1J3X2RBNGxKejY1Ym1zTXJCN1F2ZWtSN1hPaVRMZ2dYR2ctX1pPeW5jcTdua2g5WXhmMWdCWEhiYWdDLWZwUndVd2xKRWFmUGRvckhLN1hXYTJVQk0xamY0QkhFWV9faXdLU09hN0w0TEtfay1ycEVoSnpPRGJxMEpaN2hfVl92aklfcVVnZmEzc3NveEYzOHotSm5DckhXaFNsTWVpWUhKLTY5Wlh0UjdTcVE?oc=5",
-   "published": "2026-12-20T15:17+08:00",
+   "published": "2026-12-20T15:09+08:00",
    "expires": null,
    "extra": "Yahoo新聞",
    "src": "新聞：3C"
@@ -1598,42 +1706,6 @@
    "expires": null,
    "extra": "www.5news.com.hk",
    "src": "新聞：3C"
-  },
-  {
-   "id": "deb0254ec95bdcdc",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Image, Video and Music Creation",
-   "url": "https://www.discudemy.com/development-tools/ai-for-image-video-and-music-creation",
-   "published": "2026-12-17T03:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "eb71e682a61eb91a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Websites Every Professional Must Know in 2025",
-   "url": "https://www.discudemy.com/machine-learning/ai-websites-every-professional-must-know-in-2025",
-   "published": "2026-12-17T03:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a3fa6c4733062311",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete 5 ResNet Deep Learning Project From Scratch",
-   "url": "https://www.discudemy.com/machine-learning/complete-5-resnet-deep-learning-project-from-scratch",
-   "published": "2026-12-17T03:25+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "ffa04e35ee2f961f",
