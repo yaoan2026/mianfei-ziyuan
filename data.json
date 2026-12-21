@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T13:28+08:00",
+ "updated": "2026-12-21T23:01+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 15
+   "count": 38
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 20
+   "count": 19
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 1
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
-   "count": 5
+   "count": 9
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,438 @@
   }
  },
  "items": [
+  {
+   "id": "42b6c1a9f47a098b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "7 Days 7 Machine Learning & Python Projects From Scratch",
+   "url": "https://www.discudemy.com/machine-learning/7-days-7-machine-learning-python-projects-from-scratch",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f69a93cb03161a3b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AB-100: Microsoft Certified: Agentic AI Business Solutions",
+   "url": "https://www.discudemy.com/business/ab-100-microsoft-certified-agentic-ai-business-solutions-h",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "54017bdd82e7b829",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Literacy for All Employees",
+   "url": "https://www.discudemy.com/business/ai-literacy-for-all-employees-v",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "76753c739b1722ec",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Cloud Infrastructure: Automating AWS with StationOps",
+   "url": "https://www.discudemy.com/aws/ai-for-cloud-infrastructure-automating-aws-with-stationops",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1837b4aaf6fe42be",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered Social Media Marketing: ChatGPT and 100 AI Tools",
+   "url": "https://www.discudemy.com/marketing/social-media-marketing-strategy-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3e41ecbbad2f4447",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI-Powered Admin: Microsoft Copilot for SysAdmins",
+   "url": "https://www.discudemy.com/business/ai-powered-admin-microsoft-copilot-for-sysadmins",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "660a284c3fee01ed",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Masteclass - ChatGPT Gemini Midjourney Stable Diffusion",
+   "url": "https://www.discudemy.com/machine-learning/ai-masteclass-chatgpt-gemini-midjourney-stable-diffusion",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3a7491989f4704ca",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Neural Signal Processing & Applied AI",
+   "url": "https://www.discudemy.com/machine-learning/neural-signal-processing-applied-ai",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2bd42d02372f4608",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Chief AI Officer (CAIO) Leading Enterprise AI Transformation",
+   "url": "https://www.discudemy.com/business/chief-ai-officer-caio-leading-enterprise-ai-transformation",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "00b2f65e7b79665a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Online Reputation Management for [Agencies & SMBs w/ AI]",
+   "url": "https://www.discudemy.com/business/ai-online-reputation-management-and-public-relatations-agency-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d7a98fe1bca74adf",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering AI Automation with MindStudio: Build AI Apps",
+   "url": "https://www.discudemy.com/machine-learning/ai-automation-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9a4d6131daffaabe",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Cold Calling Course 2024: Automate Phone Calls using AI",
+   "url": "https://www.discudemy.com/business/ai-cold-calling-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c695c798504c0cde",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Cold Emails, Lead Generation & Sales Masterclass 2024",
+   "url": "https://www.discudemy.com/business/ai-cold-emails-lead-generation-sales-masterclass-2024",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "49138eb63f314c79",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Chatbot Development Course: Build AI Chatbots without Coding",
+   "url": "https://www.discudemy.com/development-tools/chatbot-development-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "80ef814177d8e2cd",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Video Creation Course 2024: Generate Videos using AI",
+   "url": "https://www.discudemy.com/video-design/ai-videos-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a07712e657e89268",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Develop AI Apps, Automations & Chatbots [No-code  x ChatGPT]",
+   "url": "https://www.discudemy.com/development-tools/develop-ai-automations-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "710b2caee22e6168",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Shopify SEO 2024: Boost Store Traffic & Conversions using AI",
+   "url": "https://www.discudemy.com/business/shopify-seo-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "738d9462c8f29475",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Building a Personal Brand on Linkedin & X (Twitter) w/ AI",
+   "url": "https://www.discudemy.com/marketing/b2b-lead-generation",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ba7dfe8d6b31528d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Start a Profitable AI Automation Agency [AAA Blueprint]",
+   "url": "https://www.discudemy.com/business/ai-automation-agency",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a6fb1c29b80b6df5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Bloggers: SEO, Content Writing & Optimization",
+   "url": "https://www.discudemy.com/marketing/ai-blogging",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "854dfa289e77bd1a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Build, Train & Sell AI Chatbots [No-code x Chat GPT]",
+   "url": "https://www.discudemy.com/development-tools/ai-chatbots",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9e8aa714bb822c8d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI x ChatGPT for Productivity 101 [Masterclass]",
+   "url": "https://www.discudemy.com/personal-development/ai-productivity",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9df01fd0548674e6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Cold Email Course— B2B Cold Outreach & Lead Generation w/ AI",
+   "url": "https://www.discudemy.com/business/ai-cold-email",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3284b4def79a2404",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Building AI Saas Apps / AI Tools with [No Code] x ChatGPT",
+   "url": "https://www.discudemy.com/development-tools/ai-saas-apps",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "320ebda49cef7eed",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Learn Content Writing using AI & Make Money Online",
+   "url": "https://www.discudemy.com/marketing/ai-content-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "47c048553093e5f6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Learn Content Writing using AI & Start Freelancing",
+   "url": "https://www.discudemy.com/marketing/ai-content-writing",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "42a663da5bba5bb3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Create and Sell Digital Art using AI [Complete Blueprint]",
+   "url": "https://www.discudemy.com/graphic-design/ai-art-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "680959d5c76713cc",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Create & Sell WordPress Websites w/ AI [10Web x Elementor]",
+   "url": "https://www.discudemy.com/wordpress/build-host-manage-super-fast-wordpress-websites-in-10web",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c904b9d7305db50a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Strategy & Planning [Masterclass]",
+   "url": "https://www.discudemy.com/business/ai-business-course",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6ebc73bd15c8858d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Ethics, Bias & Trust in AI",
+   "url": "https://www.discudemy.com/business/ethics-bias-trust-in-ai",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "77e1976842dd4b24",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Use Cases Across Industries",
+   "url": "https://www.discudemy.com/business/ai-use-cases-across-industries",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "ab782fa5f1b9638a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "CapCut Video Edit With AI ChatGPT and Motion Cinematography",
+   "url": "https://www.discudemy.com/video-design/capcut-video-edit-with-ai-chatgpt-and-motion-cinematography",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b7466fd134982223",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Deepseek AI: Automate Tasks and Write Code Effortlessly",
+   "url": "https://www.discudemy.com/business/deepseek-ai-automate-tasks-and-write-code-effortlessly",
+   "published": "2026-12-21T23:01+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "4cf999f3ae238f7a",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤年末優惠登場 冷氣冰箱汰舊換新最高省萬元",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BTS1Id3BYR29FMFNmVDNiRk54YzVjT2RrOFRTNFdHTk5HVF9JUzhaVy1MdWltblQ5X0s0cDhabG1YcXhHallBVmlvTQ?oc=5",
+   "published": "2026-12-21T22:21+08:00",
+   "expires": null,
+   "extra": "樂聯網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "c34a35cfbc7007aa",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "台北燦坤3C家電「歡樂聖誕禮物節」12月21日開跑！全館指定商品5折起滿額抽市值6萬元歐洲旅遊行程",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQU0JZT2hXeE04dFRGVnRYY2tRZjFtcWNuU3pab0xQeHRxRjBXbTU3c3VaUmZSVHBfOXFacjRRSzhDSVZVLWFVWGlmamRpanUxQ0xPeVRhS19nSWxWd0NMZ3pVUU56VjNZQTktYmF1ckdISXQxQlZNbW1icGxLejBxWDNjLWV0M3NRVDM3d1Fyd0JJUldLSlVscjRqTzJEazFqOXZkMnpFMzVzbWs5WWFETURBd2c1d3B6UnJGeFg2Um5xNWEyTTRjc0hINUJSYlFuNUxPdUpUQmJKWkF3Uzk1ZGVGUUF3WVhXVzdINjktZjRoQUp0WFJPdTZWc2h3WlAyYmlwYVZ1VnYzT1JBclhfYmlHeE1LYTd4NU5HSWVfb2xwMVJOUjUtTlExZmdMMkxYUmVlUHloSUl1LXFRZjZiaU1IeV9MOVphNk9lZmVPdw?oc=5",
+   "published": "2026-12-21T18:47+08:00",
+   "expires": null,
+   "extra": "LIFE 生活網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "f8c6fdbf484326fa",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米27吋2K電競螢幕G27Qi 2026特價3899元夠平價支援200Hz更新率與1ms反應時間#2K解析度(255022)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YNkVsVG01TXJIT2JvNmJiTDhxOE1MWTBNY1c2X3ZuSGhXMzNQNGxWeEFQRkswZnMzcVp2T3B5M1FiWHZySXJSZTBQTEF3dw?oc=5",
+   "published": "2026-12-21T14:20+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "9e65c3f35649050c",
    "source": "Udemy",
@@ -104,7 +536,7 @@
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "中華電信真5G加購價出爐！月租599元也能辦 2天125元、30天199元 | 3C車市 | 生活",
+   "title": "中華電信「5G A+」加購價方案出爐！月租599元也能辦：30天199元 | 3C車市 | 生活",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qNkNBbGcwcHNTd0VSVGRZYzZwRzZmMmJMZWZhOE5VaW1mNlEyclV1ZGZiTzVZR2xOTzZxNnVTQzFxNEotWTFEVVpQaHQ?oc=5",
    "published": "2026-12-21T12:02+08:00",
    "expires": null,
@@ -121,6 +553,18 @@
    "published": "2026-12-21T10:22+08:00",
    "expires": null,
    "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-21T07:56+08:00",
+   "expires": null,
+   "extra": "三立新聞",
    "src": "新聞：3C"
   },
   {
@@ -166,10 +610,22 @@
    "tag": "AI",
    "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-21T00:36+08:00",
+   "published": "2026-12-21T00:41+08:00",
    "expires": null,
    "extra": "UHK 港生活",
    "src": "中文課程/講座"
+  },
+  {
+   "id": "bbec3ff6b0c9feb9",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "有線電視、網路同步升級！凱擘大寬頻推1G雙向高速上網優惠",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96WlktNzBHTGlIN0Y4T3d2ZjJIU0MzUmpKRXJ6RnBnXzF1dEY2bHJndU5pU3hOVFdOYzdRSEh3SUNzR0x2a0hzRtIBTEFVX3lxTE96ay1DRUhUOTc1b0RNSENIV0RMclVsSkZsdkE5aXFUZE9TVnA0LXhZQ3dJazNTZ1dXZGo5YllBUEd5cElKVTRISEJzWHI?oc=5",
+   "published": "2026-12-20T20:05+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "b47dd26878123e93",
@@ -1216,18 +1672,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "d1510204a0473fbf",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "長者免費讀中大AI課程｜60歲可報讀！3堂學AI數據健康管理 12.21報名（附報名連結） - 東張+",
-   "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNZzlRaEVvRWVGMDNrckgzdm1Ga1ctZEYxOWFZTEFfNHQ1akFiSVhzVjRuRHdFa3ItT1VqT3lhTXplMGdtZ0VqVUJIMGdpM3JiMHdZazUwRjFZRnlFNTVDQVg2N3k3RTRyd0RCNC1LSmFZdE1XX2RuQS1JN3l2a1hrMG5pSHB0S21qb0lwWmdGaFlqVURmZHNUVzdTbkFpVnNxSm8ycEdPb2JVOUN0NzhDUmdEZy1lcElhekVYRnoxYWJJSU4wYkozX1ZfelBkSlN1RHNmWTI3SzBaNmJjZUpYUVQxSkR3bUxwbV83cGZUYVh5WERPem5OZTVnWUpvRkNkYVpxYzZTa0I3X00yNmVYUmR6d01Pb2d4WTg4cExuUW5qM05Wcl9RcFNZemhJSTVoWHg1ZDBrU2JvUUxqNFJ6LVUteGpaTEFuUmcyU3c4eV9GdXpNUFRCY2NQbXJ5NnJjVmxKd2pKRTNmbV9CQ0ZMY0ZoczF5X19xSktRVUdfMG5YbmZYZjlaeEVZOHNSNXM4VzVXQ3VxaDNURXV2MExZaWRDNDQ2WXRNOXgybGc1Y3dIUURKNFl0UFBkSFdhMzNGQkJkTFNaRlFaNGREdzJSMlkycllnMzJTdWF0cVpVVUliZ08xQUpUVnc5UnM4clp5TlNOUlA2U3ZudVNK?oc=5",
-   "published": "2026-12-16T16:51+08:00",
-   "expires": null,
-   "extra": "myTV SUPER",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "9ca45a698f9a4335",
    "source": "新聞",
    "category": "優惠",
@@ -1444,18 +1888,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-12-13T11:38+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：3C"
-  },
-  {
    "id": "b83c4a8df67ea9fc",
    "source": "新聞",
    "category": "優惠",
@@ -1501,18 +1933,6 @@
    "published": "2026-12-12T17:41+08:00",
    "expires": null,
    "extra": "TVBS新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "bbec3ff6b0c9feb9",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "有線電視、網路同步升級！凱擘大寬頻推1G雙向高速上網優惠",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96WlktNzBHTGlIN0Y4T3d2ZjJIU0MzUmpKRXJ6RnBnXzF1dEY2bHJndU5pU3hOVFdOYzdRSEh3SUNzR0x2a0hzRtIBTEFVX3lxTE96ay1DRUhUOTc1b0RNSENIV0RMclVsSkZsdkE5aXFUZE9TVnA0LXhZQ3dJazNTZ1dXZGo5YllBUEd5cElKVTRISEJzWHI?oc=5",
-   "published": "2026-12-12T17:29+08:00",
-   "expires": null,
-   "extra": "三立新聞",
    "src": "新聞：蝦皮"
   },
   {
@@ -2161,18 +2581,6 @@
    "published": "2026-12-08T09:55+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "f11332b504261cc2",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "好市多黑五Day13優惠商品！iPad Air便宜3600、黃金戒指省3700元…網購8800折880，黑鑽卡黑五回饋14天攻略",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGVTNTdwcTZwVTkwN0VSaGdPOFRCczVzdkF1ZEZ0Y05wcmllYnBjdnQ0Mk1yNG10dlhSMmkxaFMzYjg0bThzSVFXT1JRQnkzSVR4Q09WQ3ZZVXc5M19kUjFnZTM4TG1VaWVlXzNkdDRyQTc2LVJaNWxaOHBwa01JdQ?oc=5",
-   "published": "2026-12-07T19:00+08:00",
-   "expires": null,
-   "extra": "今周刊",
    "src": "新聞：3C"
   }
  ]
