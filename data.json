@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-22T14:38+08:00",
+ "updated": "2026-12-23T00:42+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 20
+   "count": 21
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 0
   },
   "新聞：3C": {
    "ok": true,
-   "count": 11
+   "count": 13
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,378 @@
   }
  },
  "items": [
+  {
+   "id": "fc67624c9eccdb35",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Data Science , Machine Learning : Ultimate Course Bootcamp",
+   "url": "https://www.discudemy.com/machine-learning/complete-data-science-machine-learning-course",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "db115e2a0342f27e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Facial Recognition Using YOLOv7 Deep Learning Project",
+   "url": "https://www.discudemy.com/machine-learning/facial-recognition-using-yolov7-deep-learning-project",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c6ea1fbc9de13113",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "5 Days 5 Machine Learning Projects From Scratch",
+   "url": "https://www.discudemy.com/machine-learning/5-days-5-machine-learning-projects-from-scratch",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "20b477f0a6c1b8ac",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Deep Learning Recognition Using YOLOv8 Complete Project",
+   "url": "https://www.discudemy.com/machine-learning/brain-tumor-detection-using-yolov8-complete-project",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9e1db2d690422125",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Video Editing with ChatGPT Adobe Premiere Pro Canva CapCut",
+   "url": "https://www.discudemy.com/video-design/video-editing-with-chatgpt-adobe-premiere-pro-canva-capcut",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a029b0c9d3990121",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Owners",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management-innovation-h",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a768e9ed103f68a3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-aec",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "34d57d9ac456cd8f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Scrum Masters",
+   "url": "https://www.discudemy.com/business/ai-for-scrum-masters",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1d6f0585a978ebfa",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Analysts",
+   "url": "https://www.discudemy.com/business/ai-for-business-analysts-z",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "8bae7bfd28dbd533",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-owners",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "af64737c8c0cc019",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Management & Innovation",
+   "url": "https://www.discudemy.com/business/ai-for-product-management-innovation-r",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "59fb7e85803de1e4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c8f15124ff8c4439",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management & Innovation",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management-innovation-aec",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "37d2da0b7a9aa093",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Business Analysts",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "7612d3b516cb7b17",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.discudemy.com/machine-learning/presentations-with-chatgpt-aece",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d59fe31559d60ee3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management & Innovation",
+   "url": "https://www.discudemy.com/machine-learning/chatgpt-for-product-management-innovation-aece",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "47bb57163d0b720d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentation Expert: AI & GPT, Pitch Decks, Business Speech",
+   "url": "https://www.discudemy.com/business/presentation-expert-ai-gpt-pitch-decks-business-speech",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d65bc9dc758b9420",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "PowerPoint Business Presentations with ChatGPT Generative AI",
+   "url": "https://www.discudemy.com/business/powerpoint-business-presentations-with-chatgpt-generative-ai",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "31c86ccf1fd46b40",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.discudemy.com/business/presentations-with-chatgpt",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f782440e38750e30",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT and Generative AI in Business, Management, Marketing",
+   "url": "https://www.discudemy.com/business/chatgpt-and-generative-ai-in-business-management-marketing",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "19afb076c2f7145d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Managers",
+   "url": "https://www.discudemy.com/business/product-management-using-chatgpt",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "edfc8dba9c73216b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Complete Resume Masterclass for Developers Using ChatGPT",
+   "url": "https://www.discudemy.com/personal-development/complete-resume-masterclass-for-developers-using-chatgpt",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "25bbbe49aa96f3c8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-o",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2dab3cfc48811cae",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-managers",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3bd4134803518c10",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Business Analysts",
+   "url": "https://www.discudemy.com/business/ai-for-business-analysts",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "608e85c62ab3b6fb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Management & Innovation",
+   "url": "https://www.discudemy.com/business/ai-for-product-management-innovation",
+   "published": "2026-12-23T00:42+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6a5e20ba20bf4958",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "10.1吋平板Moto Pad 60 Lite特價5576元支援Dolby Atmos、9.5小時續航力、追劇用剛好#motorola (255051)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVmpEZFRZNDY0VnB2ZjZkdkI5MEhUV3pfc0NyMjZfbnRhZVRyUjU5TGZDUGFOeDJvNTk4TEVPQzZacmlGVGprNDdxekFzQQ?oc=5",
+   "published": "2026-12-22T18:46+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "d72bd0657cd38f9f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Sony入耳式降噪耳機WF-C710N特價2490元再送100元商品卡 環境聲模式可調整通透度、續航力30小時",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtOFQ5NnhscGlaSFdWdmh3ZVM4Zmhnc3NqVzU3b3VaWWNYc3RLMDVILU5mcVJ5U1ZHVXlBenpxbVc0Q1ZDdEt4VnI2RmZ1Zw?oc=5",
+   "published": "2026-12-22T17:14+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "04d9e9a43a3181c3",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "冬至讓可愛貓貓溫暖你的心！人氣貓咪 IP 「Mofusand 系列」森林系貓咪換上動物裝、還有立體絨毛手機支架融化你的心！年末送禮指南一次看，限時 4 件 7 折優惠即日開跑",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jWFZjSENLX2F3ZjN0WHVjWUZnb244YUpvY1lkT1V1c24yb2x6RzdvS3RER2ZVM2tEOUNKS3d1RDdDOTRBcmNzcFFGeGhKQU50UzhEUzhDdXZXenkzZWJwa1p2ZXU5eXhX?oc=5",
+   "published": "2026-12-22T16:38+08:00",
+   "expires": null,
+   "extra": "Paradaily",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "d8858d5d1c1603cc",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "蘋果AirPods 5特價3999元 主動降噪效果提升50%、USB-C即可充電 #無線充電 (255060)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rN1hJSmxxb3NDN3VQNC11dFhVMjQ4eERpamxETGNlZEYxRGNHSVV6VEJXV0dHMDRlMEVGSUx6NkVVdDB0SlBacllXTk5vUQ?oc=5",
+   "published": "2026-12-22T15:53+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9b3e2684b05c36f6",
+   "source": "PTT Lifeismoney",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "[情報] LG 27G411A 27吋螢幕 2608元",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797925551.A.426.html",
+   "published": "2026-12-22T15:45+08:00",
+   "expires": null,
+   "extra": "",
+   "src": "PTT 省錢板"
+  },
   {
    "id": "8e89f38ed1dc695f",
    "source": "Udemy",
@@ -38,18 +410,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "bcb1f4b0353efb87",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-22T11:50+08:00",
-   "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
   },
   {
    "id": "9015fe79a525659a",
@@ -578,6 +938,18 @@
    "expires": null,
    "extra": "LIFE 生活網",
    "src": "新聞：3C"
+  },
+  {
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-21T16:00+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
   },
   {
    "id": "f8c6fdbf484326fa",
@@ -1442,222 +1814,6 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
-  },
-  {
-   "id": "8773fa2d170b0a0e",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NeTdzTS1HN0JpTjYxanJGOFVOM2RrenVwNHh6ajIyWHNibHZMc01yU29UN0lKeXNXd2NhajRtbkk1bDBxdHpJUGVoNTdOdFRnWnEzNVY2NVJOQ1BCU21tRlpfUERjTk9OWXc?oc=5",
-   "published": "2026-12-17T22:13+08:00",
-   "expires": null,
-   "extra": "TradingView",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "3e82d4c7738ddb4b",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWpmMElFdEg2TEF1Vy1VMnM4Tk8zaVd2UlNTYTNLd254ZU9fX0E1Sjh6QkVJc1lKNUtXVzhNdlgxb0JYY1FqWlhwSHNhN3hqRVA2YURLZ0tQTjc3TEwyazQtTGhoUU95YUxVc2RWcTBUVHJ1ZzUyVkhZVnJMNmRWaGtR?oc=5",
-   "published": "2026-12-17T22:13+08:00",
-   "expires": null,
-   "extra": "AAstocks",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "af26ac4a97e860fd",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeV9tUHlJSktlV0hEeWFiR1ctTk5xVExmQU1FRk5QNlNfMDktLTNrQ1hxVktCUVI2akpUazZrYzJRNXJ2VUdkclZWRjhRU3d0VlFrYkNKMDZ4MFJaclBzVml5cXJtaWp5NURfTHUyODJHXzRtR0xyTDUwOTdIV3BGQ2dB?oc=5",
-   "published": "2026-12-17T22:13+08:00",
-   "expires": null,
-   "extra": "AAstocks",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "9d37c6bf73b6015e",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程財經新聞Financial News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFNUTWxpMWttWWtYWjlQRDBxVzk4TG1VYkRCdXhDbE11VGlyS1hGNC1VZ0p3eGRMSnI3eXB5R2s4R01DbDItamw4ZWU4ay0tX2hEbzNUNjgweDlXMzJBMFdqVHIwYm1pQml4VXJRWEozU19RSjh3SGZkTG96RU1oR1B3UnhVbG11amNya1BUU2F2bHFx?oc=5",
-   "published": "2026-12-17T22:13+08:00",
-   "expires": null,
-   "extra": "AAstocks",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "1269b3c8f46f8765",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "香港僱員再培訓局攜手騰訊推出“AI技能提升計劃”，將為香港僱員開放免費AI學習平台及課程",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SeHJ6aWl3LUFGV0xFUFI2Y18yUFR4d0RBNWViOUtSRFcwS2drZzVxVXBOZXVBNjlzZ0h3QURDaEs4dmdUTFNQVmh2c0c4VXB6Z1pFTnA1Z3ZQM2QtRDg3WkRjT19PejJOQ3c?oc=5",
-   "published": "2026-12-17T22:13+08:00",
-   "expires": null,
-   "extra": "TradingView",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "1235396dbfb97c6b",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "騰訊夥僱員再培訓局推 AI 技能提升計劃 合資格僱員免費學職場應用",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Hc014RDRUT0h5ckNYcE9oT2FTckYtWjlkVVdDakZXdFlFZDlBbEZjeXB1UjFJYm4wTnFabXZINV9MS0t2cE84U2hSZ1BxMEhBOWVvM05xWjUtVHBmdmN3cTR4NzNfZDJnZEctVDVPQ1dTWEo4S3A0ODNJZEU?oc=5",
-   "published": "2026-12-17T20:42+08:00",
-   "expires": null,
-   "extra": "unwire.pro",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "32bcaa530059ba1a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Prompt Engineering Pro: From Beginner to Advanced",
-   "url": "https://www.discudemy.com/business/ai-prompt-engineering-pro-from-beginner-to-advanced",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6c5e87499b8fdf1b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Modern Excel MasterClass and Google Sheets with AI ChatGPT",
-   "url": "https://www.discudemy.com/office-productivity/modern-microsoft-excel-masterclass-and-google-sheets-with-ai-chatgpt",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a0194a4db1e4972d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Cybersecurity & AI Safety Awareness for Employees",
-   "url": "https://www.discudemy.com/network-security/cybersecurity-ai-safety-awareness",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9f36ec921981f1ec",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude AI Masterclass for Everyone",
-   "url": "https://www.discudemy.com/business/claude-ai-masterclass-everyone",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e6da4888297d6b9a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Implementation for People Managers",
-   "url": "https://www.discudemy.com/business/ai-implementation",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "74e9781177e5eb7b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Human Judgment in the Age of AI & Algorithms",
-   "url": "https://www.discudemy.com/business/human-judgment-ai",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "77e1c49850542289",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Build your Personal Website using ChatGPT",
-   "url": "https://www.discudemy.com/web-development-other/build-your-personal-website-using-chatgpt",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9105cfc08471d32c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Python with Machine Learning: Start Building AI Models Today",
-   "url": "https://www.discudemy.com/machine-learning/python-with-machine-learning-start-building-ai-models-today",
-   "published": "2026-12-17T17:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "edc1c42d120bc44a",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "僱員再培訓局明年4月改名為「技能提升局」 分兩階段推出約百項AI免費課程 (16:20) - 20261217 - 港聞",
-   "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQRHhmQzhWZkZKTngxaFRoTW4tYU1BaThzVkQ0cWRzWXpMd2NPRURlTWxydU04bjdtUzZtNDQ5dmQ1WFZ2bzJ0RjJrUC1MMFgwZ2tFMUtIY1lQbExpWEZxeDh6aG16Y0cyVGNGTlBNRGpDdVI4Tm9mS0JteFh6bFBFZm13VVRZczJkcmVDR19aQ2EzYXdwaDZCZ2FNRVBNSVlVUjc1cURRVDVuM1FrUXNWdDFYODhfYWR5N0Zad2VnMW44OW92NU83MFJNNzFmZ0FfSmxOZ0Z0YjN6Y3JicDJfOVBjMTZORUFFUThxQ3haVncwU1FudFEwTnFxdnBYc1c0WXpZa0N1WDhQYVc0Z005SXpELXhGSFhrWDFxd0l4T1k3VkNDOEp4TUFXMDdUakpVSXVNYnJoZlNKWnJ4X0lwTnAzVjNHWTZaWlhsMjhPRDdaV2dqTXdzZjYxekFCbFFOQ1hKeWl6dDVXV1kxZ2daT18yTjlxakJGSkM5QnNwR1BKWkdGNUpkUVJXZEVFNEhBU3ZIYnRLOWdDckdXYTF2OERmSzEwT2VEQldWWTlnZVlLQXVPMXdiRWp0QkkxNWFUVXJzSVNmNHVYRnVsWWZwUXVOYTJSdDdmVjdWaEZGZGdlRlhuV2Y1UVNGdkU4aGhjaWsyeV8yZ3A0RzA1a1ctaGhpeEdkX3lwa3lrR2E3bTV3bjhv?oc=5",
-   "published": "2026-12-17T16:20+08:00",
-   "expires": null,
-   "extra": "明報新聞網",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "e68be8620496256d",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局明年4月升格為技能提升局 提供免費AI培訓課程",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPZ2pFWXJaeGlSTUhiMWw2QU4wdnpkNnpWSXdRVll6TkxEeVdUNXVWdVZuQWctR1ZtekVvWlphR1VxbjFybzFKYkx6LVhfblluUFRMRVNjSkU4cy1oaWJjVTdBY2d5aTgwUzFfek80MkNjSC1JSE9LZVJvSDE4UXpYREtFY3hhdlFYQ2NrUFBldnhMZkktSUVWMl9sTzU0dVQ3X1RGRHA5S2N5UThCVnF1MHowd2RvWXJCN00zZEVnZ1REbGlOM3NDeV8yOV9yS3pVYmJjVjFlazZ4SzNicVNUZTNFUjJveHpCd2lFUjh5bjJKLWg5VTdVR1gwWjczajRpUGdVMDZBS1A0RVFSaDlKdjZXR05JQnVya2FqcTNmS0UzSFpNdUZfMmkwRWFaYzRaSjRZRlpyWnBFdWp1dTlxNm5GX2ZSVUozNm13M25ud05lU0IyNFlKSkd3ODVCOXpFMDE0M0dGNzVILVBQ?oc=5",
-   "published": "2026-12-17T16:06+08:00",
-   "expires": null,
-   "extra": "Yahoo",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "46e1a4af503bee98",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局明年4月升格為技能提升局 提供免費AI培訓課程",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wU2g4dy1ob203bjhyaXYxMXJxSVBYM3A1bm82TVVJSV8xT0M3VF9VWHppcnRmdVQxU1hMSGIxVFZsYWIzX3pYbGx4ZTJ3RWVHVlFlWUNUNEU2dUx6SmszX253?oc=5",
-   "published": "2026-12-17T16:06+08:00",
-   "expires": null,
-   "extra": "Now 新聞",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "ab70385ef16019ff",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "打工仔免費學 AI｜ERB 明年 4 月升格技能提升局 夥騰訊推百項課程惠及 4 萬人免費獲證書",
-   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQQlQ3dGZWSFo0d2FIUjlsTEZNSmN5eW4yNXQ0OEdIQy1aemhxaGFnOEJiZ05LT1ZZNDMyX1ZRcGxrT2ROcTBudjBZZ3lfNFBRbUc4Z24wWWkzTWFsWDNyMWlYWXg2Y0RMazlfWGVkNzB6ZFhtYlpjc2ZSWTlwLVJvejNVZUc2R1ppaGNlWFpkRnJnaVpMaFVxNUFOcDd4RnVUWTlsUlBzNHp2RVZUX2RoZHEwZFM4TXZaMlA5TWNiczlLdndiQ2R2ZS1PZWVsUHZ3Sm1LN0QxNndHTFhZTlBXenpEYlNNcV9aWnI4T2RweFdLeWFYVFpRZ1VQUkdDaHhfQXRyY2FZRVdUUWxSQzFBTVlnQ2ppMFJPMHdMbE4wVTF3TktLTk1SOE5GcDFNeGtrTTRISFo5SEt6Qk85OUxacXBzTzNBcUVQTHp4ZmRzNkpPUktFUm5ob09IX0ZlUmVoZHpycGlVZ1JMVVFNTVp1YU9aY08zbzNHek91ZU04VUdxU1Nla2lxNGpob3Y4MDlMX09Wd3IydFA4b0g0cEc2dWhkVzFmQTZVOWQycVE4TmR0djJFTndhdmZ2V3lOc2ZzRV95UUxkMFJTN2pid3phX19UUWNMd0Y0eTVtazc4WGFCWnV0?oc=5",
-   "published": "2026-12-17T15:46+08:00",
-   "expires": null,
-   "extra": "ezone.hk",
-   "src": "中文課程/講座"
   },
   {
    "id": "b35ff5059619d496",
@@ -2534,78 +2690,6 @@
    "expires": null,
    "extra": "立報傳媒",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "dda1cbe6f0a5508c",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物12.12狂歡生日慶開跑！PS5不到萬元開搶、13時段大牌商品12元起",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VUjBWQ2JmMVlsNFFUTV9icm04Ympta2JZQVJwS1dkSEhsaEY3V1FTby14N0RBR3M0RllYOFFGNkJ2ZzF0c1FzdTB1NEozSnhtamc?oc=5",
-   "published": "2026-12-08T21:47+08:00",
-   "expires": null,
-   "extra": "Zeek玩家誌",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "b6827360048fa05d",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物「12.12狂歡生日慶」！12月12日八重優惠接力登場PS5萬元有找| 摳門省錢達人| 生活",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fYm16Z1RpOFJVbDZMeTZ0NzktOE1ueU1JQ20wM3h6QmpkQkxzTDdaUDQ5Sjc2SVF0bzl3cXhJMGI5cGRYN01kS2Y5aHlfXzhWNnNrdmlYSWlZc215R2dwZ2h4ckRvaXl1czBUaFF5VGh5WTNaNUZzX3d1by12Zw?oc=5",
-   "published": "2026-12-08T20:39+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "ade11e07bca82b0c",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12網購戰開打！PS5不到萬元、Switch 2限時1,212元 春風拍面試片吸55萬觀看",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LeDJ4emtreDlIOUhRWENwYVFBTWFhV2FfZ0lmSzZSSXAxeVg4NHc3OXQ5UWpTQ1dCUG1KLW9IUzFjckNlWEF1ZXNhZ3ZudlA4NGc?oc=5",
-   "published": "2026-12-08T18:35+08:00",
-   "expires": null,
-   "extra": "蕃新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "acf724ec021edeac",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12網購戰開打！PS5不到萬元、Switch 2限時1,212元春風拍面試片吸55萬觀看- 生活新聞",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbjV5YURWUXluMTVvUjlHb1hzN3ZBZHc4WWNfTkljV25feDRZSVJiWk1jLXRvWlQtalhqS0l2OW5qRWwyR19tcUNVWkVkZHFqYW1ybXlBMC1VNUJIdG1JUFlkR1J2cW45S0c0eXJlSm1CR2dRUUlQUHZZR3lqV3E4T2hsV2NtMEx6?oc=5",
-   "published": "2026-12-08T18:35+08:00",
-   "expires": null,
-   "extra": "PChome Online 新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "f9fd13e4a6edba13",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物「12.12狂歡生日慶」12／12八重優惠接力登場",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wSHZiRDVNUi1oaHQzQTNHeldwX0tKQ0ZrWkczMjFmY3dGM0R3SUlHaGNnQkFYUC1xSzU1RDRyYlVZRmhPcUVnUkdKNExablNlMUE?oc=5",
-   "published": "2026-12-08T17:08+08:00",
-   "expires": null,
-   "extra": "中華新聞雲／中華日報",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "8ef517c3c43d9c13",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12優惠開搶：限量$99機票這天開搶、Longchamp美包現省4千、dyson全館47折起...【2026年末購物趴】懶人包保健/時尚/3C/旅遊好物推薦",
-   "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxNa0h0NU1veExjZlZEX2hOdXB5bXFCM1duc09reXo5cXhrZ3dCNTBRem5CSXNDUVFVVWZPMDdXZ1pIZXQwSUZBaGREYm8yNzVQRWs4ZE1RbERtN185MkVNTTNjMXBHQ1l6T3R2OU1kN0VyanEzV3VGRWJKbDBwV18xRUpHekVvWTNZUzVzUndkOXBMRG1zRG4tOVlHbGh2NExnQmF4VlhrWkhBcUNSZGVlVDdHYUdIelZEQTJJUlAteGtFSXRMNlc3Z3ZaTnZtY1hOcjJ4RkR5SzZQY0xsMG5mYkNQMzJ3bm9oU1VwRzFDalI2ZnBabUdnR1Q2cDFVS0lJOGY1WmNod3dmcGhLQ29GOFhhb0l1OHlhcTdFT19TOXNnZnZmY3RPUklDLUQzM0hweFlQMkVkaGItMzBXbWpQUTRMR0Mtd1RfTC1ESUx3T1U5aGtBT0NnUXlWWmgyNmxOdlZpVlEwc0QtU3MwMDI4SjEtemNaMFZOOFgyMjNSQi1lYUJtbG8yMW80TVNkeUR1X3EzTjlaM0dMZ1U3QUpBZ0JpNmZSX2t6WWFpczBNYk5jRnBuTDZ5SzZjY3J3RDNZTjlacDdHaExVLVNZTXYxNE5UUDdJdDN3RloxT0d2ZDhmYWUxV1E5OVpSYi05V0prRFAzdE93aXJKbTJDZzhMWXNhRVFWckRUZzVWWW0xUjFENmU0UTBNY3JMU2JoTnpxa3QyMkZ2anRYbDVOV2tlVlR4UVBOZ3VtVlBJU3ZSb0ZVaGpFNW1CQ0hNbzNfaUM2ckNFTVduWEljMjFFS2RoaU1PZWhoT25kUmRvSmE1S1hET3g0N1lCQWp3a0pNVG5fREc5c094YmdKOE01VXZlSW5sOHI?oc=5",
-   "published": "2026-12-08T15:20+08:00",
-   "expires": null,
-   "extra": "Yahoo新聞",
-   "src": "新聞：3C"
   }
  ]
 }
