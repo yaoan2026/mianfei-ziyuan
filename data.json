@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T06:35+08:00",
+ "updated": "2026-12-22T14:38+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 33
+   "count": 30
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,30 @@
   }
  },
  "items": [
+  {
+   "id": "8e89f38ed1dc695f",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ML Model Evaluation: Metrics, LLM Evals and Ship Decisions",
+   "url": "https://www.discudemy.com/machine-learning/ml-model-evaluation-metrics-llm-evals-and-ship-decisions",
+   "published": "2026-12-22T14:38+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-22T11:50+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
+  },
   {
    "id": "9015fe79a525659a",
    "source": "Udemy",
@@ -50,18 +74,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "bcb1f4b0353efb87",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-22T02:48+08:00",
-   "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
   },
   {
    "id": "0b5a2fb5858cf11d",
@@ -700,6 +712,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-21T03:25+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
    "id": "51991bf680aa9563",
    "source": "PTT Lifeismoney",
    "category": "優惠",
@@ -710,18 +734,6 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
-  },
-  {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-12-20T21:36+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：3C"
   },
   {
    "id": "bbec3ff6b0c9feb9",
@@ -814,7 +826,7 @@
    "tag": "3C",
    "title": "歲末優惠！來這裡手機舊換新折5萬元 抽36萬元北歐極光之旅",
    "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOa3JFRHpGVnJFWXhtZHBQOExtRVZ3Si1UVV9KT3RZLTI2eHlaZXdsZ3dneHlWYzBMOGFrdzREenVSVE41dERISkZ3dGdHVDZXSDJONG52ZlYyNE55eklyMXcxSlBaSkdOVnAtSndQQlNQSHRZNU5IRncxemkwTmd3bjJ5SU9PcjZZaDNabW9rZUUyZWI3c0gtSG9ZNEtCc3hsdDhyUnYzbzdNRThZeUJrcjZ6WHhNRnU1QVRYOEp5NnBtNmg3djlUT3JGMS1DR1J3X2RBNGxKejY1Ym1zTXJCN1F2ZWtSN1hPaVRMZ2dYR2ctX1pPeW5jcTdua2g5WXhmMWdCWEhiYWdDLWZwUndVd2xKRWFmUGRvckhLN1hXYTJVQk0xamY0QkhFWV9faXdLU09hN0w0TEtfay1ycEVoSnpPRGJxMEpaN2hfVl92aklfcVVnZmEzc3NveEYzOHotSm5DckhXaFNsTWVpWUhKLTY5Wlh0UjdTcVE?oc=5",
-   "published": "2026-12-20T15:09+08:00",
+   "published": "2026-12-20T15:17+08:00",
    "expires": null,
    "extra": "Yahoo新聞",
    "src": "新聞：3C"
@@ -1658,18 +1670,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "a35be941571c5688",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中大長者AI課程｜免費學健康管理＋手機私隱防洩 附報名方式",
-   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNakdreF9aVm13RVYyUk51eHVmbmF1bi14SUQ3Y292XzkzQmVjTkhzQm9NZzZ0SGQwUkpSLUlLM1VXUC1GTlBmbENjT3J1d0lRZjgySHp4dFdZN0NTdXYyVjBBMmc4RkpFSGJReDJjMDVFRXM5T21MVHU3MDBrRHJTV1hXMEhmaUFvRFJaOGo1dUxHcXFnYm0tU0J2enlOLWRleFJfOUEyWXR0Z04ydDVjOG1kd3ZjM1RmOXNXUklEb2VSd3FRZmVuM2NCZUt4anVpc3dDQ1NBeVQyVHJ2aTdEV0pJdF9oOXZvQ25xdVpVU25vbklMR091QXR0ZHl3T3ZhXzU5bXg1ZDkxUjBWaWdsMG1HS3c0OE9GMHg4UkdLSEJGVzhVRnpib3F0VHJEUXE1dUJaLXVuNFRKS29NTkRJdFFoYmQyM1o3Q0xVaXRzVVh4cEkyVVZldS1HTWg2Wld1bTNKcW1JUkFVdGFETkczd2Z1RUNGWmpQV1hVcWlUeDZLb3JUbHU4ZlZ5T2xrTlpqMmV5bjlmNk1kMy0z?oc=5",
-   "published": "2026-12-17T14:35+08:00",
-   "expires": null,
-   "extra": "香港01",
-   "src": "中文課程/講座"
   },
   {
    "id": "9c41dfa5d48c6428",
@@ -2605,54 +2605,6 @@
    "published": "2026-12-08T15:20+08:00",
    "expires": null,
    "extra": "Yahoo新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "3ffb0bdfc71cbb61",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "12月蝦皮刷永豐卡 最高回饋5000元",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vc3lqX2w5SHZNVW5DWGVOandRcTJlbzJaQzN1ZVRJTkRaZjlFOW9sRjlUTWJlU2d1OERMZnZXQVkyc1dndWJSOURJOGN5MjAxR1pCeDVIcEM1RzdnZUE?oc=5",
-   "published": "2026-12-08T14:36+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "03031c9f5416c5f0",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "DJI Osmo Action 4出清特價5984元前後雙觸控螢幕、支援120FPS的4K錄影、18m防水 #運動相機(254689)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OSWtKUWlZUlZKNG9wa3ExTGJTSEtWM01lZDBYX3FxSDNvUGh4OXhYcEJtSGpHVEpXMzl5RlFleTlyZUN4X0xvdHREdng1UQ?oc=5",
-   "published": "2026-12-08T12:49+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "d189d4bc321c9c46",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "現折500再送拉伸手把等3好禮，LENOVO聯想Legion Tab Gen 5電競平板特價26490元。 #行動遊戲(254677)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oUTlhM1RqYjZIZmRTa2MtNlJFTEVPb25KUHR5NnlDa0w3TXA4cEJSdWZhRWJrOUs5N0FaQnRrTFFVMWZpd1M5dFFVVVhPZw?oc=5",
-   "published": "2026-12-08T09:57+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "58dd8b333dc747c7",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "下殺萬元起！三頻Wi-Fi 7電競機TP-Link Archer GE550僅需6999，特價入手好時機。 #遊戲加速(254678)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ac2FtRDRmVTh2ZU9lWDRaRi16b08teGZBa2pKWFhycnZ6QkJ6WGdxbjFVRjJKQjhKOUw5ZG93VjBOSlBuZGhOSHVabjFUUQ?oc=5",
-   "published": "2026-12-08T09:55+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
