@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23T00:42+08:00",
+ "updated": "2026-12-23T06:59+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 31
+   "count": 34
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 21
+   "count": 22
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：蝦皮": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "6a5e20ba20bf4958",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "10.1吋平板Moto Pad 60 Lite特價5576元支援Dolby Atmos、9.5小時續航力、追劇用剛好#motorola (255051)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVmpEZFRZNDY0VnB2ZjZkdkI5MEhUV3pfc0NyMjZfbnRhZVRyUjU5TGZDUGFOeDJvNTk4TEVPQzZacmlGVGprNDdxekFzQQ?oc=5",
+   "published": "2026-12-23T00:46+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "fc67624c9eccdb35",
    "source": "Udemy",
@@ -340,16 +352,16 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "6a5e20ba20bf4958",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "10.1吋平板Moto Pad 60 Lite特價5576元支援Dolby Atmos、9.5小時續航力、追劇用剛好#motorola (255051)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVmpEZFRZNDY0VnB2ZjZkdkI5MEhUV3pfc0NyMjZfbnRhZVRyUjU5TGZDUGFOeDJvNTk4TEVPQzZacmlGVGprNDdxekFzQQ?oc=5",
-   "published": "2026-12-22T18:46+08:00",
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-23T00:35+08:00",
    "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
   },
   {
    "id": "d72bd0657cd38f9f",
@@ -938,18 +950,6 @@
    "expires": null,
    "extra": "LIFE 生活網",
    "src": "新聞：3C"
-  },
-  {
-   "id": "bcb1f4b0353efb87",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-21T16:00+08:00",
-   "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
   },
   {
    "id": "f8c6fdbf484326fa",
@@ -1645,162 +1645,6 @@
    "published": "2026-12-18T09:11+08:00",
    "expires": null,
    "extra": "TVB",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "0b05c41836ab18b0",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Governance for Business Leaders: Policy to Practice",
-   "url": "https://www.discudemy.com/business/ai-governance-for-business-leaders-policy-to-practice",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "989f8d5adf9c379a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Agentic AI for Leaders: Orchestrating Human + Machine Teams",
-   "url": "https://www.discudemy.com/business/agentic-ai-for-leaders-orchestrating-human-machine-teams",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "e07204e7b844dd0a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "2 Week AI for Business Productivity Certification",
-   "url": "https://www.discudemy.com/business/2-week-ai-for-business-productivity-certification",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "02a0541d81a0c796",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Product Thinking & Problem Framing for AI",
-   "url": "https://www.discudemy.com/business/product-thinking-problem-framing-for-ai",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0bf01f487904c262",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Senior Executive Program: AI, Robotics, and Systems",
-   "url": "https://www.discudemy.com/business/senior-executive-program-ai-robotics-and-systems",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a7ab6bb4ce543ba4",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Made Simple for Kids: Fun Learning with Technology",
-   "url": "https://www.discudemy.com/machine-learning/ai-made-simple-for-kids",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "634bdadd4fa97fd0",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI in 60 Minutes: What Every Leader Should Know",
-   "url": "https://www.discudemy.com/business/ai-in-60-minutes",
-   "published": "2026-12-18T05:59+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2d6618d982665b96",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局4月推百免費AI課程 首階段騰訊網課 - 20261218 - 港聞",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNNHhTN3FTSkFXSEpWSVJ1dTZ3dTZ2am1sS1JPOEwtSVBjdVJ6MVY3YTJCSDU0TVEwRzgxNXR6UmpMUmNyT3JrekJMWUhiOTlBc21wemhiLTRGSy1KRnlLNzFDMFZUMVVqYm90VzQ0Q1ZEaUg5QmkxOXlPUE0yRHBGOHNYZTdXNWdzZWg0aFFqWHhRQVlkVUpGQldja0dxanZFdGx1WTFrN056OFRXQ0dXWHFUNWJLbVE2RFVNS2lFdXpSYTZfMUg2cWhmbmtlQUVzOUNLRjFHeW5fRVBpdkstQlNFaW5WOTJwZVduSTMwbVF3clRiTVhWTUtkaFVJektwZDJmU0xCU3FDcnVJSXNCZVVkd3lUZkttdDU1RGRkSThoZld1Z3k3RUtCd21EdXJ5aUIyTi1uXy1Hd3FSanBrMHdWVUpaeWFlajVmdy1XaTdhbGNCd3FlZHVrTVVlTW1MMmludTl0TGt5Wk9Z?oc=5",
-   "published": "2026-12-18T04:30+08:00",
-   "expires": null,
-   "extra": "明報新聞網",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "92b8125b318070e2",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局4月推百免費AI課程 首階段騰訊網課 - 20261218 - 圖片看世界",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXd1VURHQ0JQTXBHcVZYVnB2anAtSWctbzM0WHNLVzFyMEJDNzRPbUtDX2UzYUM4MUJRTzh3Y1hJTW15YmxvVHpRVVVURkk2STZINkI5dVVoWTkyWC1HNFJNUEdXcjdOMmZkTFFGbC1DdWM3YTItMVpLYTFzQmdDR2NYRHlKVVJCUzlndkxHT25kUlZVRDRUbjVNdG1wMGs?oc=5",
-   "published": "2026-12-18T04:30+08:00",
-   "expires": null,
-   "extra": "明報新聞網",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "3567f5534e1e8de1",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局明年4月升格兼推免費AI課程 技能提升局助上班族提升職場技能",
-   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZWNDUXFzcVdudV9lRFRkR3YzeU5Kd0VCOFYtTW1NbWlST3VTblVGWG1TUXBzeTMtUHR6QVB1bW54ZWRRNGdmU2g3YUhKMlJUeTRvc2s4UzNVcUNWS2tqS1hMRGNGV1ZJakNkTVFsRFFsZU03TTVpVzVBcVJ6VDQ4bVpDcldzd1BjMkNreDJtWl9Zck1JcFJoZW9EM00tMkFwcVU5QTNkTGxtQ1FvRzNfNlBFWjJhalNuUG9qemo1TEdhWWFXWU1nNnN1ZXc1Q3p4YTljWnRVV0hHZHg4QjdTa3BSalB4ZS1OTzNfQWhfcWRtVE5zR0dPbzNweWQydVpmSVBuM1hVdXVwZmVBeFFZMEZqeTNReDZaQm80eDRhZGZCajBGWUxTWVB1TS1uVWk3bG80dUFqUmg4ckI3SnhJOWR2RG5YWHpsWHNyTUphc3NzT1dhVks5eUN1c2p4N1lBaDJtR1ZVUDhfS0hGbnVaMVVxa0JsWnNwMXFCOVp0UmpEeHMxX09oN21Ra2ZnYnpoTTlzYklpVDVQWkwwX0lpR3k4aThGRFRLRlY1YUJBOHVjRnpzNExHaU9nakRtTEFv?oc=5",
-   "published": "2026-12-18T04:00+08:00",
-   "expires": null,
-   "extra": "Yahoo",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "233cc32fdaed077c",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局推課程 打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdzcyOFE3UVRuV0hnVUloQ0ZjX3FqT1JuWHlHbmRKX091NngxODQtZXVEQ1Q5TDdmZDJyMDBQTW02QVRIcHJuQUpuTERabzlhVk93bXhKSko0QXMxanBmRVo2S1pPUGM5RE16VTByQk0tQm9hVzlXVXFjLXhwTzBRX09GMjFpM1FkX1VmU0ZhLVplTmctWHBZRkFubGd5UUM5S3c2bHhfdHVIWVJSNXAtQnNGSFVDWjBiT3NfOWhQT0ZYSlFKYmozYTZMQlgwbksySGxsVDNBYldxbEtla2ZBOEVPcHN3a1I3cUlRNUN6eGlsd3NrQmZCZF9Fa3F6aC1fRGln?oc=5",
-   "published": "2026-12-18T02:32+08:00",
-   "expires": null,
-   "extra": "信報網站",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "5b5b783b8795edf5",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局推課程 打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
-   "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNLXdFQnFfNmRjbDU2QUlMWWFsNFNxcExRTzd2U1R3cEsyRzBlcUxNMlo2SW52X21oRklCRjBIUWc1X05vamRubDFVSXBiYmRObkJNOVBWNzFKT2ZveFNxY0pnZWF5YXZhUm00UXI0dndrTTZSZW5lWnpBbmpQbkZvUWtVMklRa0FHemVQNXRsaTFHZEdkSzBoVHRuV3lWcVo1Z0tZT2k5SXcxd2pod1VNTUZpRkhxSkc0RHVNam1JNE5FUmduTktqc0ZCUVBjSFpsZl9DRy16ek9tNWxhcWttLXpVNWVwd1M1R0pydERkd3p3b25way1LQ3hHRU91YkZ2UmRsQUNTY1JVMDYxcXRJZ0k0dE9KZ1lYTjVFaG1lNG00emlhQXJ3Zkg5aE0zMVdDdHBCaVoxd012YkZjWUdES1FTNThtQmFabXRpSHBVNC1NajJQSXNnMm9XVEJEcTloSlNZaC1DdlVNZVE?oc=5",
-   "published": "2026-12-18T02:32+08:00",
-   "expires": null,
-   "extra": "信報網站",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "7665362ec730aa6d",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局推課程 打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNDNqYUktVVBiVkthMlNGYTRRS2NTc3pNY3NyTTZBVGRlbzRrTlFweE9CQVVmSDktaVE4U2p0YTNGNWRteDZqOC1xdm9RenoyMmt1bnNrdnlSa2ozeUJjRi15andJV0huZlZnWERpZUF3cEVvR1FZQ1VMMUp5TTRJU3BkdUlDeG5Za3BreXBldV9aY0NhMi1lM1lJcENILS1xRHhKczF2MmIyM21tUWRJUUZjVkFKS3FBSFZGV2xseTJNaWcwUnpxY0g5ME5mYm13WDJhem1fX0dtZUVkeE9sdF9PcGd1Qmp6cXFqbXo2cjZ1WlZ3Y0sxU1pxN0ZIQTN2SFVHaA?oc=5",
-   "published": "2026-12-18T02:31+08:00",
-   "expires": null,
-   "extra": "信報網站",
    "src": "中文課程/講座"
   },
   {
