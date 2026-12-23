@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:59+08:00",
+ "updated": "2026-12-23T13:54+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 34
+   "count": 43
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 22
+   "count": 21
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 13
+   "count": 12
   },
   "PTT 禮券板": {
    "ok": true,
@@ -28,15 +28,87 @@
  },
  "items": [
   {
+   "id": "607e527e872a67a1",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning Mastery: From Basics to Advanced Techniques",
+   "url": "https://www.discudemy.com/machine-learning/machine-learning-ml-mlops-data-science-model-deployment",
+   "published": "2026-12-23T13:54+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9825fc66ff3001f1",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AB-620 : Microsoft Copilot Studio & Power Automate Exam Prep",
+   "url": "https://www.discudemy.com/business/ab-620-microsoft-copilot-studio-power-automate-exam-prep",
+   "published": "2026-12-23T13:54+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "a7ab6bb4ce543ba4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Made Simple for Kids: Fun Learning with Technology",
+   "url": "https://www.discudemy.com/machine-learning/ai-made-simple-for-kids",
+   "published": "2026-12-23T13:54+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "634bdadd4fa97fd0",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI in 60 Minutes: What Every Leader Should Know",
+   "url": "https://www.discudemy.com/business/ai-in-60-minutes",
+   "published": "2026-12-23T13:54+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
    "id": "6a5e20ba20bf4958",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
    "title": "10.1吋平板Moto Pad 60 Lite特價5576元支援Dolby Atmos、9.5小時續航力、追劇用剛好#motorola (255051)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVmpEZFRZNDY0VnB2ZjZkdkI5MEhUV3pfc0NyMjZfbnRhZVRyUjU5TGZDUGFOeDJvNTk4TEVPQzZacmlGVGprNDdxekFzQQ?oc=5",
-   "published": "2026-12-23T00:46+08:00",
+   "published": "2026-12-23T12:45+08:00",
    "expires": null,
    "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "d72bd0657cd38f9f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Sony入耳式降噪耳機WF-C710N特價2490元再送100元商品卡 環境聲模式可調整通透度、續航力30小時",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtOFQ5NnhscGlaSFdWdmh3ZVM4Zmhnc3NqVzU3b3VaWWNYc3RLMDVILU5mcVJ5U1ZHVXlBenpxbVc0Q1ZDdEt4VnI2RmZ1Zw?oc=5",
+   "published": "2026-12-23T12:42+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "aa52a4d3dbf06bb0",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Lisen 飛機手機支架省10美元！美國亞馬遜特價15美元！",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80SGlDSV9rT2twdGhGdEVhY0ZqRHBzNXBkZlQ1UDctVlpMOU1DbW84V3dHVURWMzFubXRJenc2UWt6OURETFAtcXdUMXk?oc=5",
+   "published": "2026-12-23T03:26+08:00",
+   "expires": null,
+   "extra": "JUKSY 街星",
    "src": "新聞：3C"
   },
   {
@@ -358,22 +430,10 @@
    "tag": "AI",
    "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-23T00:35+08:00",
+   "published": "2026-12-23T00:39+08:00",
    "expires": null,
    "extra": "UHK 港生活",
    "src": "中文課程/講座"
-  },
-  {
-   "id": "d72bd0657cd38f9f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Sony入耳式降噪耳機WF-C710N特價2490元再送100元商品卡 環境聲模式可調整通透度、續航力30小時",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtOFQ5NnhscGlaSFdWdmh3ZVM4Zmhnc3NqVzU3b3VaWWNYc3RLMDVILU5mcVJ5U1ZHVXlBenpxbVc0Q1ZDdEt4VnI2RmZ1Zw?oc=5",
-   "published": "2026-12-22T17:14+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "04d9e9a43a3181c3",
@@ -950,6 +1010,18 @@
    "expires": null,
    "extra": "LIFE 生活網",
    "src": "新聞：3C"
+  },
+  {
+   "id": "0e5de129c44ce30e",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中大免費腦健康評估｜AI視網膜＋認知測試，2700名額 60-80歲2027年1月起報名（即睇詳情）",
+   "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOQi00NExhY2tTS2I5Q0k0ZVRIZTAwM2lLRE5KR2d6MFJUSXliN1NKSHVaM1JxSzhZMDNmeVR0MmNiWnVmQThXTm5WbUc5TEk2VzNVRVhfM254UmFhbmVmR3pRb0JyRU5ObnRCUk5ZLWRnSHNiMV9IZWpXT2prSVE1blY1TnBTLUtqQVA0NXZaNnI4THllV3c4eXlRcTRCNmJzNkF2TVpibTdNd3BDYXZuLW9GS0FmcVlqMk9PSnVQdWdEMC1ob3VsNlNScE92VzRlcmFMLWlMb3BCVXgtRTQxZkNLMlRlT0RBdUZqcnFEZGlHMDZqYjdkYlRZM1B5NnZqMVYwWGVUYzByUEd5V3pxSDR5bVh3amdKQ25LTkt6Y3BoQnJ4UXF1WGdLV21JdlVOeEFnUDM4dWk0ZlZJUm9kNjUyWE81R2h0UkhCdTV0ZjEzYWhHQllUdEQ1akZFUFhpSTNLLXBOQXpWMXB3UHJVcV95dnNNcGhOTy12ZXVyODVTS1lZSm5nbzJ0MmNrX3VmbW9SRzR2TmhOMmtiUEdveEhWbnB3b1ZsSFFhNnVsSUtPcWJEcko4T3NWUG92djJpSWZhZWNFdGNlaW9MdWZYNktVTXVGS3NZWnF2QS1mMmFlQjBzVEdUQzdMU2gwSDVOVkJqdFpCQWRVX2NpamxPTU80bw?oc=5",
+   "published": "2026-12-21T17:14+08:00",
+   "expires": null,
+   "extra": "myTV SUPER",
+   "src": "中文課程/講座"
   },
   {
    "id": "f8c6fdbf484326fa",
@@ -1588,30 +1660,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "1f8f972723de0f8e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Financial Services: Introduction to ETFs",
-   "url": "https://www.discudemy.com/business/financial-services-introduction-to-etfs",
-   "published": "2026-12-18T13:13+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "921a687bb457c542",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
-   "url": "https://www.discudemy.com/development-tools/ai-agents-copilot-studio-azure-foundry-microsoft-foundry",
-   "published": "2026-12-18T13:13+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "48f70f10dd50f22f",
    "source": "新聞",
    "category": "優惠",
@@ -1622,30 +1670,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "9511104971aad7de",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "僱員再培訓局推課程｜打工仔免費學AI 夥騰訊提供培訓 聚焦職場實務應用",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQR0p6Y2p3d2l0SkFhYmNNQXlkOTRVejBEeURGVXkzRXFYR3hfUmR1VDNuWjlCVFhMQVgtWXR6R3AtQThweGRVRk9sRXE5UnhOSzh6Rl94TGd5N0pMZVN4TzVhM29wMU5JMG93ZXlDZ2tHNlh0UkJpRnpCTzIzM1hVaWVvZ3hJRFQ0MVE4U29nQTVjUXFORjZ0VWxIY1V1dzhKZWhfV1hIM1FnZmloaXE4SzhiakNtMU82YzZZdkVPZGUyXzVSZm5ISUxzc1BoNDFZYUV3REVTczB5TXVGV3IzUTJsR092Q3c5Q3dIcVBQTkZIWnJQQ2VNZy16T1RDOUR6cVYtQ1JMSnZlMDBjMUFDZjBRamV2TE4xS1hjSTZUUlRBQUxmaElqN1VaWXlnRnoxSGNxU3duS2VIYzQ1Y0ZCVkdna1JqWUpvX0psWG1iZkZxOG9Wd3d2TFRkZVRIVkEtcnhYWnNBTEVKbzk4MHVxTk1jVEt3QQ?oc=5",
-   "published": "2026-12-18T10:24+08:00",
-   "expires": null,
-   "extra": "EJ Tech",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "2851083f16fc0596",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "再培訓局將推AI免費課程 首階段針對較少接觸AI市民",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQblNCSDhpTnBjalJTOGlXekE5cDd6SFpGcEU0QVZHXzhnVmpiWjlwUUFBZTVvVEtONTFRZXh0OXhYMm5aV0VJNmhuNjVtOU0zZm40bHAtS3lnYlhyUC1sUHRhMTF2SWEyclZfLWN4b2VFYXNmaERlZkdXNFRBQ0lSTVBldnNEc1d1bjF4YVROak1NMTNKSkhsNzZUS0hIS1hTakE5eWc2Ql9tbC1qTUI0SzZmT0lWSnhQeUdGY1BVbTYwc0c0YnY3dll0MThndnhiamdYT2dCczN4RENveWJlRDZadDhvUGVuVE5HMzBGNzdwbWNheTNFVF81SEZHeXl1bGlJUExGVVpoZXhYam9pelNvVUFxNElrblp5S2tpcl9VX0o1TlN2Q1FHS1NaWEI4NlVjNXJ5SXlDZVpzYjd1U2NoNVhwQmpw?oc=5",
-   "published": "2026-12-18T09:11+08:00",
-   "expires": null,
-   "extra": "TVB",
-   "src": "中文課程/講座"
   },
   {
    "id": "dce5ea4aa4df9793",
@@ -2510,30 +2534,6 @@
    "expires": null,
    "extra": "卡優新聞網",
    "src": "新聞：3C"
-  },
-  {
-   "id": "8398f595d918cd2a",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12 優惠登場！PS5 光碟版下殺9,999 元、Switch 2 主機低於1 折，刷卡最高回饋28% 蝦幣",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zR0pRVng4X2xYSDVIUHlFQV9DMHJ3aGQ3cm42MDE3VGpyNVFXUmRqUkdHVnhGdXhkSllNNHRweHlodnlxR052ZTJxczhCVTY4R2FYTndlX0FSMnRuN1h2SmVuZUlwSF9uQ3R2Q0tUbS16Y1Awek1zQlNYNk5EcDg?oc=5",
-   "published": "2026-12-09T12:30+08:00",
-   "expires": null,
-   "extra": "T客邦",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "e1af5a1ee1a7f308",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12限量價揭曉　PS5午夜9,999元、Switch 2下午1,212元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4ZkV0VEVCTGRZdVdELUxLSE5DOHVNeHl1UXZXdENkSlA2VDlEUExTMW1UQ29JUnFKSDJmSndDOTRMaDV0ZWNhYS1yLXrSAUxBVV95cUxQOGZFdFRFQkxkWXVXRC1MS0hOQzh1TXh5dVF2V3RDZEpQNlQ5RFBMUzFtVENvSVJxSkgyZkp3Qzk0TGg1dGVjYWEtci16?oc=5",
-   "published": "2026-12-09T09:45+08:00",
-   "expires": null,
-   "extra": "立報傳媒",
-   "src": "新聞：蝦皮"
   }
  ]
 }
