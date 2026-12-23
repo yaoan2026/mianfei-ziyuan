@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T21:39+08:00",
+ "updated": "2026-12-24T04:38+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 48
+   "count": 42
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 0
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 11
+   "count": 9
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,54 @@
   }
  },
  "items": [
+  {
+   "id": "5b6e105a3ec24171",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "YOLOv11 : Complete Machine Learning Project From Scratch",
+   "url": "https://www.discudemy.com/machine-learning/yolov11-complete-machine-learning-project-from-scratch",
+   "published": "2026-12-24T04:38+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c6bf730e964559b9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI For Human Resources: AI For Human Resources Pros",
+   "url": "https://www.discudemy.com/business/ai-for-human-resources-claude-for-human-resources-teams-a-z",
+   "published": "2026-12-24T04:38+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "40a2f9db59e0631d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI -Ethics, Governance & Other Considerations for Businesses",
+   "url": "https://www.discudemy.com/business/ai-ethics-governance-other-considerations-for-businesses",
+   "published": "2026-12-24T04:38+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "092711425c09e83c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Investing in Africa - Key factors for Investors to consider",
+   "url": "https://www.discudemy.com/business/investing-in-africa-key-factors-for-investors-to-consider",
+   "published": "2026-12-24T04:38+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "7cc4688b919603ac",
    "source": "Udemy",
@@ -568,6 +616,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "cb8cda9ecdc7d0e0",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮 3C 家電超級品牌日：整點 5 折券、3C 專屬券與信用卡優惠完整攻略",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zNzdib0FSTC1jUWt6RHNOU2pFVm1GX0NBVk1KR0E3RXROcUc1MXFuM0ZPeE9ra3czUVNVc01aYjdWTnA1NzRsQkZ5OXZaY1R2UmtIandTMDJiQmNzSUHSAWNBVV95cUxPaFBSVmE3VGcwYjN4cXlRNFM5Q1pVakJuYkRIVUxhamJKNTh1anhaZ2xfc0pHb0dnVnc4d2ktWUtVSmxfRW9rNDdpMTBCdzVZVHRPSzdsVWVUWG5NVGo5RmdxU1U?oc=5",
+   "published": "2026-12-23T19:59+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：3C"
+  },
+  {
    "id": "8aefd08c6c4e67fb",
    "source": "新聞",
    "category": "優惠",
@@ -580,6 +640,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "c2d96dc6bd967e0b",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮商城狂購節完整攻略：全站優惠、蝦幣、免運、銀行券與品牌神券一次看",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wTFExRTNwdXFIdVB3Ymd2aXFzV0xMMm9sc3FsWloxYzZGTmtKcDlUc01oMXpJYzFNclRpNzBYVkpCNFc5NDBpUkNNMnktNzNvUEtZb3dXR2xQekNyY1HSAWNBVV95cUxOU3dpX1NXVGVmaGViWDhVeUR0ZHJlaTVRdTNoVUJVRi1NNlZ1SkN6ZkJRZUw2SE1nQnp4WlMtMmJIM2dwc3cxODAyNjY5amhrZWUwM0pDUU1ZbUJGUlBkUURvU3c?oc=5",
+   "published": "2026-12-23T18:48+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：3C"
+  },
+  {
    "id": "6a5e20ba20bf4958",
    "source": "新聞",
    "category": "優惠",
@@ -587,18 +659,6 @@
    "title": "10.1吋平板Moto Pad 60 Lite特價5576元支援Dolby Atmos、9.5小時續航力、追劇用剛好#motorola (255051)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVmpEZFRZNDY0VnB2ZjZkdkI5MEhUV3pfc0NyMjZfbnRhZVRyUjU5TGZDUGFOeDJvNTk4TEVPQzZacmlGVGprNDdxekFzQQ?oc=5",
    "published": "2026-12-23T18:45+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "d72bd0657cd38f9f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Sony入耳式降噪耳機WF-C710N特價2490元再送100元商品卡 環境聲模式可調整通透度、續航力30小時",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtOFQ5NnhscGlaSFdWdmh3ZVM4Zmhnc3NqVzU3b3VaWWNYc3RLMDVILU5mcVJ5U1ZHVXlBenpxbVc0Q1ZDdEt4VnI2RmZ1Zw?oc=5",
-   "published": "2026-12-23T18:41+08:00",
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
@@ -994,7 +1054,7 @@
    "tag": "AI",
    "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-23T00:40+08:00",
+   "published": "2026-12-23T00:41+08:00",
    "expires": null,
    "extra": "UHK 港生活",
    "src": "中文課程/講座"
@@ -1010,6 +1070,18 @@
    "expires": null,
    "extra": "Facebook",
    "src": "中文課程/講座"
+  },
+  {
+   "id": "d72bd0657cd38f9f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Sony入耳式降噪耳機WF-C710N特價2490元再送100元商品卡 環境聲模式可調整通透度、續航力30小時",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtOFQ5NnhscGlaSFdWdmh3ZVM4Zmhnc3NqVzU3b3VaWWNYc3RLMDVILU5mcVJ5U1ZHVXlBenpxbVc0Q1ZDdEt4VnI2RmZ1Zw?oc=5",
+   "published": "2026-12-22T17:14+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
   },
   {
    "id": "04d9e9a43a3181c3",
@@ -1084,6 +1156,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "9952771893b1db7c",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤年末優惠登場 冷氣冰箱汰舊換新最高省萬元",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ21nUkoyd3lIalVSUnlyQzcxNDNEUzlYWjVrZF9fZ0NreUxMQUdDY0dvbnpBREh1QzNNbUFLVGszVVpIYmc2NmRzLTdrS3U0VkVPakxSQUlnVW95ak9MOEp6cDBMSS1qeGJqbWhYNUhsMDdrcWxYRlBuLTN3TXpNcUxJRWhCbFU?oc=5",
+   "published": "2026-12-22T06:23+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
+  {
    "id": "0b5a2fb5858cf11d",
    "source": "新聞",
    "category": "優惠",
@@ -1093,18 +1177,6 @@
    "published": "2026-12-22T02:17+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "9952771893b1db7c",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "燦坤年末優惠登場 冷氣冰箱汰舊換新最高省萬元",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ21nUkoyd3lIalVSUnlyQzcxNDNEUzlYWjVrZF9fZ0NreUxMQUdDY0dvbnpBREh1QzNNbUFLVGszVVpIYmc2NmRzLTdrS3U0VkVPakxSQUlnVW95ak9MOEp6cDBMSS1qeGJqbWhYNUhsMDdrcWxYRlBuLTN3TXpNcUxJRWhCbFU?oc=5",
-   "published": "2026-12-22T00:46+08:00",
-   "expires": null,
-   "extra": "PChome Online 新聞",
    "src": "新聞：3C"
   },
   {
@@ -2006,54 +2078,6 @@
    "expires": null,
    "extra": "香港01",
    "src": "中文課程/講座"
-  },
-  {
-   "id": "421a4c90acb38057",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete 5+ Machine Learning Projects From Scratch",
-   "url": "https://www.discudemy.com/machine-learning/real-world-5-deep-learning-projects-complete-course",
-   "published": "2026-12-19T03:44+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3b806826b631c2d9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Certified Infra AI Expert: End-to-End GPU-Accelerated AI",
-   "url": "https://www.discudemy.com/development-tools/certified-nvidia-ai-expert",
-   "published": "2026-12-19T03:44+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bdf1adecdb9950fb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
-   "url": "https://www.discudemy.com/machine-learning/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations",
-   "published": "2026-12-19T03:44+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f0f847f3723d2e83",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "School of AI Certified Solutions Architect (Associate)",
-   "url": "https://www.discudemy.com/aws/school-of-ai-certified-solutions-architect-associate",
-   "published": "2026-12-19T03:44+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "eaff7d3f320aab4b",
@@ -2977,30 +3001,6 @@
    "published": "2026-12-10T06:00+08:00",
    "expires": null,
    "extra": "食尚玩家",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "915eb598562bafd8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12夯品12元起momo電玩贈經典遊戲- 消費新聞",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXp5Wk9KQ0t6d1Vid21McWZ4R3UtS2FZc1k4LUpuQUw3cDloS0lzY3pRSE80T3ozSU5iaXM0VXNSRzZucGlOZmp4dGlsZHRDbmZrOUthcm5ZSS1BdkhkSEg4Q1o0eC1sZmZRV1cydVFPaFFDb0p1MFlVWVFwX3NVVnlrR01zWXBq?oc=5",
-   "published": "2026-12-10T02:45+08:00",
-   "expires": null,
-   "extra": "PChome Online 新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "d53ceadd069ee4d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮12月11日起調漲免運專案服務費！抽成6%升6.5%、每單60元變65元，3方案一次看！",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiRGNBc1luT3psdXFUdjV5Y0tiYXJvVE5aUmhxc09QQy1Zb3ZoZFI0R0JCbXpCN05rSGNvN1pBTHdXa1lua1A4MkZFNHg?oc=5",
-   "published": "2026-12-10T00:25+08:00",
-   "expires": null,
-   "extra": "JUKSY 街星",
    "src": "新聞：蝦皮"
   }
  ]
