@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T04:38+08:00",
+ "updated": "2026-12-24T09:24+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 42
+   "count": 27
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 20
+   "count": 18
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 7
   },
   "PTT 禮券板": {
    "ok": true,
@@ -28,11 +28,23 @@
  },
  "items": [
   {
+   "id": "05f2e88c5ce58f15",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Generative AI for CEOs: Lead It From the Top, 120+ Tools",
+   "url": "https://www.discudemy.com/business/ceos-hr-toolkit-2025-hiring-onboarding-and-strategy",
+   "published": "2026-12-24T09:24+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
    "id": "5b6e105a3ec24171",
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "YOLOv11 : Complete Machine Learning Project From Scratch",
+   "title": "YOLOv11 : Complete Machine Learning Project For Experts",
    "url": "https://www.discudemy.com/machine-learning/yolov11-complete-machine-learning-project-from-scratch",
    "published": "2026-12-24T04:38+08:00",
    "expires": null,
@@ -272,7 +284,7 @@
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "DALL-E 101: A Comprehensive Guide to Creating Art with AI",
+   "title": "DALL-E for Beginners: Learn to Create Art with AI",
    "url": "https://www.discudemy.com/machine-learning/dall-e-101-a-comprehensive-guide-to-creating-art-with-ai",
    "published": "2026-12-23T21:39+08:00",
    "expires": null,
@@ -332,7 +344,7 @@
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "ChatGPT, DeepSeek, Grok and 30+ More AI Marketing Assistants",
+   "title": "Claude, ChatGPT, Grok and 30+ More AI Marketing Assistants",
    "url": "https://www.discudemy.com/marketing/chatgpt-digital-marketing",
    "published": "2026-12-23T21:39+08:00",
    "expires": null,
@@ -500,7 +512,7 @@
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "The Ultimate Gamma Guide: Master AI Presentation Creation",
+   "title": "AI Presentation Creation with Gamma for Beginners",
    "url": "https://www.discudemy.com/business/the-ultimate-gamma-guide-master-ai-presentation-creation",
    "published": "2026-12-23T21:39+08:00",
    "expires": null,
@@ -811,8 +823,8 @@
    "id": "a768e9ed103f68a3",
    "source": "Udemy",
    "category": "課程",
-   "tag": "AI/股票",
-   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "tag": "AI",
+   "title": "ChatGPT for Business Analysts",
    "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-aec",
    "published": "2026-12-23T00:42+08:00",
    "expires": null,
@@ -2990,18 +3002,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "558a58379d79d002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "雙12電商優惠快搶！蝦皮1.2折券、PChome現折1212元，樂天、momo也有活動",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUTZPa0otRFhibEsydkdTQlVEMnBncFBiSFVPSFE4T0JEWUFiNTZuUnRqRl9NYm5pcVRYdVFoUmx6SGV5Ylg0YmltM1pSOXoxdUlJ?oc=5",
-   "published": "2026-12-10T06:00+08:00",
-   "expires": null,
-   "extra": "食尚玩家",
-   "src": "新聞：蝦皮"
   }
  ]
 }
