@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T09:24+08:00",
+ "updated": "2026-12-24T18:13+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 27
+   "count": 26
   },
   "中文課程/講座": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 3
+   "count": 1
   },
   "新聞：蝦皮": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 7
+   "count": 8
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,126 @@
   }
  },
  "items": [
+  {
+   "id": "220d24e9f1e9c6c6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Managing Gen Z Employees with AI: HR Course, 460+ Tools",
+   "url": "https://www.discudemy.com/business/managing-gen-z-employees-with-ai-hr-course-en",
+   "published": "2026-12-24T18:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "00497168600f1da6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Strategic Thinking & AI Fluency",
+   "url": "https://www.discudemy.com/business/strategic-thinking-ai-fluency",
+   "published": "2026-12-24T18:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "82cfc359eb4d22c8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Governance & Ethics for HR Professionals",
+   "url": "https://www.discudemy.com/business/ai-governance-ethics-for-hr-professionals",
+   "published": "2026-12-24T18:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b4a285dc9f60aec5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Directing the Machines: The Agentic-Era Skill Stack",
+   "url": "https://www.discudemy.com/personal-development/directing-the-machines-the-agentic-era-skill-stack",
+   "published": "2026-12-24T18:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "20cc9786cb5b2be5",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Shadow AI Governance: Practical Implementation Guide",
+   "url": "https://www.discudemy.com/business/shadow-ai-governance-practical-implementation-guide",
+   "published": "2026-12-24T18:13+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "71bdae9c4115f4c9",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "宏碁推出27吋4K 160Hz電競螢幕！Predator XB273K V7首賣優惠價9千有找",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55Ry1XZkFSYVV6OHpyOVJPMlgyWjYwNTRjSkdVbGlXWFZqZjVrX0hEVTlhT0ViOXI3aS1FOUk4X2NqSkxrWHVVVkdXQXdHQ2t6ZVZXYlF2azU?oc=5",
+   "published": "2026-12-24T16:19+08:00",
+   "expires": null,
+   "extra": "SOGI 手機王",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-24T15:06+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
+  },
+  {
+   "id": "060785b31a1400ff",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "任天堂Switch 2 Pro控制器特價2050元 可喚醒NS2主機且有GL與GR鍵 #喚醒主機 (255122)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BWFFDVDhMREE5anJNaUZCNDA2a3VSclJxdlpnTHhGWHB4NmtMX1l2X1dzWWtEWVRxajIzV1U2Q3owMXU5aFAyZ0VFMXFpZw?oc=5",
+   "published": "2026-12-24T14:50+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "f95ae20a58012ec7",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "512GB大容量手機免萬元HTC U24 Pro跳水價9111元搭12GB記憶體、6.8吋3D曲面螢幕#導購推薦(255118)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vdkNuS1RIM09JWjVoR3VzTXVWRVdsTkhjY1B6VUpvNDQ1MEV6TGNYZm5hdnFJd0xDb0Roc0ZiMnVWX285SE9GT0c0YzNUUQ?oc=5",
+   "published": "2026-12-24T13:29+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "ff14b34bb8c1ac0a",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中西醫合璧防失智！黃大仙祠免費講座拆解認知障礙症享中醫義診及AI腦篩查- 健康快活誌",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfSDNrTkJmUHM0dzBiOE1WclBRb0tieUxqaGtGbkQ0SzRDdzRTcWZPOEQtRnV4Ym5qdHAzcTI1MU1GZk5oWU12NmNkSVVMZi1DNFNMVHIyaHhoVl9vLTltSXZCX2tVY2JrVER6blI2MkQtci1IX0tj?oc=5",
+   "published": "2026-12-24T10:00+08:00",
+   "expires": null,
+   "extra": "香港文匯報",
+   "src": "中文課程/講座"
+  },
   {
    "id": "05f2e88c5ce58f15",
    "source": "Udemy",
@@ -1060,18 +1180,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "bcb1f4b0353efb87",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-23T00:41+08:00",
-   "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "40741f8edcbaa5c5",
    "source": "中文課程/講座",
    "category": "課程",
@@ -2044,18 +2152,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "2d00dab7631723c5",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Hands-On ChatGPT AI: Build AI Powered Tools and Workflows",
-   "url": "https://www.discudemy.com/machine-learning/hands-on-chatgpt-ai-build-ai-powered-tools-and-workflows",
-   "published": "2026-12-19T17:06+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "cc84fc91b6937002",
    "source": "新聞",
    "category": "優惠",
@@ -2078,18 +2174,6 @@
    "expires": null,
    "extra": "LINE TODAY",
    "src": "新聞：3C"
-  },
-  {
-   "id": "847aae0b3ee277a3",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "騰訊夥僱員再培訓局推「AI技能提升計劃」 免費助全港打工仔轉型",
-   "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQVG9wU0JBc2lhTW1JemMtWElGSXRGZk1NbE55QjY0OFpHbWtMUFNIQXk3ZGFMYmRWal82VFBBWW91VF9CcXB3UDQyRkY5WURPQTJiNEtaZTV6MWs4NHV1Y3U4Zl92NFdRNnE0UlNUNjZqcDEtdFhvZzRiVjU2QWp0VkFkOVN0bnZFTG5wMkxsRDdINDFUa0drcUdEUWw3Mmhsa0tpZW80TExqOERlQXp1VC1IZGcwMEVRQVV6UUlUcWRtYzd1TDB4eFF4bTNHd3RKaWJNUjlJd1NNaVlhcjdOdm1RWmVZa0JRaVBUU0t1bGc5WXlZNF9xQloxMmVudTdMdFhseWVZYjNheTN5ZWlHVUpJWnk3dV9BdWl4akdpV3phc3BXZy1Od1laM3hmSXd6Qk5HMVhzc1h2RHRoR1hjRjlWWHdBZzhOYmU0U3p2bEtOb2xQcVh6c2RBZlZqM1VZYXVGRFJ4Y0swRHFkSFMzTHJDSkpleFl6c2F4XzFoWmYzSFVLVEp0cmtxN0tjdTVzWFBrUHBCMWx5Sm1USHQ0bTZMWU42QmtDcFB2czQ2ZEtRRHc?oc=5",
-   "published": "2026-12-19T13:25+08:00",
-   "expires": null,
-   "extra": "香港01",
-   "src": "中文課程/講座"
   },
   {
    "id": "eaff7d3f320aab4b",
@@ -2951,54 +3035,6 @@
    "title": "NFC版小米手環10特價1212元 支援水下心率偵測與21天長續航力 #穿戴裝置 (254782)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MTThXVV9ONS1GekdBbjNZSFl5QjBPck9nNm9sY3NCZTZfX3dPeFg5d184emFnVGRCb0lTamZ1czZ2WUlvZ216Y21paFEwQQ?oc=5",
    "published": "2026-12-11T09:25+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "a6285d10f9bce318",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Sony前旗艦WF-1000XM5降噪耳機出清價5312元支援主動降噪與環境聲模式、晚買享折扣#導購推薦(254766)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTeE5tTENkeEU4dXJTQTBiUnRwS05mZGItMkZ2RGFULTRpd05nSWUwaEhwZkNLYXBfRnNmeGJCVGIzYkFJNTZ5cERNaUlSdw?oc=5",
-   "published": "2026-12-10T16:09+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "904f49407af95f31",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "小米磁吸超薄行動電源5000 7.5W免領券折400元厚度8.7mm、鋁合金外殼、支援雙裝置同時充電#導購推薦(254756)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sbUlITDNQdkJpUWFuR0lwM1pMd1dQNi00UkFpUHVwRzJycklZajZ4S3dmOV9FRjlhN1NwQWo5NFpvWHZodl9MR1A0Mk1ZZw?oc=5",
-   "published": "2026-12-10T13:46+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "9a03654a9c4a51bc",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026 蝦皮雙 12 優惠攻略！免運券、折價券、1.2 折神券、iPhone 18 Pro 搶購時間一次看",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LR3hwNDRaY3NSemFkbkNsVTY3bGpWaF9fVjB0WUdYbklnc1U3RzIzeWJHZWFJOGxJSFhQbGhVcXNUeVZZNGp3OFBaYWQ?oc=5",
-   "published": "2026-12-10T12:09+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "ac8ed0b8438fe130",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Xbox首款口袋型手把來了！Xbox Nano控制器只要1,599元，體積縮小超好帶，手機、平板、PC都能連。",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qVGZNTE9JZWRLUE9tNk9IdkNTNjI1VV9WZ1VGNDhuLVc5QXlHall0bm5XVVlkd0NLZTVKNGdIXzFOczVMb2NjS2V3S3huZw?oc=5",
-   "published": "2026-12-10T09:54+08:00",
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
