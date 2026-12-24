@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-24T18:13+08:00",
+ "updated": "2026-12-25T02:41+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 26
+   "count": 23
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 18
+   "count": 11
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
@@ -27,6 +27,42 @@
   }
  },
  "items": [
+  {
+   "id": "c0c6492cc148f503",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning Projects Course: Teachable Machine",
+   "url": "https://www.discudemy.com/machine-learning/complete-machine-learning-advanced-course-teachable-machine",
+   "published": "2026-12-25T02:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "cbb97598c2908aa5",
+   "source": "PTT Lifeismoney",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "[情報] 蝦皮12/25加碼領5蝦幣",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798128954.A.972.html",
+   "published": "2026-12-25T00:15+08:00",
+   "expires": null,
+   "extra": "",
+   "src": "PTT 省錢板"
+  },
+  {
+   "id": "2f1ed79d8a664cc0",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮1225商城狂購節攻略｜25%蝦幣幾點搶？$11折$10、買多少用哪張一次看",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JZHdjVUtPLWxPMzg0cEFfbjFTb0R5YjlOSXdZMlU3SENkQlhoSW8wWGs2NS14Zm84N0h0NnpTaXJYNkpjdGNnaWI1X3dVeWp2Z2RVYm1ieGJ1N0ljT2fSAWNBVV95cUxQWUFGTkE0S08wSlpSY3lsRGR0ZkJ5ZWlkbHJBbTdzWmFpbVlMWGlmM2pqcmN4QWtONU1VVnVSWTVqY0VncDNDZENOb1dnOXNhWXhydzFVMEgzZEpWS1psWUxLZUk?oc=5",
+   "published": "2026-12-24T19:02+08:00",
+   "expires": null,
+   "extra": "vocus",
+   "src": "新聞：蝦皮"
+  },
   {
    "id": "220d24e9f1e9c6c6",
    "source": "Udemy",
@@ -94,22 +130,10 @@
    "tag": "3C",
    "title": "宏碁推出27吋4K 160Hz電競螢幕！Predator XB273K V7首賣優惠價9千有找",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55Ry1XZkFSYVV6OHpyOVJPMlgyWjYwNTRjSkdVbGlXWFZqZjVrX0hEVTlhT0ViOXI3aS1FOUk4X2NqSkxrWHVVVkdXQXdHQ2t6ZVZXYlF2azU?oc=5",
-   "published": "2026-12-24T16:19+08:00",
+   "published": "2026-12-24T16:20+08:00",
    "expires": null,
    "extra": "SOGI 手機王",
    "src": "新聞：3C"
-  },
-  {
-   "id": "bcb1f4b0353efb87",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
-   "published": "2026-12-24T15:06+08:00",
-   "expires": null,
-   "extra": "UHK 港生活",
-   "src": "中文課程/講座"
   },
   {
    "id": "060785b31a1400ff",
@@ -806,6 +830,18 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
+  },
+  {
+   "id": "bcb1f4b0353efb87",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "中文大學長者免費AI課程！60歲以上$0學人工智能兼大數據！ 附報名方法",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNT3RrUjVhenhweWVKNUhidHpKYjBQc3BsRUVxMmRDTTJWaERhaGRJZXFudjduNVdTNThHX01xMExCOHhVbEJZRlBKWFZWNUFuYVFfSzNBckVrMXlXZEZnYTYtSkg0NzJPSlBNS2cwTE1kclBobGw2WUlDX09Yclk1enBpY045TVFleUNsd0hKdWpsU21mQWxnSTJQdE5UeE92QmZxNFl3Mm9FeFNPYUlzWE5VaHVBenplQkVaRkVkdjFMTUVwb0lFejVBb1pmWXp5b3hGRmx5VThYNHp1ekc2RXRDZHFGRmtYUzdzcUpFazJNWThrTmtRenhjYVJXM1BHWHY4b19fNTUxUU9BaDFvT21GS29kdWQ1ZnhhQmN2ZUNxS3F6cktjOXZNeVN6eEc2?oc=5",
+   "published": "2026-12-23T16:00+08:00",
+   "expires": null,
+   "extra": "UHK 港生活",
+   "src": "中文課程/講座"
   },
   {
    "id": "607e527e872a67a1",
@@ -2138,18 +2174,6 @@
    "expires": null,
    "extra": "LINE TODAY",
    "src": "新聞：3C"
-  },
-  {
-   "id": "978dda7bb32d6e2e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "The Complete Beginner’s Guide to Prompt Engineering (2026)",
-   "url": "https://www.discudemy.com/business/the-complete-beginners-guide-to-prompt-engineering-2026",
-   "published": "2026-12-19T22:57+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "cc84fc91b6937002",
