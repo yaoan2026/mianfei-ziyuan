@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T09:16+08:00",
+ "updated": "2026-12-25T18:22+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 23
+   "count": 14
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 7
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -28,11 +28,143 @@
  },
  "items": [
   {
+   "id": "d064f873c31b46b3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The AI-Ready Manager: Lead Human-AI Teams at Work [EN]",
+   "url": "https://www.discudemy.com/business/chatgpt-for-hr",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6611c1284b4aa2c0",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Learning Design: Training That Adapts, 230+ Tools",
+   "url": "https://www.discudemy.com/business/gamification-in-hr-boost-engagement-recruitment-culture",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "6a6f301fc18dfe6e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Google Sheets for Business: Gemini AI, Formulas, 70+ Tools",
+   "url": "https://www.discudemy.com/office-productivity/chien-luoc-thuong-hieu-tuyen-dung-va-employer-branding-vi",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "845e5f70c508cf31",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Practical AI for Finance: Reports That Reconcile, 100+ Tools",
+   "url": "https://www.discudemy.com/business/financial-literacy-for-business-efficiency-driven-strategy",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "cd7e522cdd36f9d9",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude for Project Management: Cowork, Excel & Reporting",
+   "url": "https://www.discudemy.com/business/claude-for-project-management-cowork-excel-reporting",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "f2d9c55b8ce8bc72",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Model Risk Management: Validate, Monitor and Govern AI",
+   "url": "https://www.discudemy.com/business/ai-model-risk-management-validate-monitor-and-govern-ai",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5428352bbec8dafb",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The 3C’s to Become an AI-Ready Project Manager",
+   "url": "https://www.discudemy.com/3d-model/the-3cs-to-become-an-ai-ready-project-manager",
+   "published": "2026-12-25T18:22+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0a7b2da40be6544e",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Bose藍牙喇叭Soundlink Micro降到2690元具備IP67且耐摔耐衝擊、6小時續航力#出清(255146)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OC1Na0ludGlKOWxhbVVtaG9Ga1RhQXFvNG9ZYXFiUUt0aG82TERjcEN1V1lhQ0R1RE9fVkl2NzFYaHdBQ2syVjZFdGlnQQ?oc=5",
+   "published": "2026-12-25T16:15+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "3086994051ab33d5",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2026/12/11 蝦皮手續費新制實算｜免運方案避坑",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YQVVHa3JaNjhGQjBORk9zTHJxQlNPWWlvMWt5M1Jab1FDa2lCODlIZFh5SHdfNkZkSXBGWkVpeG1wOUZwWnNBbnh4ZUcxanVoaDNsVTFSZXpCQnQyQmfSAWNBVV95cUxOZm1MeFdjTUExVlp0OUtsOWkyVTdGREVBWjFfTTgwSVNZY2FnQk1NWTdqNUR4WnctODd1OVhqeXJYUXRRam4tb25tQUl1RDhzMlQyX1lhbGt0MzFZaEw1UU5GMXc?oc=5",
+   "published": "2026-12-25T14:46+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "f591085eccbcb748",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米手環9 Active便宜出清價549元 支援18天續航力、簡單好用的入門機 #導購推薦 (255140)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwbE05Wml1Wmh6Y2lfVmR0Mm1wYzJYNnQ4VWxhbFhqNnUtbWVjU1NOYXU5TlU4U3Z5eEdZcF9qT0RxYkp4M1Jndy1EdVIwQQ?oc=5",
+   "published": "2026-12-25T12:27+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e5fa588ca7a047cf",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
+   "published": "2026-12-25T09:19+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
    "id": "c0c6492cc148f503",
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "Machine Learning Projects Course: Teachable Machine",
+   "title": "Machine Learning Project Using : Google Teachable Machine",
    "url": "https://www.discudemy.com/machine-learning/complete-machine-learning-advanced-course-teachable-machine",
    "published": "2026-12-25T02:41+08:00",
    "expires": null,
@@ -184,6 +316,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "21c742573dfdc4c1",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Oral-B iO3 電動牙刷3,980元：三重壓力感應＋護齦模式值得換嗎？｜3C錢爸",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3elRpYXNERlJOdDNlblR1ZjhTQjNkaWlTaWZPUXpJZVlYc0dGMTNwMnlnWE03VmViRThkbktkVnowRzlkN1NaOHBJcVRHV0hEblJ1QkE3ckRpTW95b2fSAWNBVV95cUxNazZBSHRyRWtLUmxGaVJYa3VBMWdQZHZVWnViSnFFTHVlMGxMcWdONFl4b3hCNXpab2xveXNodGRkX3U5bGhjdGs0N0pSLWpZNDA1b29xVHpwYnNkRS1HbDVjSXc?oc=5",
+   "published": "2026-12-24T14:00+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：3C"
+  },
+  {
    "id": "f95ae20a58012ec7",
    "source": "新聞",
    "category": "優惠",
@@ -266,6 +410,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "98595108c239da5f",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "宏碁 4K 螢幕 Predator XB273K V7 開賣 年終優惠價 8,999 元",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXo3QzhkbnBXLUtGRXJtX3ZrRk5ubjhUOVFrempTYVBEbjVNb1VudGk3Q1JOX1c5alFoelh0QmR1VnhKNUxyNUwzcTdKZXI3OG90Sl9FWnBEOWIzTlNtTndMei1fM2dMdmRBV2xJc0NESDY1N1htc3pVem93ZUowcUVjQU1TVWs?oc=5",
+   "published": "2026-12-24T00:20+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
   },
   {
    "id": "7cc4688b919603ac",
@@ -2773,258 +2929,6 @@
    "published": "2026-12-11T20:15+08:00",
    "expires": null,
    "extra": "UDN",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "5cbcbc6449c598f8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12優惠！PS5不到萬元開搶　Switch 2限時下殺1212元",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kRnpaLUF0cVVlOUVnNzlENUMtVGdJS0pacl84bE1pV2lYSkgySUM4MjMwXzFQdm5lUmtOR0VaRXZINjZjc1Z1UzlXb1VpQUZaYXRXOGQ4WlFkQ3RQQnfSAUtBVV95cUxQM2Z6cVBKSTJ3bnFud0VDOWNvS3dVS1gyMFlzUnNGWldkc0hudGhGV2hzRkZPN0h2dDdtQlFESHJpNndxTkh1dkZKbWs?oc=5",
-   "published": "2026-12-11T17:55+08:00",
-   "expires": null,
-   "extra": "ETtoday新聞雲",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "b525cf0269b08c3c",
-   "source": "PTT Lifeismoney",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "[情報] 平台:小樹購 airpods pro 3 國泰卡友優惠",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796980438.A.FE2.html",
-   "published": "2026-12-11T17:13+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 省錢板"
-  },
-  {
-   "id": "7fc89b10aef24559",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "燦坤3C家電「一起幸福1212感謝祭」全館5折起",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zeHAtVWlwNVdvakdfZVVpT0I5TkVoaC11Q0NpdVhTc0Nra1FJcnZVWGlvT0ZFU3NjNFN2MXlLX2tVZUZyS0pxWlR3SHNydU9mWFE?oc=5",
-   "published": "2026-12-11T17:05+08:00",
-   "expires": null,
-   "extra": "中華新聞雲／中華日報",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "e0d3c1bbd9c970e4",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "年底網購再省一波 蝦皮加碼優惠 賣家搶攻節慶商機 | 產業動態 | 商情",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaHVySlFwLTFuTkMzbkNNUG1fSVNVN2oyQ2RJWFBBVGRWY0tNS0ViaUpNdVc3emw1TEJKWlgxS2t3Zk9wLXV3ZFNpa1BfcjJvQjRrNFRaYnZwZ28?oc=5",
-   "published": "2026-12-11T16:01+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "de8b45f3f5065a5e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "台南永華一店12月12日至13日舉辦燦坤3C耶誕市集 全館5折起滿額抽歐洲遊",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQb1pxNXo3TDNZMG9qN1ZTdFZHNXlhWmVtZU55NDZESTJ6d3FzZFpyZ24xcjZrM050MjgxbGR3dm9oZmstTDFJVDdUSHpwX1lVVHlMZnJxX3g3NDBfb0h2OXNBSi1vWEQ0VUlkMW5KVURHd1IyRHJDd3lhOGxsX0VUMzJyYTR5T1Nobnc4ejg0MjJGc3RndF92aGdUeWx1ZkVtSnVyWUxhNVRkZGFja0EzVVRLclJyWlUyR0FJaGlFTUJDbGxxMkRMY1N6VGpCdnY5cTBNRDV3Q1NfUHgzdWt5N0VLVlQ5LUVkdV9PYTk4TFIwTlpmRGZucEdXaDNCYXpJVnZBS0hJTUhpVzdfZDBwbTU4RVBFLTkwNklIUkFKUTNyZGU4NzJnRURSTlRzcWR0NGNScVhHa2I3ZHdVZUdYR0ctT3k?oc=5",
-   "published": "2026-12-11T15:57+08:00",
-   "expires": null,
-   "extra": "LIFE 生活網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "99cd2490a999ff07",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物12月加碼平台折價券拚優惠　強化AI經營工具助攻賣家業績成長",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JRUY0dkE4OWlKNVNNSklJWHc4TzFFX0dkQW5xaFU0YjhHLXlHRXpXMW9ZZHdlcE1HeUFtWFBZMzUxd3lrSHFrY19MdnNza3VKekdIV2xmZlljSllDcXU4dTJn0gFiQVVfeXFMTklFRjR2QTg5aUo1U01KSUlYdzhPMUVfR2RBbnFoVTRiOEcteUdFelcxb1lkd2VwTUd5QW1YUFkzNTF3eWtIcWtjX0x2c3NrdUp6R0hXbGZmWWNKWUNxdTh1Mmc?oc=5",
-   "published": "2026-12-11T14:25+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "d9f54686ee5ab69d",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "用券客單增三成、賣家業績年增55%！蝦皮歲末加碼平台券滿800折百",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tdFpONVJwTWFZTlBVb1BQTjVvZXRXYWdkdGQ3Wl9RRGpranA3bkFITXlZZUYwbzJMSGh5U3R3bUtKUHVFRW9PSWNYdU00akY0LVHSAVJBVV95cUxObXRaTjVScE1hWU5QVW9QUE41b2V0V2FnZHRkN1pfUURqa2pwN25BSE15WWVGMG8yTEhoeVN0d21LSlB1RUVvT0ljWHVNNGpGNC1R?oc=5",
-   "published": "2026-12-11T14:00+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "46ef8c91256e1248",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12折價券",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0diZkVhYjZrX3hOdXB0Um9mV0k2cm1MTTF4cnFIdzlTdk9xdV9sU1FuNGk3QzN4NnpZY2RJTUFIdk5yVEtaS3JIUVduclhDWUNzdURZeTBtNnNRUUpneTFkZTkxOUkxWnlzUWFUbk1aN3dJazlBc2hzckJLdkZ2S3NoZTdFZkpRclNCZVN5ZGY3dw?oc=5",
-   "published": "2026-12-11T13:05+08:00",
-   "expires": null,
-   "extra": "maygoddejia.com.tw",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "35fb0fc2a2a0183f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12滿800元折100元、商城滿千折200元，下午2點暫停隔日到貨",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jWFl5VjJJdlNKSVBCdUJRclEyR0dtMTR6ZGxpVjgzRTRocTQtS1ZBNEpYanBUUlRRYTh5ZC0zTHlPbXBHMXRMbzA2RjgyU0pJbXc?oc=5",
-   "published": "2026-12-11T13:05+08:00",
-   "expires": null,
-   "extra": "蕃新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "6567e7ba4ce6983e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮雙12滿800元折100元、商城滿千折200元，下午2點暫停隔日到貨",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QbjNuamFRUUtjZkR2ck9wVVB3YlpxTVYyeW5CbndQdVBKc24ydEpvbWpLdUZudm03S0VfM1RZOGhLT0Q1eDNrdGVhVQ?oc=5",
-   "published": "2026-12-11T13:05+08:00",
-   "expires": null,
-   "extra": "maygoddejia.com.tw",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "077bef1b1994714a",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮12月加碼優惠券刺激年末買氣 同步升級AI工具助攻賣家經營",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Hd2x3MTJpV21GZEVKMGV4NExnYndKVUtHUnVHM1lIemtaNlJqOWZub1AyOVFzVFFHVjVxX1V5d0oxSl9nU0dpSkN3RDV2SWJ2SENtRXdhcVdpci1GNDZYSnFZQm8tTVZ0R01RTzR3?oc=5",
-   "published": "2026-12-11T12:51+08:00",
-   "expires": null,
-   "extra": "中時新聞網",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "53714af2f98d340f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "6565 物聯- 蝦皮購物12月加碼平台折價券拚優惠強化AI經營工具助攻賣家業績成長- 股市爆料同學會",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uWVF3dWJINERvVjhJUDR4bFRvTFJ1cXhCRTkwTHRPdDZhMUxuTUI2UlNpTVphbVozMzYtbGMtLXRlQ0E3U2ZNVS14MF9YeWg3c2pCejZpbGg?oc=5",
-   "published": "2026-12-11T12:38+08:00",
-   "expires": null,
-   "extra": "CMoney",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "153c239c5320c37b",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Google Pixel 11 Pro XL大砍7000元新旗艦支援Hilight光效、30小時續航力、內建12GB記憶體#導購推薦(254795)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ITmRBa3dkQVpuWko5bGtFdlRsLTdrWHc4S3lReENjSEtydG5xUVI4WEc0N2xJa2ROT0gyY25MWl9YYUEyb3luZGszTGVFdw?oc=5",
-   "published": "2026-12-11T12:36+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "c3e6e9b448f95488",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "年底網購再省一波！蝦皮加碼優惠 賣家搶攻節慶商機",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10UnpfSnJrbWxNcllyc1RlZXlMTDJINGdEN2RJeWtGWXhSUjNScXN5dG5NRXBLTmE3SHdtT28xUGdsUQ?oc=5",
-   "published": "2026-12-11T12:34+08:00",
-   "expires": null,
-   "extra": "墨新聞-MORE News",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "57dcdb4a0561acb6",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "蝦皮購物12月加碼平台折價券拚優惠 強化AI經營工具助攻賣家業績成長",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rY3RfODBCcVNfanNsb3NMRkFsM1pEbFpEZGZyaGxVTThkSV9EQWJaWlFibmJaVmNWRWVpaGxaTlU3bFBNUWM5ZXNlSndrNzczbVAw0gFYQVVfeXFMTldhZTFscmRCMzZ0azN1bU9GRWREMmRmQTQ0dENIVklVbFpIY2tQaXJYZW9qOGZGdFN2c0FEYk1rYm16VUZGMVhFaG9kRmptZUVwaER6NUxqWg?oc=5",
-   "published": "2026-12-11T12:23+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "87e079b91a8be8fc",
-   "source": "PTT Lifeismoney",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "[情報] 蝦皮12.12優惠整理",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796961474.A.2E2.html",
-   "published": "2026-12-11T11:57+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 省錢板"
-  },
-  {
-   "id": "70fd36ac8f7cbc4d",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "降價4.6折！特價不到3000元再送贈品，SONY索尼LinkBuds Open 開放式真無線耳機推薦。",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3UmF2OG5sN3dYOGtjT0lLaUVwNFNaV1lQeEQyWE1xa1UxcUQtYk1ONEx4TDZGMUVUUHBMWGxlNUtvNjVQbVdiRXNxSDEzZw?oc=5",
-   "published": "2026-12-11T11:48+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "904db8610812bcdf",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12特價不到萬元，再送30W氮化鎵快充頭，KIOXIA鎧俠Exceria G2 2TB SSD推薦。",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95eVlValZQWUNxdUdVZE9QV19PODVZZHJUWlh1alhpOUQ0dHFmQlBzZVNDaVdkTWd3Zm5KZGZueWI0RlV0cVVIYkpzdVNIZw?oc=5",
-   "published": "2026-12-11T11:46+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "b0433b7044313fa2",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "【年底購物優惠分享】\n雙12、聖誕節、跨年接連到來，年底購物又能省一波啦！\n蝦皮購物12月加碼平台優惠，指定檔期祭出超省的全站折價券💰\n\n平台優惠不只讓消費者省荷包，也為賣家帶來更多商機！\n據蝦皮統計，今年促銷檔期使用平台折價券的訂單\n為賣家帶來的業績較去年同期成長55%，平均客單價也提升三成！\n\n蝦皮也持續升級AI客服、智慧商品上架等經營工具\n並投入AI培訓資源，協助賣家提升營運效率、拓展更多銷售商機",
-   "url": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxOSkFscjJMY0NSYXo5S2JGX3RDLWs5cUtmN2RvLWNNUV9YZUJ1aVlOb0NCTFNtRG1QSVNZMjVpVW5JWl9Ha0hNdGd2bzN6Rm1FVHhocGFHYkM4SjQ2VG8xRWhYYl9UdV9Qc0dTdmh1cXFOSHVwZmpWU25UeWdaeHZzWmFhQ0pNZFE3cFpjYTdCZWYyWEdaSU9iVXNUUVNqREFMNVZ0RlVDMjJDcG40TTRKREw2d1JRU085d2ZXeG1TYjhfSW5JNXcwT0lfY2VOUjEtbzdVX3FIb1pPb3RIZ3E2OWctbWtyRXdtbm5mUG1VdV83MEtxMFI3ZjdfY1lvNmpnZ09jaWdUWE1IMHlqZWdNcDFFaVFWcnZXZEFIbzZCYlZldWd2MmpjeFJmNjJ0b0RSREItVVhXZi16aDNHSDg4eFl6S2FjZjNfRVhfb0ZiV3p4ckVWUHY4alktQWdFU0llOFkyS1pPSjBWWHdOOW5NXzB2TWtCUnB0N3pDaW95ZEV6OGRnNEFsMHlpRlJPTEszNEp3STY4SHdrdlUwTF9fMXg3cmU4ejRSeE90VnJLMUozTzFrMmZRNUcteWRZX2htZXhUVzFhYTlaWDRTXzZTWk1aY0JaWTdOYWJHd0doOVkzUzd1WmhpR3FlREVMc1hVUHZ6RGRXR2xsYTFpZXctNUcwTGU3WDl2OWtkX0VEVDRfbDBOWVBBZmhGX1d3V0ZwbC15ejRQUHRxNllkaklydXAxdWE0VXdqcVh2eElGN1RDVEx4RVFPNXZpd2pfU2ctT3ltVU9IbV9ybVd4U0xHX1JPVWZGMVNLc3FWRXgtUTZHeDJod1oxSkdpclFZNDZnNUVOR3RmRVNCem5zek5VQloxdUlhTkJrZkd3T3dFbWpQQzdzV0Z6b3ppelJxdWlmNUVWMXhoaExwTTBpRGJwZm5mUTFvYVktOE9PNHhHMkRkWm85TXJyd3pZSzBxc1Q1b1dKazNBT19qNmdBZTJDYW1fOVUwY2dFN0ZhSENlREpaczR3Y0tXWlJBSzhTeDgzZUFJYmM5dWItNmF4RjdvR2Rfd1J1THhKZWpKel9LWE5CNUd0TGFBTDEwNWpqTVgzRWt3TkZVcm52VFphOFNfSm1UX0NHMjdKUlBuX0FXR0kyNWN0Uzh4eFBDdGZRUEhvOFY1VzRTekhRbHFzYjVKT0dRMHNjM0xxV1g3N05BZTFUeE04a256VGVpZGhEMFB4bjBmbGJQeVNQSWxHS0VDRGF3NUU5QzBqUWE1cllIbTlUczFCVFZPV0RneDAwYnVESHRfZzZQd2t3QU9WUmc?oc=5",
-   "published": "2026-12-11T11:31+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "06967d0f57293170",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "LTE版Google Wear OS手錶特價3299元撿便宜買小米Watch 2 Pro剛好能自行安裝App與NFC款 #智慧手錶(254785)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Uc29mSlZZREM5dHd5MG1vdWhoLXF0TnlyYmdhenBySXdYSlQ1ZlVFS1Y3ZUU5U3dxVV9YV2hDV0xIdjNoR1l0ckdUS2JfQQ?oc=5",
-   "published": "2026-12-11T11:12+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "d8db562b7afca065",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "NFC版小米手環10特價1212元 支援水下心率偵測與21天長續航力 #穿戴裝置 (254782)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MTThXVV9ONS1GekdBbjNZSFl5QjBPck9nNm9sY3NCZTZfX3dPeFg5d184emFnVGRCb0lTamZ1czZ2WUlvZ216Y21paFEwQQ?oc=5",
-   "published": "2026-12-11T09:25+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
