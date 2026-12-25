@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-25T18:22+08:00",
+ "updated": "2026-12-26T02:41+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 14
+   "count": 12
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 7
+   "count": 8
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
-   "count": 10
+   "count": 6
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,66 @@
   }
  },
  "items": [
+  {
+   "id": "227f7d4cba873d77",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning & Deep Learning A To Z Concepts",
+   "url": "https://www.discudemy.com/machine-learning/machine-learning-deep-learning-a-to-z-concepts",
+   "published": "2026-12-26T02:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0bf01f487904c262",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Senior Executive Program: AI, Robotics, and Systems",
+   "url": "https://www.discudemy.com/business/senior-executive-program-ai-robotics-and-systems",
+   "published": "2026-12-26T02:41+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "e5fa588ca7a047cf",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
+   "published": "2026-12-26T00:42+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "0a7b2da40be6544e",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Bose藍牙喇叭Soundlink Micro降到2690元具備IP67且耐摔耐衝擊、6小時續航力#出清(255146)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OC1Na0ludGlKOWxhbVVtaG9Ga1RhQXFvNG9ZYXFiUUt0aG82TERjcEN1V1lhQ0R1RE9fVkl2NzFYaHdBQ2syVjZFdGlnQQ?oc=5",
+   "published": "2026-12-25T22:20+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "df604b2d3b8a14dd",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "CV加分必睇！史丹福MIT最新AI課程免費讀慳百萬學費 新手到進階附4大必修課連結",
+   "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOVm9VcWxsX1FINHZfNFFQRkJfRkZHcXBHTkk1dGZnQzdveXAtY1JicnBlZXhuQ3pCTVFGN2NLZFlpVC14SWVZN0N0VXA0TmtzS3c5RmFOVVZjTEdOS3FZTE9TUmRqNGRaWDFENW1xLXdnOHpxTHVZa0ZxRVZpbjlPVnVZRHREVG5UT1NoaFhaZXNfYWs3NWZQbmdzaFNuUTdaa0k3bERWMW1uQ1h4NWN0MHFFSnBBeEFhZXRuSXNRTTkyU0d3dl9ncGFUUGw2RzVReXJwRnBLQVloV1Vxcm5BZ0ZsQ3lQa21kU3RDblo5NkprLXNQUTJPYTF0VkRXektjZUE4WXM1WENNRnd3ekRTWllrWjFEVFQ5emF5ZTBVNGkxakpuNEpTTmxMdzl4ODFhYlhPZ19zS1hVVW1CbnoyMEx4SUtUd3dJckx2MUJDdm4xV3FPbFRDUTNrSnVNV0hXWTNneUk3b1pBMG1oWlp3Z2dIUUxsMVl6N2UzX1paczMwaUhOZWR0OTF6MmZISUpnNUVmX19ST0d3czVzUU11SDBZSV8tSk01NUJUXzZZcktjLVRTQjdwN3RXSllmSlRXeExkWU9NNXFJdFRhQ2FheldTZWozaTNQd3lvM2gyNWU?oc=5",
+   "published": "2026-12-25T21:05+08:00",
+   "expires": null,
+   "extra": "ezone.hk",
+   "src": "中文課程/講座"
+  },
   {
    "id": "d064f873c31b46b3",
    "source": "Udemy",
@@ -112,18 +172,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "0a7b2da40be6544e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Bose藍牙喇叭Soundlink Micro降到2690元具備IP67且耐摔耐衝擊、6小時續航力#出清(255146)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OC1Na0ludGlKOWxhbVVtaG9Ga1RhQXFvNG9ZYXFiUUt0aG82TERjcEN1V1lhQ0R1RE9fVkl2NzFYaHdBQ2syVjZFdGlnQQ?oc=5",
-   "published": "2026-12-25T16:15+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
    "id": "3086994051ab33d5",
    "source": "新聞",
    "category": "優惠",
@@ -143,18 +191,6 @@
    "title": "小米手環9 Active便宜出清價549元 支援18天續航力、簡單好用的入門機 #導購推薦 (255140)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwbE05Wml1Wmh6Y2lfVmR0Mm1wYzJYNnQ4VWxhbFhqNnUtbWVjU1NOYXU5TlU4U3Z5eEdZcF9qT0RxYkp4M1Jndy1EdVIwQQ?oc=5",
    "published": "2026-12-25T12:27+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "e5fa588ca7a047cf",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
-   "published": "2026-12-25T09:19+08:00",
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
@@ -302,6 +338,18 @@
    "expires": null,
    "extra": "SOGI 手機王",
    "src": "新聞：3C"
+  },
+  {
+   "id": "cc84fc91b6937002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
+   "published": "2026-12-24T16:00+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "060785b31a1400ff",
@@ -1034,18 +1082,6 @@
    "expires": null,
    "extra": "UHK 港生活",
    "src": "中文課程/講座"
-  },
-  {
-   "id": "cc84fc91b6937002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
-   "published": "2026-12-23T16:00+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "607e527e872a67a1",
@@ -2200,66 +2236,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "b47dd26878123e93",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Hands-On Python Machine Learning with Real World Projects",
-   "url": "https://www.discudemy.com/machine-learning/hands-on-python-machine-learning-with-real-world-projects",
-   "published": "2026-12-20T20:04+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "fe00db15b34721b3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Mastering Video Editing with AI ChatGPT for Content Creators",
-   "url": "https://www.discudemy.com/machine-learning/mastering-video-editing-with-ai-chatgpt-for-content-creators",
-   "published": "2026-12-20T20:04+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "de3c0eea2f8d9431",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Perplexity AI: Transform Your Research and Writing Workflow",
-   "url": "https://www.discudemy.com/development-tools/perplexity-ai-transform-your-research-and-writing-workflow",
-   "published": "2026-12-20T20:04+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a2d93174581119e2",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Professional PowerPoint AI Course: From Basic To Advanced",
-   "url": "https://www.discudemy.com/office-productivity/professional-powerpoint-ai-course-from-basic-to-advanced",
-   "published": "2026-12-20T20:04+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "55520f5a46acf6c6",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "MS Office with AI - Word Excel PowerPoint ChatGpt Gemini",
-   "url": "https://www.discudemy.com/office-productivity/ms-office-with-ai-word-excel-powerpoint-chatgpt-gemini",
-   "published": "2026-12-20T20:04+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "fbe642e90dcf92d0",
    "source": "新聞",
    "category": "優惠",
@@ -2845,90 +2821,6 @@
    "published": "2026-12-12T05:24+08:00",
    "expires": null,
    "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "8bc2e45531a7b781",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "討論牆 | 助攻賣家業績年增55%！蝦皮年末加碼折扣",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42eTd3WU5WMWVaU1A0ekVWYVFmc0MzMUJBVDY1clA2R3RBQ01QbUdoWWdZTVdSdGFwU2hNUkczV2I1eHVDODRtVnRyaC0wZXRqWldoMXE1R045dEFYVDNwTkVyU0Q?oc=5",
-   "published": "2026-12-12T00:46+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "7d4266e869506ac8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "燦坤雙 12 感謝祭開跑 全館 5 折起抽歐洲旅遊與BOSE耳機",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zbVFncVdKSXZQMWIzUHAtQ2N5cEZqUXl2ckdJNlVTeVdSUzhTSHBSczM5dWZZTk1NdUp4NVVaczlLNGpPQnZlMjM3cmJUX285dWc?oc=5",
-   "published": "2026-12-11T22:33+08:00",
-   "expires": null,
-   "extra": "蕃新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "7b599b9b8106bc4a",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "雙12購物節開打！蝦皮、全聯、大全聯優惠一次看",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGUVp4RFhQelNMT3IzbjdTSnlGRkVMZHBXMzZIYzZMSHNOcGlyZ0xrbDRnTVNydGVKVXhzcU1jYTVscThUeURjNzA3SUZsUQ?oc=5",
-   "published": "2026-12-11T22:00+08:00",
-   "expires": null,
-   "extra": "記者爆料網",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "5b0d8a9524ea5da4",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "燦坤3C家電「一起幸福1212感謝祭」全館5折起滿額抽歐洲遊或BOSE耳機",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uQXdTZjNybHEyMWJjYjZ1amUxSmd5ZXFOU3hVUWJ2MXlJZ0lJRmJpVVhUUHIyYkI3SVFtNmJ3YlVWb0hjZDdpeHRJdGJFRnN3eVE?oc=5",
-   "published": "2026-12-11T21:40+08:00",
-   "expires": null,
-   "extra": "Zeek玩家誌",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "a64904b2abb18dca",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12超市量販優惠懶人包！全電商買iPhone送12% 萬家福疊加最高贈18%",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IUzlZbXZMWDlIc1h4OWZCSmEtQXRVMk1KWmxMa2k2ckpqbWNpYUFsNEExZGNTQnpNZDJGY1dVSGVqUHgwZlBHTTZKMnY4Nl9LM0haU1N3RDI3Y29S0gFiQVVfeXFMT2s5QlQ5WDZaSWltSndCOWdwSGxZalNsaHJjR2E5UGk3TXV3aXNVT3liWHpXVlJZd1U0ak44ak9LRHYzRDB2eWt1N1J0N3pHQVU5Znl3R1dQemgybHVhM0gzT1E?oc=5",
-   "published": "2026-12-11T21:01+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "fff09711298abb31",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12超市量販優惠懶人包！全電商買iPhone送12% 萬家福疊加最高贈18%",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZzd3R19PS19uUXlQUWhOYUhORE1EaC1zSkFBd0dkUnp5YmJYZHIzVmp2bFlqSDVoUU9yZmdLTlFVUHNYcGY3TERPYnJxSmNtMkZ5UktmYTI5RjJWdEU4RkYxQUl4YWY5MHRGSzQ4TDZZcklG?oc=5",
-   "published": "2026-12-11T20:15+08:00",
-   "expires": null,
-   "extra": "UDN",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "2ee85fe65daf7e52",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12超市量販優惠懶人包！全電商買iPhone送12% 萬家福疊加最高贈18%",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjZl9SWTUyUDZ3aUZMSUZQZ2JSa0pKdVNVRVVZYlBydldSblBsX1RaTnF1WkZ6eXdOcFlFNVhEVTBCMGFzd0RUWE1NOTI2UUdmaVo40gFYQVVfeXFMTlJyOGZyQVV6RVE4cURJNTY5NXZfNlJnUnNOakdLTWVsdXRHTThkQmV5Zm92OWpmNWVrcDlLdS04czNSS3pUZExJTUxnYm5WcmJSRDUxcDIyQg?oc=5",
-   "published": "2026-12-11T20:15+08:00",
-   "expires": null,
-   "extra": "UDN",
    "src": "新聞：3C"
   }
  ]
