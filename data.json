@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:38+08:00",
+ "updated": "2026-12-27T05:44+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "0d69aff17641935b",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "宏碁推出27吋4K 160Hz電競螢幕！Predator XB273K V7首賣優惠價9千有找| 手機王",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1V0VGOVZKbEhydmtnR0QwS1BDY2Z5NlRsdXlmcURfTi1CcUt2Nk9ReGNiV1VxcnVJeC0wQko4Qkl0amIwc0hZWFV1RE5CUi00RlNoRDdR?oc=5",
+   "published": "2026-12-26T16:09+08:00",
+   "expires": null,
+   "extra": "LINE TODAY",
+   "src": "新聞：3C"
+  },
   {
    "id": "f984378725a1d967",
    "source": "新聞",
