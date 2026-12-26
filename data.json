@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T09:07+08:00",
+ "updated": "2026-12-26T17:49+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 10
+   "count": 11
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "新聞：3C": {
    "ok": true,
-   "count": 9
+   "count": 5
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "f984378725a1d967",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮購物賣iPhone 18 Pro　銀行回饋上看9350元、這兩天加碼現折2000元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1scjdOUVZEWS1uUjhyZXY2NXpOOVFxQ3JpSXZxVW1HdFVzeWJuRzdxc0NCY2NINXNVRGthYUViV2t0Wkg2S2lTStIBTEFVX3lxTE9Wbl9aRlhLcmEwTDVUM1lYcW9yMDNCMVlaTjVaa0dHVEZiSTd6NHFvWV9qbkRUWGZTUmVjQXRVQVRmNmdQbjQ3T25zdjE?oc=5",
+   "published": "2026-12-26T07:56+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
   {
    "id": "0094e71092f204d5",
    "source": "新聞",
@@ -40,15 +52,15 @@
    "src": "新聞：3C"
   },
   {
-   "id": "e5fa588ca7a047cf",
+   "id": "80c5863ea2ee80d4",
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
-   "published": "2026-12-26T06:41+08:00",
+   "title": "迎新年手機特價！三星S26降九千 蘋果iPhone 18 Pro Max省3310元",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fWFU0c0hERXBLQnk1cXR0SEFhZ0tNOWx5b19qamU2NlJseXltQmdTai16a044MUZmbE5KSEdnN2ZYYVNGcFJrTk5BOGY2eUpNMTl1TDlCb3Z1LURNRk1oYjljakgxSGJwMHpB0gFfQVVfeXFMT3hyeDZVZm8teXRHRXJYZUZ6RmVNQVlZTmMyMWlIblRBUDdma1BTNDVNY3hnRzJnUkdrbUxqME92bDg2elpmdktWSldxZVNCS3RPT3hWT3NLbi10R2lMaVE?oc=5",
+   "published": "2026-12-26T07:50+08:00",
    "expires": null,
-   "extra": "Cool3c",
+   "extra": "udn科技玩家",
    "src": "新聞：3C"
   },
   {
@@ -184,6 +196,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "96f33b56da8734c1",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米 Watch 2 Pro LTE 大特價！原價 6,995 元降到 2,999 元，打 4.3 折值得買嗎？",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RSzRXSjh1eHI0NnJUSEM5Z2g2U0dNN1phY0xhQTRiV3Vrcl9IYkltNmttZEx2VTBkZ1lBMTB5MkFKdlBNZ01pMVFUVVJUUVdBZ1l1cVVCamJoY3VNMVHSAWNBVV95cUxPYktBNVVXVXlmS1Rwd0tCZzBCTW83ZjRTdWpielg0c0kyYl9VcExnTDVtb2ZESTctd09CcEdCZExfWjZCXzVGSk0wMlJTd3NiMlUxUUdnQlc5TDRvZFh4eUtZVGs?oc=5",
+   "published": "2026-12-25T15:19+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：蝦皮"
+  },
+  {
    "id": "3086994051ab33d5",
    "source": "新聞",
    "category": "優惠",
@@ -203,6 +227,18 @@
    "title": "小米手環9 Active便宜出清價549元 支援18天續航力、簡單好用的入門機 #導購推薦 (255140)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwbE05Wml1Wmh6Y2lfVmR0Mm1wYzJYNnQ4VWxhbFhqNnUtbWVjU1NOYXU5TlU4U3Z5eEdZcF9qT0RxYkp4M1Jndy1EdVIwQQ?oc=5",
    "published": "2026-12-25T12:27+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e5fa588ca7a047cf",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
+   "published": "2026-12-25T09:19+08:00",
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
@@ -1352,7 +1388,7 @@
    "source": "Udemy",
    "category": "課程",
    "tag": "AI",
-   "title": "ChatGPT for Product Management & Innovation",
+   "title": "AI for Scrum Masters",
    "url": "https://www.discudemy.com/machine-learning/chatgpt-for-product-management-innovation-aece",
    "published": "2026-12-23T00:42+08:00",
    "expires": null,
@@ -2068,6 +2104,18 @@
    "src": "中文課程/講座"
   },
   {
+   "id": "7f43050f32702ac4",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "2027 iPAS AI應用規劃師全攻略｜報名費優惠最後一年 400 元、考科與免登入 1,450 題免費刷題指南｜股市觀察家 - 方格子",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96WHUyNjBHV1hHOVhicFg2VW5wVDNLend5cnVEaHpvN0h3T2tEN0dHcDVaRDExUlU4cVBsT1lOR1JwM0ZOY241aVQ2YXdURktfMUppRXg4MlhWNmRKOEHSAWNBVV95cUxQWFV2RXVaZDROUGMwZVZWN0ZSSThFblVTY1pjTGhHMm9Rd3lyWE5LWmxGUFRhQXlDRjgxNjVrTnRiSkhTLTd1XzFYLVBNTWdOWlFvcDB3cEVsRUdYRFROTTlNYUE?oc=5",
+   "published": "2026-12-21T19:28+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "c34a35cfbc7007aa",
    "source": "新聞",
    "category": "優惠",
@@ -2080,18 +2128,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "0e5de129c44ce30e",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中大免費腦健康評估｜AI視網膜＋認知測試，2700名額 60-80歲2027年1月起報名（即睇詳情）",
-   "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOQi00NExhY2tTS2I5Q0k0ZVRIZTAwM2lLRE5KR2d6MFJUSXliN1NKSHVaM1JxSzhZMDNmeVR0MmNiWnVmQThXTm5WbUc5TEk2VzNVRVhfM254UmFhbmVmR3pRb0JyRU5ObnRCUk5ZLWRnSHNiMV9IZWpXT2prSVE1blY1TnBTLUtqQVA0NXZaNnI4THllV3c4eXlRcTRCNmJzNkF2TVpibTdNd3BDYXZuLW9GS0FmcVlqMk9PSnVQdWdEMC1ob3VsNlNScE92VzRlcmFMLWlMb3BCVXgtRTQxZkNLMlRlT0RBdUZqcnFEZGlHMDZqYjdkYlRZM1B5NnZqMVYwWGVUYzByUEd5V3pxSDR5bVh3amdKQ25LTkt6Y3BoQnJ4UXF1WGdLV21JdlVOeEFnUDM4dWk0ZlZJUm9kNjUyWE81R2h0UkhCdTV0ZjEzYWhHQllUdEQ1akZFUFhpSTNLLXBOQXpWMXB3UHJVcV95dnNNcGhOTy12ZXVyODVTS1lZSm5nbzJ0MmNrX3VmbW9SRzR2TmhOMmtiUEdveEhWbnB3b1ZsSFFhNnVsSUtPcWJEcko4T3NWUG92djJpSWZhZWNFdGNlaW9MdWZYNktVTXVGS3NZWnF2QS1mMmFlQjBzVEdUQzdMU2gwSDVOVkJqdFpCQWRVX2NpamxPTU80bw?oc=5",
-   "published": "2026-12-21T17:14+08:00",
-   "expires": null,
-   "extra": "myTV SUPER",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "f8c6fdbf484326fa",
    "source": "新聞",
    "category": "優惠",
@@ -2102,78 +2138,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "9e65c3f35649050c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Expert Strategies for AI in Clinical Decision Support",
-   "url": "https://www.discudemy.com/health-fitness/expert-strategies-for-ai-in-clinical-decision-support",
-   "published": "2026-12-21T13:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "b74375c5bed07682",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Financial Markets & Capital Markets Professional Course 2026",
-   "url": "https://www.discudemy.com/business/capital-market-immersion",
-   "published": "2026-12-21T13:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "cf5aaf0d65006b7c",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Digital Transformation: AI-Driven Strategy for Businesses",
-   "url": "https://www.discudemy.com/business/leading-digital-transformation-in-the-modern-business",
-   "published": "2026-12-21T13:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8afcbbf47db98e3e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Professional Futures & Options Guide for Investors",
-   "url": "https://www.discudemy.com/business/introduction-to-futures-options",
-   "published": "2026-12-21T13:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "721c9a9d1d26d83f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Product Leaders: Strategy, Innovation & Execution",
-   "url": "https://www.discudemy.com/business/ai-for-product-leaders-strategy-innovation-execution",
-   "published": "2026-12-21T13:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6806199f0cfd83bb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Entrepreneurial Guide to AI Strategy",
-   "url": "https://www.discudemy.com/business/entrepreneurial-guide-to-ai-strategy",
-   "published": "2026-12-21T13:28+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "689ff35862d22ec0",
@@ -2750,54 +2714,6 @@
    "expires": null,
    "extra": "三立新聞",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "d7eeefe2a5c44563",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "PS5雙12殺到萬元內！搭遊戲組現省逾2千 電商搶「GTA 6」商機",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXbDJ4NERMODdVRlNacHRFd2JUY2NmbUpud3NtWW5CdFQ1XzRaTGxyYWFBOFFzdUNVaVpNcmk2QVZKT0duWjRpVVdSS2Z0QQ?oc=5",
-   "published": "2026-12-12T17:41+08:00",
-   "expires": null,
-   "extra": "TVBS新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "e85df5a2a3b6d1b8",
-   "source": "PTT Lifeismoney",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "[情報] 蝦皮直營 GTA6 1720元",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797054332.A.BE5.html",
-   "published": "2026-12-12T13:45+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 省錢板"
-  },
-  {
-   "id": "827fc2d7370ec1b5",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "雙12購物節開打！蝦皮、全聯、大全聯優惠一次看",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPck1rWHpjMks4NUZjM05RZUNSVkNLYS1XTUdoV09JQ2J6Wi0wZDJwX3JUTWgyam5QemxNcTJzWk45TEN5NlV0TThRNE9UVVRhRW1GdmYwQ003UFd1aHRRMGhTQjFyd0FsVjR5bnpuN25fT2R6V3c?oc=5",
-   "published": "2026-12-12T11:28+08:00",
-   "expires": null,
-   "extra": "警政時報",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "2d2a95c58eb146e2",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "雙12購物節開打！蝦皮、全聯、大全聯優惠一次看",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zMWs1b09PMzV5NFFJVEVMV2VnZ1lqeWNxb0lGVjd5cEhaM29tcEx3RmFseFJ4Wmk3aFhxX1o1SUY4WktkcDRYM1J4aXJsQQ?oc=5",
-   "published": "2026-12-12T10:24+08:00",
-   "expires": null,
-   "extra": "newsdaily.tw",
-   "src": "新聞：3C"
   }
  ]
 }
