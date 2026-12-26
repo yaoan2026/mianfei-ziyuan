@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T02:41+08:00",
+ "updated": "2026-12-26T09:07+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 12
+   "count": 10
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 8
+   "count": 9
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 6
+   "count": 9
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,30 @@
   }
  },
  "items": [
+  {
+   "id": "0094e71092f204d5",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "迎新年手機特價！三星S26降九千 蘋果iPhone 18 Pro Max省3310元",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pM1ZteF9lV196N3A3MDJUejNqNG9KcE8wdVRnZnlNSWpGdHd0Qnc0dWppd20xVVpMNkhGWU5LZTVHSmpRVTNLTkY5VTZqbmhzalhhYU1jb1R6OHIzR04wRkdHNGxCUzBCdDZSd25R0gFfQVVfeXFMT3hyeDZVZm8teXRHRXJYZUZ6RmVNQVlZTmMyMWlIblRBUDdma1BTNDVNY3hnRzJnUkdrbUxqME92bDg2elpmdktWSldxZVNCS3RPT3hWT3NLbi10R2lMaVE?oc=5",
+   "published": "2026-12-26T07:50+08:00",
+   "expires": null,
+   "extra": "udn科技玩家",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "e5fa588ca7a047cf",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
+   "published": "2026-12-26T06:41+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "227f7d4cba873d77",
    "source": "Udemy",
@@ -50,30 +74,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "e5fa588ca7a047cf",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "地板價2999元LTE版Google Wear OS手錶小米Watch 2 Pro可搭eSIM並自行裝App #智慧手錶(255132)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BX1V4LWZVTG1XbkhUX2pkWkluT3FpX1lxTkRpLUV4WVh5SEFYbXNsMFFUTWowVmhnMGxULWVZRlhPWUd6T1gwa0RQQWRzQQ?oc=5",
-   "published": "2026-12-26T00:42+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "0a7b2da40be6544e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Bose藍牙喇叭Soundlink Micro降到2690元具備IP67且耐摔耐衝擊、6小時續航力#出清(255146)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OC1Na0ludGlKOWxhbVVtaG9Ga1RhQXFvNG9ZYXFiUUt0aG82TERjcEN1V1lhQ0R1RE9fVkl2NzFYaHdBQ2syVjZFdGlnQQ?oc=5",
-   "published": "2026-12-25T22:20+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "df604b2d3b8a14dd",
@@ -172,6 +172,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "0a7b2da40be6544e",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Bose藍牙喇叭Soundlink Micro降到2690元具備IP67且耐摔耐衝擊、6小時續航力#出清(255146)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OC1Na0ludGlKOWxhbVVtaG9Ga1RhQXFvNG9ZYXFiUUt0aG82TERjcEN1V1lhQ0R1RE9fVkl2NzFYaHdBQ2syVjZFdGlnQQ?oc=5",
+   "published": "2026-12-25T16:15+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
    "id": "3086994051ab33d5",
    "source": "新聞",
    "category": "優惠",
@@ -218,6 +230,18 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
+  },
+  {
+   "id": "190184a642ec21c9",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "蝦皮12/25商城狂購節優惠整理｜券領錯順序就少省一截，整點時間表先看",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95XzRreGZ3OTBKRThsdDYxc1AtLU1vNlZDbmx0aEZ3WGEtb1lHdklFc0pjc0pzN2E5dkhZbUhqOGI0c3RPZDV5a3RHdC0yeGV1TXJKLXlNaVU0Ti0xZ0HSAWNBVV95cUxQSjdFUzk2UXI2d0lxMTFGZlRva0NoRU1DOE1qZVRtWDJrWWR0Z2RCS1BVRmtudzA0Sk5BQU5reFFhT0tLYWtTRFN4dzJ0bW9ZaDVGZTQ5MDFmNWFBUDNjS2VmcHM?oc=5",
+   "published": "2026-12-24T23:16+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：3C"
   },
   {
    "id": "8e39a39a3258e174",
@@ -2176,30 +2200,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "1a2b5e0c11c1da49",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "GenAI for Retail Managers: AI-Powered Inventory Optimization",
-   "url": "https://www.discudemy.com/business/genai-for-retail-managers-ai-powered-inventory-optimization",
-   "published": "2026-12-21T05:30+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d4154bb9faae5f4e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Leadership Mastery for Executives",
-   "url": "https://www.discudemy.com/business/ai-leadership-mastery-for-executives",
-   "published": "2026-12-21T05:30+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "23e5468e72b626d8",
    "source": "新聞",
    "category": "優惠",
@@ -2797,30 +2797,6 @@
    "published": "2026-12-12T10:24+08:00",
    "expires": null,
    "extra": "newsdaily.tw",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "2a93308fd3de6e9c",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2026 雙 12 優惠懶人包！12/12 今天買一送一、超商咖啡、速食餐飲、蝦皮優惠一次看",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OVW51RlU4NXZjaTBtalRVa0Rmd3luUzFnUy0wbS1EbGtFamgzOGN1Tk9JNVFMZmVCNnRId19McVJaN1VjNFhfQVZJNEM?oc=5",
-   "published": "2026-12-12T09:02+08:00",
-   "expires": null,
-   "extra": "蘋果仁",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "7f5052dfb2608e20",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Uber Eats十週年慶邀徐佳瑩、ØZI華山開唱　自取5折再抽 iPhone",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43ZXY1SmhSQ1JUbU1xMExYTWp0UlBYXzJuUVZYOVNLZ1JaeXhzZGRGeFVDb0JOdThFV3JwR1Fobm1oVllISnZDRDJrdjLSAVJBVV95cUxPckZWNFNjVElOQUhGbEM5SFFMSHk0cDhmM0xXd3Q5YzhjUklmUXRnRjhSRlJPcGhTVnJ3dWRSWlhqVzZNek11SWpDNjVLbVpMUlFn?oc=5",
-   "published": "2026-12-12T05:24+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
    "src": "新聞：3C"
   }
  ]
