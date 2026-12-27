@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T13:37+08:00",
+ "updated": "2026-12-27T21:05+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 16
+   "count": 15
   },
   "中文課程/講座": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
@@ -28,6 +28,18 @@
  },
  "items": [
   {
+   "id": "dfc112f6afe575ad",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "🔥今天就到期！蝦皮折200、AVEDA髮梳811、LEGO 42207只要4899，錯過等明年？",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkbGVYMmFFczhYZ1pFOFdWWmZZV1VGV0ZQNGdkNVVIQU5uWnd5a0VZMEhWTjJiV3d1VW9WNVJmTjQzdkhGRHJQSngtcXdKUnVlLTRKaEFJU3F4RzI5R1HSAWNBVV95cUxORVE5cmprZURKNnUwWXNYeXptN0lrQUg2Qk1YamVsbGJrZnhRendhQ2tFYmRma01QMHF2VlJxMnVVWlE2MGpHMVA2ZC1IeGtKN2hFcUlSYk1JeUVUcDhRMUlsXzA?oc=5",
+   "published": "2026-12-27T16:54+08:00",
+   "expires": null,
+   "extra": "vocus",
+   "src": "新聞：3C"
+  },
+  {
    "id": "f0f847f3723d2e83",
    "source": "Udemy",
    "category": "課程",
@@ -38,6 +50,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "6b34177c149cdea8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "獨家/蝦皮直營3C家電館退貨爭議！買vivo手機被要求付2798元整新費 15天鑑賞期引發質疑",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10dGZjNnh4SnN2QXZFd0RMekY1MkYzd2pjRDJ3R3NmTHhNZDl5SkVsVjZYVm11VUxNNUxGVDNGczFteklXSzNNX2N1bVoxdw?oc=5",
+   "published": "2026-12-27T13:15+08:00",
+   "expires": null,
+   "extra": "newsdaily.tw",
+   "src": "新聞：3C"
   },
   {
    "id": "0d69aff17641935b",
@@ -1610,18 +1634,6 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
-  },
-  {
-   "id": "8e89f38ed1dc695f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ML Model Evaluation: Metrics, LLM Evals and Ship Decisions",
-   "url": "https://www.discudemy.com/machine-learning/ml-model-evaluation-metrics-llm-evals-and-ship-decisions",
-   "published": "2026-12-22T14:38+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "9952771893b1db7c",
