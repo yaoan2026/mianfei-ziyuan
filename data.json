@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:05+08:00",
+ "updated": "2026-12-28T03:41+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "PTT 省錢板": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "23e5468e72b626d8",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
+   "published": "2026-12-27T19:45+08:00",
+   "expires": null,
+   "extra": "三立新聞",
+   "src": "新聞：3C"
+  },
   {
    "id": "dfc112f6afe575ad",
    "source": "新聞",
@@ -1264,330 +1276,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "fc67624c9eccdb35",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Data Science , Machine Learning : Ultimate Course Bootcamp",
-   "url": "https://www.discudemy.com/machine-learning/complete-data-science-machine-learning-course",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "db115e2a0342f27e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Facial Recognition Using YOLOv7 Deep Learning Project",
-   "url": "https://www.discudemy.com/machine-learning/facial-recognition-using-yolov7-deep-learning-project",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c6ea1fbc9de13113",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "5 Days 5 Machine Learning Projects From Scratch",
-   "url": "https://www.discudemy.com/machine-learning/5-days-5-machine-learning-projects-from-scratch",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "20b477f0a6c1b8ac",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Deep Learning Recognition Using YOLOv8 Complete Project",
-   "url": "https://www.discudemy.com/machine-learning/brain-tumor-detection-using-yolov8-complete-project",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9e1db2d690422125",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Video Editing with ChatGPT Adobe Premiere Pro Canva CapCut",
-   "url": "https://www.discudemy.com/video-design/video-editing-with-chatgpt-adobe-premiere-pro-canva-capcut",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a029b0c9d3990121",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Owners",
-   "url": "https://www.discudemy.com/business/chatgpt-for-product-management-innovation-h",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "a768e9ed103f68a3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Business Analysts",
-   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-aec",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "34d57d9ac456cd8f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Scrum Masters",
-   "url": "https://www.discudemy.com/business/ai-for-scrum-masters",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "1d6f0585a978ebfa",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Business Analysts",
-   "url": "https://www.discudemy.com/business/ai-for-business-analysts-z",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8bae7bfd28dbd533",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Management",
-   "url": "https://www.discudemy.com/business/chatgpt-for-product-owners",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "af64737c8c0cc019",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Product Management & Innovation",
-   "url": "https://www.discudemy.com/business/ai-for-product-management-innovation-r",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "59fb7e85803de1e4",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Management",
-   "url": "https://www.discudemy.com/business/chatgpt-for-product-management",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c8f15124ff8c4439",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Management & Innovation",
-   "url": "https://www.discudemy.com/business/chatgpt-for-product-management-innovation-aec",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "37d2da0b7a9aa093",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Business Analysts",
-   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "7612d3b516cb7b17",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Presentations with ChatGPT",
-   "url": "https://www.discudemy.com/machine-learning/presentations-with-chatgpt-aece",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d59fe31559d60ee3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Scrum Masters",
-   "url": "https://www.discudemy.com/machine-learning/chatgpt-for-product-management-innovation-aece",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "47bb57163d0b720d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Presentation Expert: AI & GPT, Pitch Decks, Business Speech",
-   "url": "https://www.discudemy.com/business/presentation-expert-ai-gpt-pitch-decks-business-speech",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "d65bc9dc758b9420",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "PowerPoint Business Presentations with ChatGPT Generative AI",
-   "url": "https://www.discudemy.com/business/powerpoint-business-presentations-with-chatgpt-generative-ai",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "31c86ccf1fd46b40",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Presentations with ChatGPT",
-   "url": "https://www.discudemy.com/business/presentations-with-chatgpt",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f782440e38750e30",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT and Generative AI in Business, Management, Marketing",
-   "url": "https://www.discudemy.com/business/chatgpt-and-generative-ai-in-business-management-marketing",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "19afb076c2f7145d",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Product Managers",
-   "url": "https://www.discudemy.com/business/product-management-using-chatgpt",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "edfc8dba9c73216b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Complete Resume Masterclass for Developers Using ChatGPT",
-   "url": "https://www.discudemy.com/personal-development/complete-resume-masterclass-for-developers-using-chatgpt",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "25bbbe49aa96f3c8",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "Build Product Management deliverable portfolio using ChatGPT",
-   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-o",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "2dab3cfc48811cae",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "ChatGPT for Product Owners",
-   "url": "https://www.discudemy.com/business/chatgpt-for-product-managers",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "3bd4134803518c10",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Business Analysts",
-   "url": "https://www.discudemy.com/business/ai-for-business-analysts",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "608e85c62ab3b6fb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Product Management & Innovation",
-   "url": "https://www.discudemy.com/business/ai-for-product-management-innovation",
-   "published": "2026-12-23T00:42+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "40741f8edcbaa5c5",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI/股票",
-   "title": "BossMind. . 「屈臣氏賺錢屈臣氏花，一分別想帶回家。」\n呢句唔係網民惡搞，係屈臣氏中國員工自己講嘅「工資回流計劃」。內地《界面新聞》12 月 21 日報道，多名前員工同在職員工爆料，為咗完成公司考核，要自掏腰包買鍋具、猴頭菇餅乾、阿膠糕；有門店連樣品都冇，每位員工照樣分到 200 元銷售任務，最後全靠自己埋單。\n\nAI 指標交易AI 指標交易 #樓市AI #指標交易AI #指標交易 #樓市 #樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#BossMind #房地產 #屈臣氏 #屈臣氏中國 #長和 #盛事經濟 #李嘉誠 #大學畢業 #港股 #美股 #樓市",
-   "url": "https://news.google.com/rss/articles/CBMi3AdBVV95cUxNR2VYLU9aM0owVlpUT1FtWWdidEszLXZqX3pfa0ZFM2JEdldzRjI0QkNMR3M2RzQyMmNESFhWVm5WQ1JiSWJRa19SdHJCelhTZEp3OGxkUHNrcW1TY3U1OWJxRXA3LWtnS015VnZvWjVfMFV4Y0dXejlVdmtvSlF3QjQxTm13ekFEejZ0VVljM1RJQ21FNUd1NmhnMHBNYUJ2d21XZ043M0lDek5xa3RSTHdFRmlTT2F1SGpyQzVTdVpDWkN1WnA3MVR0bzBSQ0c0UzBmcVV2Wi1rUEphYU5ZempVYkJrbjZPVV9vbFQ0WEVfQjZSb1lMRHAxRHlyTDJJbWxPVjlPMkpYaEtpbVoyREhTUDR3V3B1Z0dpLXMwZnFxcmRDWmZqVzhsdm1JV3pJWW1XNlFYcVIyWmlCQjNUZkdVdXhvVzlwUldRVV9nMTZpSEU5dVljSlBUNG03OHFveFQyX2dkVWNuNEZWdVFSclJSUldmTXVDb0hNLXZwaTVtbk5DQ1ZPakQyVTYzZUJnZUVfaXVlSVpBOUktZGFKYjNWeENMMlBLN0c5OEVRZlF1RU5IVFZCVjh1WFNmem1xVS1GZHFZUXk4NHEyOWpkbUxNUHJmbTUtMmVJN1R5dUFfRC1OWWJ2SVZSYjBkdkpxMEpVR0Q2VnJUZFNUWFBkd2pLN2I3Qjl0Z2VzX2lNd2QwQUMtN1ZsRXR0RlRsamhwVUlULUlGUW9UZWJWZ09PUzBoaVZ4YUdTcUNSdFVyaTM4eThWdC1LcWt5MXJKVUtJRE0tYTJOTDFjQU1ueDFwRHE4cEpaY2JvV1VJRDYwSVFfck14UVlvdnUzUHVObmJ1MXlBdmFXODBuU1BMSE1Ga0w5ZUpTWU9peGpVSmVOaEhJY2MyWWM4emdPektMdXJPamk0Nll2Yzhtd0ZoZERwQmRkS2RFMFV3M1VSUkl2eGZXMFNRWkRVZ2JCQ1UzeWg0UDNxUFlkRVNWb3pWRmVqZHI2WllodGRWLWNkOUpzbVFFdVoxQS1jbll2cGhYTHlVaUYyNVZVNzFITXZzNldaYjExM1lTN3pReHFSeklMTy1iYjEyTXBKWmp1RkRTOGZpNzgtTWlKZUs5clZyeVBZR3VIakh0aWJXMGN0ODdveEVrZEtZUFlzQzFxZzRUdHJPVjgwbzZ4cnBrQWdydFNDeGxDak9kRkpPSmNRTWwtSVhrcUpKcmJFd1hMZDg1NlNUSU5aVVJTUTZWT0JQU3VIOGZRMjItTHNROVptQlZKSk9lQTgzNTZMSjBqYXB4ZDdHcVVXd3h5NnVjeVdf?oc=5",
-   "published": "2026-12-22T22:00+08:00",
-   "expires": null,
-   "extra": "Facebook",
-   "src": "中文課程/講座"
-  },
-  {
    "id": "d72bd0657cd38f9f",
    "source": "新聞",
    "category": "優惠",
@@ -1766,18 +1454,6 @@
    "expires": null,
    "extra": "PChome Online 新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "23e5468e72b626d8",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone Duo、18 Pro來襲！電信、通路優惠懶人包　這裡回饋上看57700 元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUlFXbEJvdkxsQnpDWVg3bGl4d2JVV2xlWEwwRi1aYlEycGNRNUxNaUR6TGFfTjU3c0RKNHlCV3YwOXBDLWQtSdIBTEFVX3lxTE1fTXJhT3BUekkxamN4Z2NqMjd2V3FwLUJibkJaNFQwVUFCMDhmRjQ2RjBIclBsMjF6Rm1veTdheWV1OGR0Q0UtNERoMzY?oc=5",
-   "published": "2026-12-21T03:25+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "51991bf680aa9563",
