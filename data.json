@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T05:44+08:00",
+ "updated": "2026-12-27T13:37+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 15
+   "count": 16
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 9
+   "count": 7
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "新聞：3C": {
    "ok": true,
-   "count": 5
+   "count": 3
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "f0f847f3723d2e83",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "School of AI Certified Solutions Architect (Associate)",
+   "url": "https://www.discudemy.com/aws/school-of-ai-certified-solutions-architect-associate",
+   "published": "2026-12-27T13:37+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "0d69aff17641935b",
    "source": "新聞",
@@ -218,6 +230,18 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
+  },
+  {
+   "id": "cc84fc91b6937002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
+   "published": "2026-12-25T16:00+08:00",
+   "expires": null,
+   "extra": "經濟日報",
+   "src": "新聞：蝦皮"
   },
   {
    "id": "96f33b56da8734c1",
@@ -422,18 +446,6 @@
    "expires": null,
    "extra": "SOGI 手機王",
    "src": "新聞：3C"
-  },
-  {
-   "id": "cc84fc91b6937002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
-   "published": "2026-12-24T16:00+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "060785b31a1400ff",
@@ -1612,30 +1624,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "9015fe79a525659a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Microsoft Copilot Studio : Future of AI Agents [2026]",
-   "url": "https://www.discudemy.com/business/mastering-microsoft-copilot-studio-future-of-ai-agents",
-   "published": "2026-12-22T06:35+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "1812874a2a92f787",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AB-100: Microsoft Agentic AI Business Solutions Architect",
-   "url": "https://www.discudemy.com/business/ab-100-microsoft-agentic-ai-business-solutions-architect-i",
-   "published": "2026-12-22T06:35+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "9952771893b1db7c",
    "source": "新聞",
    "category": "優惠",
@@ -2258,54 +2246,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "865507be6e8397d3",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12優惠「3C產品全下殺」！免購物送手機彩貼、iPhone、電競筆電降價",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yMzhiNE5pTTNmYzlvc21nMTlyVmlOZ3hoTE1Xa2ExYU0xUEx6eVBjdEZ5bWNxdVVkXy1lVGxaU0FrcU9PZXAtOXVHRHdkZw?oc=5",
-   "published": "2026-12-13T13:11+08:00",
-   "expires": null,
-   "extra": "TVBS新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "281ddd0652f8bc89",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙12優惠「3C產品全下殺」！免購物送手機彩貼、iPhone、電競筆電降價",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTU0RCUW1aOFk5UDZ3SnBfcFVfMy1HX1dNU0pTTXVaQTNjZU9lM0ladDQ4NU13WEtBTW5TdlhiVWdjWHcxU1BOU2stRnpYdw?oc=5",
-   "published": "2026-12-13T13:11+08:00",
-   "expires": null,
-   "extra": "TVBS",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "b83c4a8df67ea9fc",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "雙11開跑！小米低至6折再推新手機、石頭科技3折 　TP-Link全下殺",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1OGFzZVpWMjB6ZFpJeEIxZEZQVTg2aHFocmxycmtCbE5ySjJtbHdFNTF0TEdUZmNnczBOV3ljdFgyaWoxWS1mVNIBTEFVX3lxTE5TNWtJcjdIblpPZzBVX3FIZ1d5S1NuMjhOYW8tLXVUdTJfcmxRbFZManlEMkJESEFoS3dsb0FrdmlqZWZtc25iMmhWdlQ?oc=5",
-   "published": "2026-12-13T10:41+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "0d1f533f75ebf219",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "小米618最低55折！POCO M8s 5G同步亮相　618萬蝦幣這樣拿",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q28tZ0xKQWpnS0x6NHBoQWZHRXRZUkpjMjVKcng4aUdQTVJhZ09aZ1Zzc2wzdjl1NTNJcElhQ0p3bDhjYnp5ZtIBTEFVX3lxTFBrLTBaT2hpWXYzVEg2V2s3UzdCVnVwT2YyUGIwc0xhdzJkOTdYN2xuUHRqZ04tdnQzNWRlVVQyQzU5VUhwUmtiazFoUzE?oc=5",
-   "published": "2026-12-13T07:34+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
   }
  ]
 }
