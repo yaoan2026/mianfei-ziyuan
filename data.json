@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:41+08:00",
+ "updated": "2026-12-28T09:00+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 6
+   "count": 0
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,102 @@
   }
  },
  "items": [
+  {
+   "id": "59fb7e85803de1e4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c8f15124ff8c4439",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management & Innovation",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management-innovation-aec",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "37d2da0b7a9aa093",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Business Analysts",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d59fe31559d60ee3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Scrum Masters",
+   "url": "https://www.discudemy.com/machine-learning/chatgpt-for-product-management-innovation-aece",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "31c86ccf1fd46b40",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.discudemy.com/business/presentations-with-chatgpt",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "19afb076c2f7145d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Managers",
+   "url": "https://www.discudemy.com/business/product-management-using-chatgpt",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "25bbbe49aa96f3c8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-o",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2dab3cfc48811cae",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Owners",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-managers",
+   "published": "2026-12-28T09:00+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "23e5468e72b626d8",
    "source": "新聞",
