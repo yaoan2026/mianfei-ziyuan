@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T06:22+08:00",
+ "updated": "2026-12-29T14:59+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 10
+   "count": 11
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 5
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,210 @@
   }
  },
  "items": [
+  {
+   "id": "76d5811dbe4e3ac6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Face Recognition Attendance Project Using Machine Learning",
+   "url": "https://www.discudemy.com/machine-learning/complete-face-recognition-attendance-system-using-knn",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "865ea2a4d77d6e6d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Advanced Course: Learn ChatGPT, Gemini & More",
+   "url": "https://www.discudemy.com/business/chatgpt-advanced-course-learn-chatgpt-gemini-more",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2e01315f4edf8774",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Full AI Course: ChatGPT, Google Gemini, Midjourney, Firefly",
+   "url": "https://www.discudemy.com/business/full-ai-course-chatgpt-google-gemini-midjourney-firefly",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5b68de5dfdc71114",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Data Science & AI Masters 2025 - From Python To Gen AI",
+   "url": "https://www.discudemy.com/machine-learning/data-science-ai-masters-from-python-to-gen-ai",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "06d47204916bef1c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Generative AI: LLMs, Prompt Engineering & More!",
+   "url": "https://www.discudemy.com/machine-learning/mastering-generative-ai",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c98b2b382422ecda",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "NumPy, SciPy, Matplotlib & Pandas A-Z: Machine Learning",
+   "url": "https://www.discudemy.com/python/numpy-scipy-matplotlib-pandas-a-z-machine-learning",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "0f6cf52b367d7c1d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT: Make Money with ChatGPT as a New Freelancer",
+   "url": "https://www.discudemy.com/business/chatgpt-make-money-with-chatgpt-as-a-new-freelancer",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "921a687bb457c542",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "MS Copilot Studio +MS Foundry + Claude Code + CCAO-F (Demo)",
+   "url": "https://www.discudemy.com/development-tools/ai-agents-copilot-studio-azure-foundry-microsoft-foundry",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "092711425c09e83c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Investing in Africa - Key factors for Investors to consider",
+   "url": "https://www.discudemy.com/business/investing-in-africa-key-factors-for-investors-to-consider",
+   "published": "2026-12-29T14:59+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "44bd759d490a746a",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "愛買羊年刮刮卡來了！Apple人氣3C、品牌家電 會員滿額回饋一次看！",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGMxLWlWUE1tSWRLanJXaFRDMGVqVjVNVzl6Zkd1SlhhWGJSNElVa1QyUHhnamdHVHZoTm13VzJRc2ZYVzl1Q21jMkIxZVVEaEdDMlJRMGxzZmNhTjFxVkVyV2MyZTNzZTAxd2xGT1ljUjBOZGt1SEVfNWlkZlNLeUFHeXpEM3pWTldDamFRcw?oc=5",
+   "published": "2026-12-29T14:15+08:00",
+   "expires": null,
+   "extra": "PChome Online 新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "53ceaf475e1e4911",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Insta360 X6標準套裝折1000元可拍攝8K全景影片、內建47GB容量、最長140分鐘續航力#全景運動相機(255225)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDeC1wYzhZYno3b1lPdm5MVlZUeGlTWmstZTBiQ2gzU1JRd1RXLWwzMDJ5Z2tXbUNtQ3JLRkY2a05QTHc2SlROV1B6RmZTQQ?oc=5",
+   "published": "2026-12-29T13:19+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8457bac4530bc954",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "美國亞馬遜 Anker 三孔車充特價38美元！單孔100W能幫筆電充電，現省16美元！",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VY3JmUWRBWGFtTFNpcVZRV05EUEFvOGZKNzRhdVFBc0YyX080M1hVWWptSnQzU0llWjRsV1JRbzljWjhua3FfWkdXdEY?oc=5",
+   "published": "2026-12-29T13:08+08:00",
+   "expires": null,
+   "extra": "JUKSY 街星",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "3c7a57c67fa88c11",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2027蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+   "published": "2026-12-29T12:31+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "058cc73a79873816",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "台灣大推出 iPhone 電池限量換修最低 67 折！不限會員都可以預約",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaDl1MklpTEF4NzF1YkV2LU53YjRzZU4wNi1HUkRiYnl3UDlmVEd4b2RmMS1sMnhPOGotVmY5dDY2VWstZU5maEx2eWUyNHdf0gFQQVVfeXFMTUpoOXUySWlMQXg3MXViRXYtTndiNHNlTjA2LUdSRGJieXdQOWZUR3hvZGYxLWwyeE84ai1WZjl0NjZVay1lTmZoTHZ5ZTI0d18?oc=5",
+   "published": "2026-12-29T12:31+08:00",
+   "expires": null,
+   "extra": "壹哥的科技生活",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "8741f2ab649c98cb",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "燦坤3C家電 x 國泰世華銀行 刷卡最高享4%現折優惠",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBycXVjVkdtLXVjQlAyWUJEWDF0UlVmSWJDVEY5ckFnczhQcHkxZ0cweVFSdXBVSExNekRQTzYzOTNKaWJVSUEzLXVDdmNEX3dla0JQNHIxNy1LejMzS2c?oc=5",
+   "published": "2026-12-29T12:28+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "bb0b3ac566813ad0",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone換原廠電池最低1,990元！21款適用　不限電信用戶都能搶",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TdFF0VkZQb1hOam1WSHFPR2lSRGNIWFZoNXU5LVBzemNiWUFXdE9qYkQxdmdBcjJON0FPbVFPOGMtVFNMeS0w0gFMQVVfeXFMTWIzdlZ1NzVOZUZpYmJyRTFEdGJWMldyMjVwdlhiTU4taG9abFJKSktzSXhSUkMySEU5Wlp0emJhMlhuMVNVQV80T3ZPMg?oc=5",
+   "published": "2026-12-29T12:00+08:00",
+   "expires": null,
+   "extra": "自由電子報3C科技",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "a664ef03da409f65",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "台灣大iPhone原廠電池換修最低67折 1800個名額線上搶約",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uQVFsTDBCV1kyeWtSNHIyUWpnRlB1dzVodlFkWDctQlh1S3JPSXR2bzNwUG9hTVNYTWFaMWJ5QV81QmNaTTZpSnI3VGFXcEtPTElWcXJZT1Z4WURFUnN1dTVCWUN6eVEzWWM2TlNn?oc=5",
+   "published": "2026-12-29T11:28+08:00",
+   "expires": null,
+   "extra": "中時新聞網",
+   "src": "新聞：3C"
+  },
   {
    "id": "15fd4a393d10d83c",
    "source": "Udemy",
@@ -397,7 +601,7 @@
    "published": "2026-12-28T03:47+08:00",
    "expires": null,
    "extra": "三立新聞",
-   "src": "新聞：3C"
+   "src": "新聞：蝦皮"
   },
   {
    "id": "b83c4a8df67ea9fc",
@@ -468,7 +672,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02eDZILW5rS3FsSG04VTluUS1DeGVtckxqeGhrUEhSWjkyTjhVbkRaWEczNmc5b2VVazlPb2trVmJSOWhmZ0pPNDJHRjhFZGRf0gFWQVVfeXFMTl9TQ29PZmNaUUlNQkRsRjJRY1lIRUk0dXRnUlNjN0dvVTlvUUN0RUZzdi1VTFFoQ0RSV1pvRTJZUV92cS1xdU5ORTZCQW4xZ1dsQWlPT1E?oc=5",
    "published": "2026-12-27T11:18+08:00",
    "expires": null,
-   "extra": "聯合新聞網",
+   "extra": "UDN",
    "src": "中文課程/講座"
   },
   {
@@ -902,30 +1106,6 @@
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
-  },
-  {
-   "id": "ff14b34bb8c1ac0a",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "中西醫合璧防失智！黃大仙祠免費講座拆解認知障礙症享中醫義診及AI腦篩查- 健康快活誌",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfSDNrTkJmUHM0dzBiOE1WclBRb0tieUxqaGtGbkQ0SzRDdzRTcWZPOEQtRnV4Ym5qdHAzcTI1MU1GZk5oWU12NmNkSVVMZi1DNFNMVHIyaHhoVl9vLTltSXZCX2tVY2JrVER6blI2MkQtci1IX0tj?oc=5",
-   "published": "2026-12-24T10:00+08:00",
-   "expires": null,
-   "extra": "香港文匯報",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "05f2e88c5ce58f15",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Generative AI for CEOs: Lead It From the Top, 120+ Tools",
-   "url": "https://www.discudemy.com/business/ceos-hr-toolkit-2025-hiring-onboarding-and-strategy",
-   "published": "2026-12-24T09:24+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "98595108c239da5f",
@@ -1550,66 +1730,6 @@
    "expires": null,
    "extra": "TVBS新聞",
    "src": "新聞：3C"
-  },
-  {
-   "id": "c3384fa7d007722d",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "NFC版小米Redmi Watch 6新機特價2659元 2.07吋AMOLED螢幕、續航力24天、支援水下心率#智慧手錶(254882)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IVno3WVp2MXJiMlpWMFpVX0EtWjNvM0ZhNWx2eDRiclNWbEFadHc4SlRZMnhRa3NnNThXY3E0UGNEdUw3RndWTlE5S1c4dw?oc=5",
-   "published": "2026-12-15T13:18+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "ea145e7075a2dfeb",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Bose耳罩式降噪耳機QuietComfort特價6912元 續航力24小時、自訂模式可調整降噪程度",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04Si03cW1HYTYyZ0gxc0VPQl9SUmo5NEhNSjN4V3g1ekF0Q2tGQWNuaWxrbUhLTXFzYzhyaFg2ZlhfcWtXRWVocE5tck9udw?oc=5",
-   "published": "2026-12-15T12:10+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "77493955d7a1fc0e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Sony電視、耳機限時下殺！最高現省1.5萬 凱擘年終快閃優惠有夠划",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yeERlb0JqcllndFVSdG53NDdjZWdPajBwZl9FeUlsZ2l0UnZoaXVXMmtucWNJN2xVS0VrdTcwYWdZOVU1UFhHVnp1SQ?oc=5",
-   "published": "2026-12-15T11:56+08:00",
-   "expires": null,
-   "extra": "三立新聞",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "291c2c25e26ab144",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Sony電視、耳機限時下殺！最高現省1.5萬",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sVTNkXzFfSXZEMEJOZ0tULS05NmNPUjBobzNhWElHQXhVaFBTTjhmLXJKZnlHMWlFRWZQVVN4R1lLaFBjY1NYcjdzd3Z5UGFpUUlVVDdlY0JZNUFu?oc=5",
-   "published": "2026-12-15T11:55+08:00",
-   "expires": null,
-   "extra": "鏡週刊Mirror Media",
-   "src": "新聞：蝦皮"
-  },
-  {
-   "id": "2c58f7905bbd9eb3",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "LG推出四款智慧科技設備！涵蓋OLED顯示器與筆電 官方線上商城推任選兩件88折優惠",
-   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNR2RWTlBNMGxDTFh2bDFMeTk0RlJUaGRyWGFvdkI2ZkJOei1HX2xTNnEyWER2T2VfcTN6WXlYNEItYlZzd2l6QTRCckw4TmdhdDF4cnFRdXZzQ1FJRExqdW05S2pNZTNFdGplRlJyMjVsVndNRUh3dDR1R29NNXMxaWE3S0RnMWYyZGRVODd2bVdfb081cm01U2sycXR3eXVTX1Nsa3g4VHZPaGRwWFBoSW5EWkg3QXgxdlF3N1QyVE1CWmVfNm41dnR0MDdWLUx3Qk9xWXN4akFCVU1rQWZPY0NRZUs1TGZrN3g3MnMtSFE3ZmF5bWhmX05yOEw2ZXhPTnhPWlpQVHluZHBoQ0RPX1hkZk5jWFd1RFpMeDNPNWxuNXdyUTVWZ19LS1VrT00xajl4UXVBVkdCdmpkbV9maHlQeE9FVUxiZHpEVWIxSnRNWGpUcGNGMlpR?oc=5",
-   "published": "2026-12-15T11:07+08:00",
-   "expires": null,
-   "extra": "LIFE 生活網",
-   "src": "新聞：蝦皮"
   }
  ]
 }
