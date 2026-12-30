@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-30T14:11+08:00",
+ "updated": "2026-12-30T22:12+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 6
+   "count": 9
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "PTT 省錢板": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "新聞：蝦皮": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
@@ -27,6 +27,102 @@
   }
  },
  "items": [
+  {
+   "id": "d55ca97512bac639",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Governance and Risk Management: ISO 42001 and NIST AI RMF",
+   "url": "https://www.discudemy.com/business/ai-governance-and-risk-management-iso-42001-and-nist-ai-rmf",
+   "published": "2026-12-30T22:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "12d7ff33277e73e6",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Agentic HR: Human Resource Management with AI Agents",
+   "url": "https://www.discudemy.com/business/agentic-hr-human-resource-management-with-ai-agents",
+   "published": "2026-12-30T22:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "27e326e1a95204f2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Technology for Non Technology Decision Makers with AI",
+   "url": "https://www.discudemy.com/business/technology-for-non-technology-decision-makers-with-ai",
+   "published": "2026-12-30T22:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "1760b2c3d44c6a86",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude Certified Architect Professional(CCAR-P) Exam Prep 27",
+   "url": "https://www.discudemy.com/business/ccar-p-exam-prep-27",
+   "published": "2026-12-30T22:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "466af06f1fe53b6e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Advanced AI-powered Google Sheets Course: Be a Pro",
+   "url": "https://www.discudemy.com/office-productivity/google-sheets-beginners-guide-2025-learn-fast-easy",
+   "published": "2026-12-30T22:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "225555d6de671c0a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT: Earning Money With ChatGPT - Easy Way For Beginners",
+   "url": "https://www.discudemy.com/business/chatgpt-earning-money-with-chatgpt-easy-way-for-beginners",
+   "published": "2026-12-30T22:12+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3c7a57c67fa88c11",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2027蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+   "published": "2026-12-30T17:17+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "a5bcb6c659418eb5",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "年末特價優惠3.6折！JBL SoundGear Sense開放式藍牙耳機值得買嗎？ #開放式耳機(255240)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zZllrZlZvTzVvUHhRajg1Vl9fN1VFNVg1QVRZbUotWXk4NGt6U25TS0dnNThDWWI3dERGZzloLWVjanNacDAzSngtUFMzQQ?oc=5",
+   "published": "2026-12-30T15:02+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "c0c6492cc148f503",
    "source": "Udemy",
@@ -254,18 +350,6 @@
    "expires": null,
    "extra": "JUKSY 街星",
    "src": "新聞：3C"
-  },
-  {
-   "id": "3c7a57c67fa88c11",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2027蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
-   "published": "2026-12-29T12:31+08:00",
-   "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
   },
   {
    "id": "058cc73a79873816",
@@ -863,102 +947,6 @@
    "title": "Senior Executive Program: AI, Robotics, and Systems",
    "url": "https://www.discudemy.com/business/senior-executive-program-ai-robotics-and-systems",
    "published": "2026-12-26T02:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "df604b2d3b8a14dd",
-   "source": "中文課程/講座",
-   "category": "課程",
-   "tag": "AI",
-   "title": "CV加分必睇！史丹福MIT最新AI課程免費讀慳百萬學費 新手到進階附4大必修課連結",
-   "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOVm9VcWxsX1FINHZfNFFQRkJfRkZHcXBHTkk1dGZnQzdveXAtY1JicnBlZXhuQ3pCTVFGN2NLZFlpVC14SWVZN0N0VXA0TmtzS3c5RmFOVVZjTEdOS3FZTE9TUmRqNGRaWDFENW1xLXdnOHpxTHVZa0ZxRVZpbjlPVnVZRHREVG5UT1NoaFhaZXNfYWs3NWZQbmdzaFNuUTdaa0k3bERWMW1uQ1h4NWN0MHFFSnBBeEFhZXRuSXNRTTkyU0d3dl9ncGFUUGw2RzVReXJwRnBLQVloV1Vxcm5BZ0ZsQ3lQa21kU3RDblo5NkprLXNQUTJPYTF0VkRXektjZUE4WXM1WENNRnd3ekRTWllrWjFEVFQ5emF5ZTBVNGkxakpuNEpTTmxMdzl4ODFhYlhPZ19zS1hVVW1CbnoyMEx4SUtUd3dJckx2MUJDdm4xV3FPbFRDUTNrSnVNV0hXWTNneUk3b1pBMG1oWlp3Z2dIUUxsMVl6N2UzX1paczMwaUhOZWR0OTF6MmZISUpnNUVmX19ST0d3czVzUU11SDBZSV8tSk01NUJUXzZZcktjLVRTQjdwN3RXSllmSlRXeExkWU9NNXFJdFRhQ2FheldTZWozaTNQd3lvM2gyNWU?oc=5",
-   "published": "2026-12-25T21:05+08:00",
-   "expires": null,
-   "extra": "ezone.hk",
-   "src": "中文課程/講座"
-  },
-  {
-   "id": "d064f873c31b46b3",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "The AI-Ready Manager: Lead Human-AI Teams at Work [EN]",
-   "url": "https://www.discudemy.com/business/chatgpt-for-hr",
-   "published": "2026-12-25T18:22+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6611c1284b4aa2c0",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Learning Design: Training That Adapts, 230+ Tools",
-   "url": "https://www.discudemy.com/business/gamification-in-hr-boost-engagement-recruitment-culture",
-   "published": "2026-12-25T18:22+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6a6f301fc18dfe6e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Google Sheets for Business: Gemini AI, Formulas, 70+ Tools",
-   "url": "https://www.discudemy.com/office-productivity/chien-luoc-thuong-hieu-tuyen-dung-va-employer-branding-vi",
-   "published": "2026-12-25T18:22+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "845e5f70c508cf31",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Practical AI for Finance: Reports That Reconcile, 100+ Tools",
-   "url": "https://www.discudemy.com/business/financial-literacy-for-business-efficiency-driven-strategy",
-   "published": "2026-12-25T18:22+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "cd7e522cdd36f9d9",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Claude for Project Management: Cowork, Excel & Reporting",
-   "url": "https://www.discudemy.com/business/claude-for-project-management-cowork-excel-reporting",
-   "published": "2026-12-25T18:22+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "f2d9c55b8ce8bc72",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI Model Risk Management: Validate, Monitor and Govern AI",
-   "url": "https://www.discudemy.com/business/ai-model-risk-management-validate-monitor-and-govern-ai",
-   "published": "2026-12-25T18:22+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "5428352bbec8dafb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "The 3C’s to Become an AI-Ready Project Manager",
-   "url": "https://www.discudemy.com/3d-model/the-3cs-to-become-an-ai-ready-project-manager",
-   "published": "2026-12-25T18:22+08:00",
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
@@ -1643,30 +1631,6 @@
    "title": "直降3500元跌破20000元門檻，三星Galaxy Tab S10 FE+ WiFi SM-X620 13.1吋平板特價19990元 #S Pen (254901)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1abVY2YlZpemRUU0hYRlB6WEEtTEVvS0RRT3lSVERuXzZzTjVEOGZfUFc2akRlSWJTbGFZbEJoNklJQTFURGRyaXlZUXhNUQ?oc=5",
    "published": "2026-12-17T03:08+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "4e4d19d65534694e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "任天堂Switch 2主機特價14680元 小幅回降可買 過年搭配派對遊戲剛剛好 #pchome (254933)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DSEQ2S2FPM21vcnp4dEdqMkEwZlJhTGtKOGItS0Y5YlB5NW41cXlqcFFfRkREcVdRWjBJWDJwTlpBU1Z1d2ZHbkdDYkVBdw?oc=5",
-   "published": "2026-12-16T20:55+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "2140625bab136443",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "12GB版三星Galaxy Z Fold7福利機大砍27210元 256GB容量、2億畫素鏡頭、原廠活動展示機#折疊機(254930)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tM2REam04VW1xQ2RxcXBnZGpIZkpBNHctRFhRazd4d1Ezb3BlY3dYcFVEUTZIbVFZRndTbUE1eDlkcW9nQWJQc19pUWdZUQ?oc=5",
-   "published": "2026-12-16T18:56+08:00",
    "expires": null,
    "extra": "Cool3c",
    "src": "新聞：3C"
