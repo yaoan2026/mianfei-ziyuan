@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T22:12+08:00",
+ "updated": "2026-12-31T05:18+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 9
+   "count": 7
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "fc9a489f36fab5e7",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Passive Earn with AI Tools: Unlock Automated Income Streams",
+   "url": "https://www.discudemy.com/business/passiveearn",
+   "published": "2026-12-31T05:18+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "d55ca97512bac639",
    "source": "Udemy",
@@ -184,6 +196,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "b229c9bae06e2cdd",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "BossMind. . 渣打網銀一個月兩次死機，客戶話份糧、債券資金一度唔見；金管局話非常關注，要求徹查、盡快提交報告。銀行賣嘅係信心，一個月壞兩次，你仲敢唔敢將成副身家放埋一間？定係已經分散幾間銀行？留言講吓你點揀。\n\nAI 指標交易AI 指標交易#樓市教學\nhttps://signup.hkiei.com/garysir_bossmind\n2026物業及財商免費講座\nhttps://lgltdclass.com/ken_freeclassreg_bmyt/\n短線投資交易分析免費講座\nhttps://signup.hkiei.com/ringo_webinar_bossmind\n炒家精美必備工具與策略\nhttps://signup.hkiei.com/jksir_seminar_bossmind\n\nBe your own boss, keep your mind sharp.\n🌟更多資訊，盡在BossMind\n#渣打銀行 #網上銀行 #金管局 #銀行故障 #網銀死機 #香港金融 #數碼銀行 #客戶信心 #銀行服務 #BossMind",
+   "url": "https://news.google.com/rss/articles/CBMisghBVV95cUxQazFkVmFnX3hVNEw3Z3F2WjhHZTU0d2d4YkNtLXFVWEJLX3lzWnRqcEFzaGNoUHpwZVF1aHdhVUJPM3Z6NGx5eHR0UUd1UXpKTEVFeVB4Um1GeFg1N0owVEJCRVVQdUNIeU1sNUxoSU1oQjNadklfOGlneXBCSE5sWHFvanJCTXBZVXM3cjY2NEp6a0xzU3FjSks5eUFic29LeF9xdEEyNlRMOW1LZ2Y3d3kzbURmSnM3Tk1nM0ppaHRpQi1MbTJ1UDJjblJMX2pKV3dzVGhhNlMzVy1FMWQ4Z3NuLVBuYUg2V1BMeFhLN2VGU0tKVlRlNmszSzdmWV9VLVRLdFFxZmktdnZId09TX21FU1EzSUNNWDFUVUYyVldUZDR2MTFtYXNRX2wwNUE2NVNjOFFkd291VHNTSEp1MkpkMnc5MldsUndJM2ZvV1lIZGZFbGVMbml0LTFMOU9YRXpxXzhnV1BiQ21GZGJKZDNTTVlWMVRGN1o1QjVlaWFUbjB0NUJvR09IMkw1S3dkUXljY3gxMS15ZmlwMXlNelRqZVAyYmhCVEtDc0dERzlNQnExMjdBbGl1SEJkVUZHaEVGMnVOcFo4cE5WX3d3SklndTdiMHV1N1lUOTEtcmgxOWxGdmh1LTluellRbURlb0tlajFTOFctNFNWUVRFSENJY0hfUUw5LV9kVTZpTkNSdnpxRzZJZVl5bEJzd2t4NU00VVJJOFVrRkExVmYxSFozZVFuYWxGSF9sT2lSUk9LZmVLWmFKN3hMRHo3ZDk2UGFIX0dIS3FEQ2dXX2VKTmVBeVI1dXV6QlhtZlFjX0VYWHo2Vk5iR3FrN3laeGxfTTRQYkhnQlBYRHctcUdRVUY5NTlRY3M2eDNsTzN4QTR0cWN4ejh3QURheHhDRTgzQXlzbjc3OW1yYjlMWGJjYVJueTd2ZURmZUlfR0RGaG95Nmxpd0M3TlRlTm9kQUw3MnY5Z2N4Uy12UFAyQ0JqRzl1SGNyLU1ab2pxT3FGeXVXWTJyRzd4cFVEV2hrV3ZYcm1YdHdGUG00T2E4RzVFeUtCdEJGUEx6U2RlbV9rdkZaeFJOejhJbzJsNlVZQnk4TnplcnhBOGZ5UTc4aWxnQlNaN1BfWHd2RUtNenNZVmJFdHVpVDU3YW9DLThzQW1ScmFSZDlLNmJvLTVwZm01cFZXb1dPVHdQVmVBeHdSMlBPalJSODNjcHFRRDBKTjJWVFdPUkNPU1RDdDBNbmJEeDlNc2x3ZExLY04yUWVOMFplaVdvYlZlRHdGbHlmN01BblBySTIwMUFkZy1qY2NVTzhUbVlXNUFIa2xZNTVxSEZSUUJmaHdkSTc1N2xjcHlqeDlqdnkzeHdrdUl5ekJNUURETk9BaGZTb0JlTmxHdG1zanAxaFFzMTdVWFZIaVRvRVE?oc=5",
+   "published": "2026-12-29T22:00+08:00",
+   "expires": null,
+   "extra": "Facebook",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "371a3ce5573e954b",
    "source": "新聞",
    "category": "優惠",
@@ -205,6 +229,18 @@
    "published": "2026-12-29T16:02+08:00",
    "expires": null,
    "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "cc84fc91b6937002",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
+   "published": "2026-12-29T16:00+08:00",
+   "expires": null,
+   "extra": "經濟日報",
    "src": "新聞：蝦皮"
   },
   {
@@ -820,18 +856,6 @@
    "src": "新聞：3C"
   },
   {
-   "id": "cc84fc91b6937002",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "iPhone 18 新機上市掀換機潮 七大銀行刷卡回饋一次看",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOHhhSHBLNTVNTGs1eG9VVVBkS2dyRXdaV1JiZTM4OUNxVnh4endUcUF1MWMtQm9Dbkg1Wk5kRnUyS1JuV3QtMl84SkVobTJFVW8xSVFLOV9rd9IBX0FVX3lxTE9VemNrdlJleHJELXljaVJIajhYMWRsTnEwY1pMTGRMUDhtaFR0WERzM2lkVTF5T2tpbzl4UEVraUJkYldaTFZHaG5iYUhkeVpUTVdCTGFoUl9UdHZtdnFJ?oc=5",
-   "published": "2026-12-27T16:00+08:00",
-   "expires": null,
-   "extra": "經濟日報",
-   "src": "新聞：蝦皮"
-  },
-  {
    "id": "f0f847f3723d2e83",
    "source": "Udemy",
    "category": "課程",
@@ -926,30 +950,6 @@
    "expires": null,
    "extra": "udn科技玩家",
    "src": "新聞：3C"
-  },
-  {
-   "id": "227f7d4cba873d77",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Machine Learning & Deep Learning A To Z Concepts",
-   "url": "https://www.discudemy.com/machine-learning/machine-learning-deep-learning-a-to-z-concepts",
-   "published": "2026-12-26T02:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0bf01f487904c262",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Senior Executive Program: AI, Robotics, and Systems",
-   "url": "https://www.discudemy.com/business/senior-executive-program-ai-robotics-and-systems",
-   "published": "2026-12-26T02:41+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
   },
   {
    "id": "0a7b2da40be6544e",
@@ -1621,18 +1621,6 @@
    "published": "2026-12-17T10:27+08:00",
    "expires": null,
    "extra": "www.5news.com.hk",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "ffa04e35ee2f961f",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "直降3500元跌破20000元門檻，三星Galaxy Tab S10 FE+ WiFi SM-X620 13.1吋平板特價19990元 #S Pen (254901)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1abVY2YlZpemRUU0hYRlB6WEEtTEVvS0RRT3lSVERuXzZzTjVEOGZfUFc2akRlSWJTbGFZbEJoNklJQTFURGRyaXlZUXhNUQ?oc=5",
-   "published": "2026-12-17T03:08+08:00",
-   "expires": null,
-   "extra": "Cool3c",
    "src": "新聞：3C"
   }
  ]
