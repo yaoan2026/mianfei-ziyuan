@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-30T07:30+08:00",
+ "updated": "2026-12-30T14:11+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "PTT 省錢板": {
    "ok": true,
    "count": 1
   },
   "新聞：蝦皮": {
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "新聞：3C": {
    "ok": true,
-   "count": 8
+   "count": 11
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,66 @@
   }
  },
  "items": [
+  {
+   "id": "c0c6492cc148f503",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning Project Using : Google Teachable Machine",
+   "url": "https://www.discudemy.com/machine-learning/complete-machine-learning-advanced-course-teachable-machine",
+   "published": "2026-12-30T14:11+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "31cf79905b6c5643",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米手環11特價1385元 搭1.72吋螢幕、21天續航力、升級版健康監測功能 #標準版 (255255)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSWQ2b09aM2twRmdBbWs5ZERKOThaakxxVG1XTzdQVXRqWExOX2gwX3NOUFlJQXBHNmZUUFhuUXMwaHNPdG82VWRGUC1rdw?oc=5",
+   "published": "2026-12-30T13:04+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "9d37d1a973fde8f1",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Sony Xperia 新年購機優惠登場 雙重購物金、舊換新折扣齊發 完成 VIP 登錄再抽 BRAVIA 4K 智慧顯示器等多樣好禮",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FTXFqLVdVNldEdWIxTFdXclVYUFF1cVhaUG9YNE1nVi1HOWNTSW1JOVpZRnFMZHJTamVQYkdYSWxUUGdfNjYwNWZhT29yMlRDNW5wMmdoRFJyd0RnbGdQR2JGeFEtMjJhQWVDQUV6OXhGbVJHbGxaZzJTUVhaMnM?oc=5",
+   "published": "2026-12-30T11:27+08:00",
+   "expires": null,
+   "extra": "Paradaily",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "6ae5326cb9eccd79",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "Uber Eats、foodpanda跨年暫停外送！北高管制時間、優惠一次看 | 3C車市 | 生活",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMZnhzNmMwbDZlT2xqTW9JN0k0blZHMUxhbmlQTzQzelFWWnl6MGVWNHlHekIzTkk4bGVUTmx5YWd6SzhhRVBDUy1ISk4?oc=5",
+   "published": "2026-12-30T10:49+08:00",
+   "expires": null,
+   "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "104ca8bbf865fc03",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "ASUS文書筆電直降6888元！新年用Vivobook 14提高工作效率。 #Intel Core 5 (255206)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QOVFLdkY0WGRCbzZWaE1aQktmZ2Z2ZHVXamVfRGN5RmY4aXFRSnQxb1didW94dDNwNGdmNGhrdkhUU2tKLUk4bkk3ZGtvdw?oc=5",
+   "published": "2026-12-30T03:07+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "371a3ce5573e954b",
    "source": "新聞",
@@ -224,7 +284,7 @@
    "source": "新聞",
    "category": "優惠",
    "tag": "3C",
-   "title": "燦坤3C家電 x 國泰世華銀行刷卡最高享4%現折優惠｜卡優新聞網",
+   "title": "燦坤3C家電 x 國泰世華銀行 刷卡最高享4%現折優惠",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBycXVjVkdtLXVjQlAyWUJEWDF0UlVmSWJDVEY5ckFnczhQcHkxZ0cweVFSdXBVSExNekRQTzYzOTNKaWJVSUEzLXVDdmNEX3dla0JQNHIxNy1LejMzS2c?oc=5",
    "published": "2026-12-29T12:28+08:00",
    "expires": null,
@@ -1609,42 +1669,6 @@
    "published": "2026-12-16T18:56+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "9ca45a698f9a4335",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Apple One可退訂了！與升級版iCloud+剩1差異 換方案年省2340元 | 3C車市 | 生活",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kdnA5cmVjRHgxM1UzVGxNMUZfY3ZUY1g4SGN4Zm5BSXZtanFZSTVKRUM2WHptQzRabmIxSjEwbUdvYUlwQktQb1JjM1E?oc=5",
-   "published": "2026-12-16T13:50+08:00",
-   "expires": null,
-   "extra": "NOWnews今日新聞",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "51e9e5e0c80610f0",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Corsair無線耳機HS80 Max出清砍2479元支援Dolby Atmos、Nvidia Broadcast、130小時續航力#電競耳機(254915)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14SWFzU1RGaWFMVnZzR3ZfdXlfYU10M05iSktUUER2clUxQ0JXMF9ITERNSjkzS2ZSRXNzY3FYVG1ZYlVPOU1HVkl0MFVNZw?oc=5",
-   "published": "2026-12-16T13:30+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "0bb2e41d87411859",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "宏碁首款18.5吋可攜式螢幕PM191Q E來了！12月16日開賣 建議售價NT$7,999元",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbUZadHdoU0h0akVpem1YQjNYb2pGQ1ROeWVJVG91TjhqTnRfZGM2Szc1dmV4dVc1VllZUE5hSGR4YnhVODVQOVhrZ2VySmZYdFhDLWEwRGVnVlktaVkxRld1X3NWZUI1UUdfazZjS1hrQnVZcmNELVU2QjVNczFGSVcxTWhuZlkzZG45OG1NNmhTYThGRjVxX091QS1XTW5kT2s2UmtnemNfSWZ1bGVFZkY4VTVob3A5V2JzNXk3SC1mdEhoZWRVdEtWSjgwQ3dfcVdOWXpiVnZJZmFqRXdhWkFOSXRQUDVfZGZDRjRVd1JYVkxXT2hScktpamxMSDljblRYaA?oc=5",
-   "published": "2026-12-16T11:37+08:00",
-   "expires": null,
-   "extra": "LIFE 生活網",
    "src": "新聞：3C"
   }
  ]
