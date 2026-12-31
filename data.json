@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T14:10+08:00",
+ "updated": "2026-12-31T22:25+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 18
+   "count": 11
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "新聞：3C": {
    "ok": true,
@@ -27,6 +27,18 @@
   }
  },
  "items": [
+  {
+   "id": "ff13aab6e4020c3d",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "199元45W快充夠便宜 備用或搭舊手機剛剛好 雙設備同時充、通過BSMI認證 #充電器 (255293)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qWXdnMmZxU0ZMYUUwbUdGdmFPNlRjdnB1VVNWWm9FaXkxOTlTSFRuZWU0bEN5MDl2dXdFNmZZQ3pydlZ6TE5vSTk3NTVqUQ?oc=5",
+   "published": "2026-12-31T17:44+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
   {
    "id": "bb6c257068de7a56",
    "source": "Udemy",
@@ -196,18 +208,6 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "31cf79905b6c5643",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "小米手環11特價1385元 搭1.72吋螢幕、21天續航力、升級版健康監測功能 #標準版 (255255)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSWQ2b09aM2twRmdBbWs5ZERKOThaakxxVG1XTzdQVXRqWExOX2gwX3NOUFlJQXBHNmZUUFhuUXMwaHNPdG82VWRGUC1rdw?oc=5",
-   "published": "2026-12-31T12:41+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
    "id": "bf329ee87b4cdd24",
    "source": "新聞",
    "category": "優惠",
@@ -316,6 +316,18 @@
    "src": "新聞：3C"
   },
   {
+   "id": "ccdb72726347d585",
+   "source": "中文課程/講座",
+   "category": "課程",
+   "tag": "AI",
+   "title": "【最新公告】2027（116年）iPAS AI應用規劃師完整考試日程｜報名費400元起＋80天免費衝刺課表",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wcmpNa0tURHdLUUFMVVRYNG96YnRDbnE2ZDZPQmc1ZnlNQVZVM0h4dm1WYXBCTzYxZ0YtYm5GTC10Tk55S05XQ3ctSFk5MWVYOWNldU1Xc0Y3VDBKUGfSAWNBVV95cUxOS1o0STlCR1ItUmZzZ1JGbk9qeTFzZWVXVUdKQ2d6Wlh3UHJKYUJlamI1MTlRNGxPMGg1UVlkdWFwRllwZ3dtY3pCSVBBUF85TFhYdDIyQ0lNbE51Q2hvZ3JXcmc?oc=5",
+   "published": "2026-12-30T20:31+08:00",
+   "expires": null,
+   "extra": "vocus",
+   "src": "中文課程/講座"
+  },
+  {
    "id": "a5bcb6c659418eb5",
    "source": "新聞",
    "category": "優惠",
@@ -340,6 +352,18 @@
    "src": "Udemy 課程"
   },
   {
+   "id": "31cf79905b6c5643",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米手環11特價1385元 搭1.72吋螢幕、21天續航力、升級版健康監測功能 #標準版 (255255)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSWQ2b09aM2twRmdBbWs5ZERKOThaakxxVG1XTzdQVXRqWExOX2gwX3NOUFlJQXBHNmZUUFhuUXMwaHNPdG82VWRGUC1rdw?oc=5",
+   "published": "2026-12-30T13:04+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
    "id": "9d37d1a973fde8f1",
    "source": "新聞",
    "category": "優惠",
@@ -361,6 +385,18 @@
    "published": "2026-12-30T10:49+08:00",
    "expires": null,
    "extra": "NOWnews今日新聞",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "dfc112f6afe575ad",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "🔥今天就到期！蝦皮折200、AVEDA髮梳811、LEGO 42207只要4899，錯過等明年？",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkbGVYMmFFczhYZ1pFOFdWWmZZV1VGV0ZQNGdkNVVIQU5uWnd5a0VZMEhWTjJiV3d1VW9WNVJmTjQzdkhGRHJQSngtcXdKUnVlLTRKaEFJU3F4RzI5R1HSAWNBVV95cUxORVE5cmprZURKNnUwWXNYeXptN0lrQUg2Qk1YamVsbGJrZnhRendhQ2tFYmRma01QMHF2VlJxMnVVWlE2MGpHMVA2ZC1IeGtKN2hFcUlSYk1JeUVUcDhRMUlsXzA?oc=5",
+   "published": "2026-12-30T08:33+08:00",
+   "expires": null,
+   "extra": "vocus",
    "src": "新聞：3C"
   },
   {
@@ -1034,18 +1070,6 @@
    "expires": null,
    "extra": "三立新聞",
    "src": "新聞：蝦皮"
-  },
-  {
-   "id": "dfc112f6afe575ad",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "🔥今天就到期！蝦皮折200、AVEDA髮梳811、LEGO 42207只要4899，錯過等明年？",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkbGVYMmFFczhYZ1pFOFdWWmZZV1VGV0ZQNGdkNVVIQU5uWnd5a0VZMEhWTjJiV3d1VW9WNVJmTjQzdkhGRHJQSngtcXdKUnVlLTRKaEFJU3F4RzI5R1HSAWNBVV95cUxORVE5cmprZURKNnUwWXNYeXptN0lrQUg2Qk1YamVsbGJrZnhRendhQ2tFYmRma01QMHF2VlJxMnVVWlE2MGpHMVA2ZC1IeGtKN2hFcUlSYk1JeUVUcDhRMUlsXzA?oc=5",
-   "published": "2026-12-27T16:54+08:00",
-   "expires": null,
-   "extra": "vocus.cc",
-   "src": "新聞：3C"
   },
   {
    "id": "f0f847f3723d2e83",
@@ -1766,18 +1790,6 @@
    "expires": null,
    "extra": "",
    "src": "PTT 省錢板"
-  },
-  {
-   "id": "b35ff5059619d496",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "32吋電競螢幕特價4999元 AOC CQ32G4曲面螢幕支援180Hz更新率與0.5ms反應時間#高CP值 (254947)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XUUFYbWpTcVFNdDZLSmR4bERMcktxVmJRVnc3ODRCUDhzWGo3blJlWG5obVhUaGRIeFZaYV9rNUVmQmJDbEhicm9DbmF2QQ?oc=5",
-   "published": "2026-12-17T14:57+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   }
  ]
 }
