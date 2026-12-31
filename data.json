@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T05:18+08:00",
+ "updated": "2026-12-31T14:10+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 7
+   "count": 18
   },
   "中文課程/講座": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "PTT 省錢板": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "新聞：蝦皮": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "新聞：3C": {
    "ok": true,
-   "count": 10
+   "count": 7
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,198 @@
   }
  },
  "items": [
+  {
+   "id": "bb6c257068de7a56",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Masterclass: The Ultimate Beginner's Guide!",
+   "url": "https://www.discudemy.com/development-tools/chatgpt-masterclass-the-ultimate-beginners-guide",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "bfb4cf686dc7d0ff",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Prompt Engineering Mastery",
+   "url": "https://www.discudemy.com/development-tools/chatgpt-prompt-engineering-mastery",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "3e81662237e498e1",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT Masterclass: Navigating AI and Prompt Engineering",
+   "url": "https://www.discudemy.com/development-tools/the-complete-guide-to-chatgpt-ai-prompts-dall-e-more",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "5b8a5d63798a8420",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "The ChatGPT Prompt Engineering Mastery Course",
+   "url": "https://www.discudemy.com/development-tools/the-chatgpt-prompt-engineering-mastery-course",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "9f3f1dd22b5a3fba",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering Advanced ChatGPT Prompt Engineering",
+   "url": "https://www.discudemy.com/business/mastering-advanced-chatgpt-prompt-engineering",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "07479e87c72ce0f2",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Mastering ChatGPT Prompt Engineering: Beginner to Advanced",
+   "url": "https://www.discudemy.com/machine-learning/mastering-chatgpt-prompt-engineering-beginner-to-advanced",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "51a534ec47c8865c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Mastery: ChatGPT Prompts & MidJourney Image Creation",
+   "url": "https://www.discudemy.com/machine-learning/ai-mastery-chatgpt-prompts-midjourney-image-creation",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c833a4a3f480895c",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Chatbots & 24/7 Appointment Booking Made Easy",
+   "url": "https://www.discudemy.com/development-tools/ai-chatbots-247-appointment-booking-made-easy",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "177df01a76dfa96a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "DeepSeek AI Masterclass:Build, Automate, Monetize Like a Pro",
+   "url": "https://www.discudemy.com/machine-learning/deepseek-ai-masterclassbuild-automate-monetize-like-a-pro",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "b822346e4b9f1705",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "HeyGen Video Mastery: Create Pro‑Quality AI Avatar Content",
+   "url": "https://www.discudemy.com/video-design/heygen-video-mastery-create-proquality-ai-avatar-content",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "df101b84b629aac0",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Go Viral Without a Mic: ElevenLabs AI for Social Media",
+   "url": "https://www.discudemy.com/machine-learning/go-viral-without-a-mic-elevenlabs-ai-for-social-media",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "10eca7d355ba335b",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "HeyGen + ElevenLabs: Create Viral AI Videos & Voiceovers",
+   "url": "https://www.discudemy.com/machine-learning/heygen-elevenlabs-create-viral-ai-videos-voiceovers",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "236df644328a3268",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Claude AI Masterclass 2026: Build, Automate & Scale with AI",
+   "url": "https://www.discudemy.com/machine-learning/claude-ai-masterclass-build-automate-scale-with-ai",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "480a20d183196272",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Machine Learning - Fundamental of Python Machine Learning",
+   "url": "https://www.discudemy.com/machine-learning/machine-learning-fundamental-of-python-machine-learning",
+   "published": "2026-12-31T14:10+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "31cf79905b6c5643",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "小米手環11特價1385元 搭1.72吋螢幕、21天續航力、升級版健康監測功能 #標準版 (255255)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSWQ2b09aM2twRmdBbWs5ZERKOThaakxxVG1XTzdQVXRqWExOX2gwX3NOUFlJQXBHNmZUUFhuUXMwaHNPdG82VWRGUC1rdw?oc=5",
+   "published": "2026-12-31T12:41+08:00",
+   "expires": null,
+   "extra": "Cool3c",
+   "src": "新聞：3C"
+  },
+  {
+   "id": "bf329ee87b4cdd24",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "12/31優惠：KKday全站1折11:00／21:00、玉山蝦皮滿3萬送1800點17:00登錄",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92elkxbUFfRC1BN3dtb24yd08tdWRiSmpheEQ2bWdNbmhCT1F5QWcxd21jWjlaOGhPOFp2X0FOdDlpWGItc2l1NnRvdG5ZREd5TVV1Z3ZmR3prTFA2bGfSAWNBVV95cUxNYnhhc3ozOWdnclMyblNYMzZGX3NMWm9zV2k0ZXFhZmZLdlNrWTduYmNiV1k3TkxCOC1RV1p5XzVNX0l6dkZTVUJWZUhfd1FMVHlsTXJhZUljUThzRjE4VnZ0a3c?oc=5",
+   "published": "2026-12-31T10:46+08:00",
+   "expires": null,
+   "extra": "vocus.cc",
+   "src": "新聞：蝦皮"
+  },
   {
    "id": "fc9a489f36fab5e7",
    "source": "Udemy",
@@ -112,16 +304,16 @@
    "src": "Udemy 課程"
   },
   {
-   "id": "3c7a57c67fa88c11",
+   "id": "b42dbb3d12639512",
    "source": "新聞",
    "category": "優惠",
-   "tag": "蝦皮",
-   "title": "2027蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
-   "published": "2026-12-30T17:17+08:00",
+   "tag": "3C",
+   "title": "Sony Xperia 新年購機羊羊有禮優惠登場！Xperia 1 VIII 最高回饋 5,500 元、登錄再抽 50 型 BRAVIA",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yaDVIeENsNXoyd2RPeV9WX1BSdXpsdHJTMkpNSUYtWWRqbXFncFhiTTMxNjJPZkZ0QzB0TC1wUTNLX2pkOVp0a2xlQ2R1UXktZHFlSURuREM?oc=5",
+   "published": "2026-12-30T21:25+08:00",
    "expires": null,
-   "extra": "卡優新聞網",
-   "src": "新聞：蝦皮"
+   "extra": "CMoney",
+   "src": "新聞：3C"
   },
   {
    "id": "a5bcb6c659418eb5",
@@ -146,18 +338,6 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
-  },
-  {
-   "id": "31cf79905b6c5643",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "小米手環11特價1385元 搭1.72吋螢幕、21天續航力、升級版健康監測功能 #標準版 (255255)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSWQ2b09aM2twRmdBbWs5ZERKOThaakxxVG1XTzdQVXRqWExOX2gwX3NOUFlJQXBHNmZUUFhuUXMwaHNPdG82VWRGUC1rdw?oc=5",
-   "published": "2026-12-30T13:04+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
   },
   {
    "id": "9d37d1a973fde8f1",
@@ -229,6 +409,18 @@
    "published": "2026-12-29T16:02+08:00",
    "expires": null,
    "extra": "三立新聞",
+   "src": "新聞：蝦皮"
+  },
+  {
+   "id": "3c7a57c67fa88c11",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "蝦皮",
+   "title": "2027蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+   "published": "2026-12-29T16:00+08:00",
+   "expires": null,
+   "extra": "卡優新聞網",
    "src": "新聞：蝦皮"
   },
   {
@@ -1585,42 +1777,6 @@
    "published": "2026-12-17T14:57+08:00",
    "expires": null,
    "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "9c41dfa5d48c6428",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "Sony Inzone Buds降噪遊戲耳機降1300元再送300元商品卡支援360空間音效、12小時續航力#PS5 (254945)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84bWdIQXlwOTBaR0hhN3NHLUdsYjhXcUFCM1JQUUZ3QkNTZ1hVY1hsWmEtM3czUmluWEI5bDdyTDRnVkZ5WmVWYlByb1JaUQ?oc=5",
-   "published": "2026-12-17T13:19+08:00",
-   "expires": null,
-   "extra": "Cool3c",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "0c975845666da952",
-   "source": "PTT Lifeismoney",
-   "category": "優惠",
-   "tag": "蝦皮",
-   "title": "[情報] 蝦皮賣家chatgpt 商務版六個月免費",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797475010.A.F87.html",
-   "published": "2026-12-17T10:36+08:00",
-   "expires": null,
-   "extra": "",
-   "src": "PTT 省錢板"
-  },
-  {
-   "id": "b69b964f53de2593",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "千元預算聖誕禮物之選：soundcore Select 4 Go 藍牙喇叭 PChome 優惠價 990 元",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TEFmLTZSUXZWOThkTV91SDZNV2FTbEdYS2VtVEZ6ZmFVWm9RQ3VmVE01R3FyZlptRzlVSEdIcWFTOFdSNTBLWmZWUnZ5aTVnbHUwRWtLNDlQY0xhR04yZHdRUnhjWk03ZXBQbEx3a1F1Z0ZBUnc?oc=5",
-   "published": "2026-12-17T10:27+08:00",
-   "expires": null,
-   "extra": "www.5news.com.hk",
    "src": "新聞：3C"
   }
  ]
