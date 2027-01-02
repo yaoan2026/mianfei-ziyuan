@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T13:59+08:00",
+ "updated": "2027-01-02T21:35+08:00",
  "status": {
   "Udemy 課程": {
    "ok": true,
-   "count": 36
+   "count": 34
   },
   "中文課程/講座": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "新聞：3C": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "PTT 禮券板": {
    "ok": true,
@@ -27,6 +27,126 @@
   }
  },
  "items": [
+  {
+   "id": "1f8f972723de0f8e",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "股票",
+   "title": "Financial Services: Introduction to ETFs",
+   "url": "https://www.discudemy.com/business/financial-services-introduction-to-etfs",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "eb71e682a61eb91a",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI Websites Every Professional Must Know in 2025",
+   "url": "https://www.discudemy.com/machine-learning/ai-websites-every-professional-must-know-in-2025",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "59fb7e85803de1e4",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "31c86ccf1fd46b40",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "Presentations with ChatGPT",
+   "url": "https://www.discudemy.com/business/presentations-with-chatgpt",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "c8f15124ff8c4439",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Management & Innovation",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-management-innovation-aec",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "37d2da0b7a9aa093",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Business Analysts",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "19afb076c2f7145d",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Product Managers",
+   "url": "https://www.discudemy.com/business/product-management-using-chatgpt",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "25bbbe49aa96f3c8",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI/股票",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "url": "https://www.discudemy.com/business/build-product-management-deliverable-portfolio-using-chatgpt-o",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "2dab3cfc48811cae",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "ChatGPT for Product Owners",
+   "url": "https://www.discudemy.com/business/chatgpt-for-product-managers",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
+  {
+   "id": "d59fe31559d60ee3",
+   "source": "Udemy",
+   "category": "課程",
+   "tag": "AI",
+   "title": "AI for Scrum Masters",
+   "url": "https://www.discudemy.com/machine-learning/chatgpt-for-product-management-innovation-aece",
+   "published": "2027-01-02T21:35+08:00",
+   "expires": null,
+   "extra": "Udemy 100% OFF · English",
+   "src": "Udemy 課程"
+  },
   {
    "id": "23dc51468378cc98",
    "source": "Udemy",
@@ -158,6 +278,18 @@
    "expires": null,
    "extra": "Udemy 100% OFF · English",
    "src": "Udemy 課程"
+  },
+  {
+   "id": "9abf01d546bfee4c",
+   "source": "新聞",
+   "category": "優惠",
+   "tag": "3C",
+   "title": "2027 元旦手機優惠懶人包｜三星、小米、Sony、vivo、OPPO購機折扣與舊換新一次看",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uTUxSNTlvVm16djhFZk9HRm01V2lDX3FEbU1NMWVJNEllYjZHOEZWT2Exakdxdk5Tbl9ma1RIRzVLb0RJY0xSSlhrU2tWM0ww0gFQQVVfeXFMTW5NTFI1OW9WbXp2OEVmT0dGbTVXaUNfcURtTU0xZUk0SWViNkc4RlZPYTFqR3F2TlNuX2ZrVEhHNUtvREljTFJKWGtTa1YzTDA?oc=5",
+   "published": "2027-01-02T13:30+08:00",
+   "expires": null,
+   "extra": "壹哥的科技生活",
+   "src": "新聞：3C"
   },
   {
    "id": "f782440e38750e30",
@@ -1144,198 +1276,6 @@
    "src": "新聞：蝦皮"
   },
   {
-   "id": "00b2f65e7b79665a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Online Reputation Management for [Agencies & SMBs w/ AI]",
-   "url": "https://www.discudemy.com/business/ai-online-reputation-management-and-public-relatations-agency-course",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9df01fd0548674e6",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Cold Email Course— B2B Cold Outreach & Lead Generation w/ AI",
-   "url": "https://www.discudemy.com/business/ai-cold-email",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c904b9d7305db50a",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Plan, Validate & Monetize Business Ideas w/ AI [Masterclass]",
-   "url": "https://www.discudemy.com/business/ai-business-course",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bdf1adecdb9950fb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "NCA‑AIIO SoAI‑Certified Associate: AI Infrastructure & Ops",
-   "url": "https://www.discudemy.com/machine-learning/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "c11bffd600e9e7c0",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Business Writing & Technical Writing: AI-Powered Impact",
-   "url": "https://www.discudemy.com/business/precision-writing-mastering-business-technical-style",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "8afcbbf47db98e3e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "Professional Futures & Options Guide for Investors 2026",
-   "url": "https://www.discudemy.com/business/introduction-to-futures-options",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6806199f0cfd83bb",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Entrepreneurial Guide to AI Strategy for Business Leaders",
-   "url": "https://www.discudemy.com/business/entrepreneurial-guide-to-ai-strategy",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "0a37430af9132f68",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Business Transformation with AI: From Change to Impact",
-   "url": "https://www.discudemy.com/business/transforming-your-business-with-ai-organization-and-society",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "333eeb8b9465ff9b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "股票",
-   "title": "The Professional’s Guide to Credit Portfolio Management",
-   "url": "https://www.discudemy.com/business/credit-portfolio-strategy-and-regulatory-compliance",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "bf9d5fd044ab16e2",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Innovative AI Practices in Telemedicine & Virtual Care",
-   "url": "https://www.discudemy.com/health-fitness/innovative-ai-practices-in-telemedicine-virtual-care",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "cce741b256554f76",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Legal Research, Regulatory Monitoring & Strategy",
-   "url": "https://www.discudemy.com/business/ai-for-legal-research-regulatory-monitoring-strategy",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4d0e7818b8440d1e",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for Enterprise Transformation: A Roadmap for Leaders",
-   "url": "https://www.discudemy.com/business/ai-at-scale-roadmap-for-enterprise-transformation",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "6460a177dbb5278b",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI & Digital Transformation for Healthcare Professionals",
-   "url": "https://www.discudemy.com/business/ai-digital-transformation-for-healthcare-professionals",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "9f82f7be2c385326",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "Credit Risk Analysis & AI-Powered Underwriting 2026",
-   "url": "https://www.discudemy.com/business/credit-risk-essentials-analytics-ai-underwriting",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "4cd1996cf2ac7b45",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI for HR: Transforming HR Management with GenAI",
-   "url": "https://www.discudemy.com/business/ai-for-strategic-hr-operations-and-compliance-z",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
-   "id": "93cfc7f0f1bd612f",
-   "source": "Udemy",
-   "category": "課程",
-   "tag": "AI",
-   "title": "AI-Driven Business Process Modeling",
-   "url": "https://www.discudemy.com/business/ai-driven-business-process-modeling",
-   "published": "2026-12-28T19:17+08:00",
-   "expires": null,
-   "extra": "Udemy 100% OFF · English",
-   "src": "Udemy 課程"
-  },
-  {
    "id": "8977a8de74f9c229",
    "source": "PTT Lifeismoney",
    "category": "優惠",
@@ -1955,18 +1895,6 @@
    "title": "討論牆 | 雙12 3C優惠！S26 Ultra大砍近1.2萬、iPhone換電池折500元",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjYllsbW9oN3NpT2xPeWstb2ZUQm1sM21VOEc5NE14cFI1RGJkMkxWcl95UjJIYkJqN3I4QjJjYWI1NEtQZmN1ZXB5VjVTLUpISmRaaVVUR0wyOXQyNUVvUjRyUVk?oc=5",
    "published": "2026-12-19T23:58+08:00",
-   "expires": null,
-   "extra": "LINE TODAY",
-   "src": "新聞：3C"
-  },
-  {
-   "id": "d2192ecf60554c2e",
-   "source": "新聞",
-   "category": "優惠",
-   "tag": "3C",
-   "title": "宏碁推出18.5吋可攜式螢幕新品！PM191Q E上市優惠直接半價開賣| 手機王",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16T2cxcXp5QXY0U2g3amdfR0VWTWs2T3p1MHZfLXBpUV9sbVlJOGVNQk0wazR2eTZEMkxLUVhSYmU3dlJoNXhUblB3QW9iU2tEZVE4Z2Jn?oc=5",
-   "published": "2026-12-19T14:37+08:00",
    "expires": null,
    "extra": "LINE TODAY",
    "src": "新聞：3C"
